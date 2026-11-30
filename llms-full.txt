@@ -8051,7 +8051,7 @@ Cold email
 
 # 45 cold email subject lines that get opened, and why
 
-By Ahmad Khan, founder of Be Leaded. Updated September 24, 2026. 3 min read.
+By Ahmad Khan, founder of Be Leaded. Updated December 3, 2026. 3 min read.
 
 The short answer: The best cold email subject lines are short (two to five words), lowercase or sentence case, specific to the recipient, and honest about what's inside. Hunter's 2026 study found subject lines of five to six words performed best and that adding one personalized detail lifted open rates to 35.4%. "Quick question" is worn out. Below are 45 subject lines we use, grouped by the job they do.
 
@@ -8168,6 +8168,8 @@ Follow-ups keep the original subject line with "Re:" because they are replies in
 ## How we test them
 
 Each campaign runs two subject lines on the first email, split evenly across a segment of at least 200 contacts. After a week we keep the one with more replies, not more opens, then test the winner against a new challenger. Over a quarter a program usually settles on two or three lines that keep winning for that market. The templates those lines sit on are in our cold email templates guide.
+
+If you would rather have an outside team write, test and send these emails for you, our comparison of sales outsourcing companies sets out who does this work and how each firm charges.
 
 ## FAQ
 
@@ -14537,7 +14539,7 @@ Guides
 
 Cleverly alternatives in 2026: LinkedIn firms compared
 
-By Be Leaded. Updated December 3, 2026.
+By Be Leaded. Updated October 20, 2026.
 
 Cleverly publishes done for you LinkedIn plans and prices cold email per meeting ready lead. Shoppers leave for LinkedIn with email, more say on copy, or a different term. Seven firms are grouped by job below. Be Leaded wrote this guide and takes the third place. Every fact was opened on the firm's own site on October 20, 2026. For a wider list, see B2B lead generation agencies in 2026 (https://www.beleaded.com/guides/best-b2b-lead-generation-agencies/).
 
@@ -14754,7 +14756,6 @@ Related
 - Martal Group alternatives (https://www.beleaded.com/guides/martal-group-alternatives/), when the proposal in front of you opens as a pilot.
 - Best appointment setting companies (https://www.beleaded.com/guides/best-appointment-setting-companies/), for a wider set of booking firms.
 - Sopro alternatives (https://www.beleaded.com/guides/sopro-alternatives/), when the quote is a single monthly start figure with display ads and gifting.
-- Sales outsourcing companies compared (https://www.beleaded.com/guides/best-sales-outsourcing-companies/), when you want an outside team to run more of the sale than LinkedIn alone.
 
 Sources
 
