@@ -6278,7 +6278,7 @@ Cold email
 
 # Is cold email legal?
 
-By Ahmad Khan, founder of Be Leaded. Updated October 14, 2026. 10 min read.
+By Ahmad Khan, founder of Be Leaded. Updated December 9, 2026. 10 min read.
 
 The short answer: Cold email is legal in the United States if it follows CAN-SPAM: accurate headers, an honest subject, a clear ad disclosure, a postal address, and a working opt-out. The UK allows it to most companies without consent. Canada and Australia start from consent. EU company inboxes depend on national law.
 
@@ -6339,6 +6339,8 @@ Conspicuous publication works only if the person published the address, it is no
 The Australian Communications and Media Authority requires consent before a commercial electronic message, including when a vendor sends it, and says a message sent only to ask for consent is itself marketing. Schedule 2 treats consent as express or inferred from the relationship, and says publication of an address is not consent by itself. A published work address can count only when it meets the Schedule's tests and the message is relevant to the work.
 
 Identify yourself, include contact details, and, if a vendor sends, still name the business that authorized the message. The unsubscribe must be clear, work for at least 30 days, add no fee, and skip extra personal data or a login. ACMA says you honor it within 5 working days, and you must be able to prove the consent.
+
+If you plan to hand sending to an outside team, our comparison of sales outsourcing companies (https://www.beleaded.com/guides/best-sales-outsourcing-companies/) sets out who does this work and how each firm charges.
 
 ## A compliance checklist for B2B senders
 
@@ -14048,8 +14050,6 @@ If you want to see how follow-up for inbound leads works, read about AI voice fo
 An in house caller gives you control and a person who learns your market. It also gives you a hire to find, train, manage and replace, plus the tools and data they need. A provider takes that setup on, and you give up some day to day control.
 
 The comparison depends on how many accounts you need to reach and how soon. The outsourced SDR team page (https://www.beleaded.com/outsourced-sdr-team/) sets out how a hire compares with a managed team, and the appointment setting program (https://www.beleaded.com/appointment-setting/) covers the booking side.
-
-If you want an outside team to run more of the sale than the calls, our comparison of sales outsourcing companies (https://www.beleaded.com/guides/best-sales-outsourcing-companies/) sets out who does this work and how each firm charges.
 
 ## Questions to ask any cold calling provider
 
