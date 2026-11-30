@@ -2859,6 +2859,7 @@ A: It shows the week's file on the direct track: outreach sent, replies received
 - /m-and-a-deal-flow/
 - /guides/best-m-and-a-deal-sourcing-firms/
 - guide to buy side deal sourcing firms (/guides/best-buy-side-deal-sourcing-firms/). For private equity teams and independent sponsors comparing firms that find companies to buy.
+- guide to search fund deal sourcing firms (/guides/best-search-fund-deal-sourcing-firms/). Published notes on firms that describe owner outreach for searchers, in alphabetical order, not a ranking.
 - /month-to-month-lead-generation/
 - /industries/m-and-a-advisors-business-brokers/
 - /services/
