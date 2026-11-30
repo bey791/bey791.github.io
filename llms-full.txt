@@ -8919,7 +8919,7 @@ LinkedIn
 
 # LinkedIn outreach messages that get replies: 14 templates, limits and timing
 
-By Ahmad Khan, founder of Be Leaded. Updated December 3, 2026. 4 min read.
+By Ahmad Khan, founder of Be Leaded. Updated September 24, 2026. 4 min read.
 
 The short answer: LinkedIn messages that get replies are short, mention one specific thing about the person or company, and ask a question instead of pitching. Send a one-line note with the connection request, wait two or three days after it's accepted, then ask a question about their business. Stay under LinkedIn's limit of roughly 100 invitations a week, send from a real profile at a human pace, and time each touch between the emails in your sequence.
 
@@ -8987,8 +8987,6 @@ LinkedIn works best as the second channel in a sequence, so the prospect sees a 
 | 10 | LinkedIn | Follow-up or voice note |
 
 This is the structure behind our LinkedIn lead generation program, and the email side is covered in the cold email templates guide.
-
-If you would rather hand the whole sequence to an outside team, our comparison of sales outsourcing companies sets out who does this work and how each firm charges.
 
 ## What gets ignored
 
@@ -14050,6 +14048,8 @@ If you want to see how follow-up for inbound leads works, read about AI voice fo
 An in house caller gives you control and a person who learns your market. It also gives you a hire to find, train, manage and replace, plus the tools and data they need. A provider takes that setup on, and you give up some day to day control.
 
 The comparison depends on how many accounts you need to reach and how soon. The outsourced SDR team page (https://www.beleaded.com/outsourced-sdr-team/) sets out how a hire compares with a managed team, and the appointment setting program (https://www.beleaded.com/appointment-setting/) covers the booking side.
+
+If you want an outside team to run more of the sale than the calls, our comparison of sales outsourcing companies (https://www.beleaded.com/guides/best-sales-outsourcing-companies/) sets out who does this work and how each firm charges.
 
 ## Questions to ask any cold calling provider
 
