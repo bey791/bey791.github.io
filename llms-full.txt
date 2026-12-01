@@ -1688,7 +1688,7 @@ None of these are presented as a score against other firms. They are the points 
 
 Not every personal injury practice needs an outside team to run Meta ads. The right choice depends on who can already do the work inside the firm.
 
-Keeping the work in house makes sense when the firm already has someone who can build campaigns in Meta, write ads that counsel will approve, watch the inbox every day and sit in a weekly review of wait times and signed matters. That person needs time, not only access to the ad account. If they are already covering intake or trial work, the advertising will slip.
+Keeping the work in house makes sense when the firm already has someone who can build campaigns in Meta, write ads that counsel will approve, watch the inbox every day and sit in a weekly review of wait times and signed matters. That person needs time, not only access to the ad account. If they are already covering intake or trial work, the advertising will slip. B2B teams facing the same choice can read B2B paid social agency vs in-house (https://www.beleaded.com/guides/b2b-paid-social-agency-vs-in-house/).
 
 Hiring help is a better fit when the firm wants the ads, forms, tracking and weekly review handled for it, still inside the firm's own account, with counsel in charge of approval and intake in charge of every call and text. We do not argue that every firm must outsource. We also do not take over follow-up. The comparison is about capacity and review, not about a claim that one path always wins on signed cases.
 
@@ -10409,7 +10409,7 @@ Check a domain in your browser with the free inbox setup checker (https://www.be
 
 ## Warm up every new inbox
 
-New inboxes have no sending history, and providers treat them with suspicion. We warm every new inbox for two to three weeks before any real send, starting with a small daily volume and raising it steadily. Warmup keeps running at a low level after launch.
+New inboxes have no sending history, and providers treat them with suspicion. We warm every new inbox for two to three weeks before any real send, starting with a small daily volume and raising it steadily. Warmup keeps running at a low level after launch. Teams deciding between running this on software or with an agency can read cold email software vs agency (https://www.beleaded.com/guides/cold-email-software-vs-agency/).
 
 ## Keep volume per inbox low
 
@@ -18244,7 +18244,7 @@ Built for: contractors, service firms and B2B companies selling into named terri
 
 ### memoryBlue
 
-memoryBlue sells fully managed SDR and AE teams dedicated to outbound prospecting and pipeline growth, working from an in-office delivery model. It also offers marketing packages meant to support outbound and generate inbound interest, plus sales training and recruiting. Its site states that it has no single published rate, since the price depends on the service, the structure of the engagement and the size of the team. On contract length it says terms vary by service and that larger engagements are often scoped with agreed checkpoints.
+memoryBlue sells fully managed SDR and AE teams dedicated to outbound prospecting and pipeline growth, working from an in-office delivery model. It also offers marketing packages meant to support outbound and generate inbound interest, plus sales training and recruiting. Its site states that it has no single published rate, since the price depends on the service, the structure of the engagement and the size of the team. On contract length it says terms vary by service and that larger engagements are often scoped with agreed checkpoints. Our guide to memoryBlue alternatives (https://www.beleaded.com/guides/memoryblue-alternatives/) compares other options.
 
 Built for: technology and professional services companies that want a dedicated outbound sales team without hiring one, including firms entering new markets.
 
@@ -18265,7 +18265,7 @@ Finally, check your own follow up. Outbound produces replies at odd hours from b
 
 ## Paid social firms: Meta, LinkedIn and X
 
-Paid social firms buy reach on social platforms and turn it into leads. The core work is audience choice, ad creative, the page or form behind each ad and the tracking that shows which ads produced real buyers. The firms below lead with paid media, with social platforms central to the work.
+Paid social firms buy reach on social platforms and turn it into leads. The core work is audience choice, ad creative, the page or form behind each ad and the tracking that shows which ads produced real buyers. The firms below lead with paid media, with social platforms central to the work. For LinkedIn alone, see our guide to the best B2B LinkedIn ads agencies (https://www.beleaded.com/guides/best-b2b-linkedin-ads-agencies/). For X alone, see our guide to the best B2B X ads agencies (https://www.beleaded.com/guides/best-x-ads-agencies-for-b2b/).
 
 ### Aimers
 
@@ -18290,7 +18290,7 @@ Paid social is a strong first motion when your buyers are easy to describe but h
 
 It also helps when your offer needs to be seen before it is bought. A short video, a clear before and after or a simple demo can do in a few seconds what a cold email struggles to do in a paragraph. Retargeting then keeps you in front of people who visited your site and left.
 
-The weak spot is the step after the click. A form fill from a social ad is a person who was mildly interested for a moment. If nobody calls or writes back quickly, most of those leads go nowhere and the ads get blamed. Before you hire a paid social firm, decide who replies to each lead and how fast. If nobody can, hire a firm that does that part too.
+The weak spot is the step after the click. A form fill from a social ad is a person who was mildly interested for a moment. If nobody calls or writes back quickly, most of those leads go nowhere and the ads get blamed. Before you hire a paid social firm, decide who replies to each lead and how fast. If nobody can, hire a firm that does that part too. See also our guide on how to choose a B2B paid social agency (https://www.beleaded.com/guides/how-to-choose-a-b2b-paid-social-agency/). If you are weighing a hire instead, read B2B paid social agency vs in-house (https://www.beleaded.com/guides/b2b-paid-social-agency-vs-in-house/).
 
 Paid social is a poor first motion when your budget is too small to test more than one audience. Platforms need enough spend to learn who responds. A plan that splits a small budget across three platforms usually teaches you very little.
 
