@@ -200,6 +200,9 @@ a.btn-ghost:hover::after{background-color:var(--lime)}
 @supports not (aspect-ratio:1/1){.hf-stage::before{content:"";display:block;padding-top:37.5%}}
 .hf-stage picture{display:contents}
 .hf-poster{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
+.hf-video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .3s ease;pointer-events:none}
+.hf-video.is-on{opacity:1}
+@media (prefers-reduced-motion:reduce){.hf-video{display:none}}
 @media (min-width:1101px) and (max-height:840px){
   .hf-top{padding-top:18px}
   .hero-film h1{font-size:clamp(2.5rem,1rem + 3.4vw,3.8rem)}
@@ -340,6 +343,7 @@ a.btn-ghost:hover::after{background-color:var(--lime)}
         <source media="(max-width:1023px)" srcset="/assets/hero/hero-film-std.webp?v=20261126a" width="1920" height="1080">
         <img class="hf-poster" src="/assets/hero/hero-film-wide.webp?v=20261126a" width="2400" height="900" fetchpriority="high" decoding="async" alt="Book a call. A Be Leaded calendar card for a 30 min call, with dates set out from Monday to Friday.">
       </picture>
+      <video class="hf-video" muted autoplay loop playsinline preload="none" poster="/assets/hero/hero-film-tall.webp?v=20261126a" width="1080" height="1350" aria-hidden="true" tabindex="-1" disablepictureinpicture disableremoteplayback></video>
     </div>
   </div>
   <div class="wrap hf-cta">
@@ -1144,5 +1148,16 @@ a.btn-ghost:hover::after{background-color:var(--lime)}
 <a class="book-bar" hidden href="https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&amp;utm_medium=site&amp;utm_campaign=bookbar&amp;utm_content=home" target="_blank" rel="noopener" data-cta="bookbar">Book a 30-minute call.</a>
 <p class="sr-only" role="status" id="copy-status"></p>
 
+<script>
+/* Hero film: the source is attached only after load so the webp stays the LCP image, and never for reduced motion or data saver. Phones get the tall cut, tablets the 16:9 cut, wider screens the wide cut. */
+(function(){var v=document.querySelector(".hf-video"),M=window.matchMedia;if(!v||!v.canPlayType||!M)return;
+if(M("(prefers-reduced-motion: reduce)").matches||(navigator.connection&&navigator.connection.saveData))return;
+var q=[M("(max-width:599px)"),M("(max-width:1023px)")],k="",vis=true;
+function go(){var n=q[0].matches?"tall":q[1].matches?"std":"wide";if(n!==k){k=n;v.classList.remove("is-on");v.poster="/assets/hero/hero-film-"+n+".webp?v=20261126a";v.src="/assets/hero/hero-film-"+n+"-dec2.mp4"}if(vis){var p=v.play();if(p&&p.catch)p.catch(function(){})}}
+v.addEventListener("playing",function(){v.classList.add("is-on")});
+function start(){go();q.forEach(function(m){m.addEventListener&&m.addEventListener("change",go)});
+if("IntersectionObserver"in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting;vis?go():v.pause()}).observe(v)}
+document.readyState==="complete"?start():window.addEventListener("load",start)})();
+</script>
 </body>
 </html>
