@@ -663,11 +663,12 @@
 <p class="sr-only" role="status" id="copy-status"></p>
 
 <script>
-/* Page film: loads only when it is about to scroll into view, plays only while on screen, and stays off for reduced motion or data saver. */
+/* Page film: loads only when it is about to scroll into view, plays only while on screen, and stays off on phones for reduced motion or data saver. */
 (function () {
   var mm = function (q) { return !!(window.matchMedia && window.matchMedia(q).matches); };
   var mqs = window.matchMedia ? [window.matchMedia("(max-width:599px)"), window.matchMedia("(max-width:1023px)")] : [];
-  var auto = !mm("(prefers-reduced-motion: reduce)") && !(navigator.connection && navigator.connection.saveData);
+  var phone = mm("(max-width: 599px)");
+  var auto = !phone || (!mm("(prefers-reduced-motion: reduce)") && !(navigator.connection && navigator.connection.saveData));
   /* phones get the tall cut, tablets the 16:9 cut, everything wider the wide cut */
   function want() { return mqs[0] && mqs[0].matches ? "data-tall" : mqs[1] && mqs[1].matches ? "data-std" : "data-wide"; }
   function film(hf) {
