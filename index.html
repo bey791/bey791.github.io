@@ -1164,15 +1164,16 @@ a.btn-ghost:hover::after{background-color:var(--lime)}
 <p class="sr-only" role="status" id="copy-status"></p>
 
 <script>
-/* Hero film: starts after the page has loaded, plays only while on screen, and stays off for reduced motion, data saver or a slow connection. The headline follows it. */
+/* Hero film: starts after the page has loaded and plays only while on screen. On phones it stays off for reduced motion, data saver or a slow connection. The headline follows it. */
 (function () {
   var hf = document.querySelector("[data-hero-film]"); if (!hf) return;
   var v = hf.querySelector("video"), btn = hf.querySelector("[data-hf-toggle]"); if (!v || !btn || !v.canPlayType) return;
   var mqs = window.matchMedia ? [window.matchMedia("(max-width:599px)"), window.matchMedia("(max-width:1023px)")] : [];
   var mm = function (q) { return !!(window.matchMedia && window.matchMedia(q).matches); };
-  /* no autoplay for reduced motion, data saver, or a 2G or 3G connection: the still stays and the button plays the film on request */
+  /* desktop always autoplays and loops, and the headline runs with it. Phones get no autoplay for reduced motion, data saver or a 2G or 3G connection: the still stays and the button plays the film on request. Checked once at load. */
+  var phone = mm("(max-width: 599px)");
   var conn = navigator.connection, slow = !!(conn && (conn.saveData || /(^|-)2g$|^3g$/.test(conn.effectiveType || "")));
-  var auto = !mm("(prefers-reduced-motion: reduce)") && !slow;
+  var auto = !phone || (!mm("(prefers-reduced-motion: reduce)") && !slow);
   var seen = false, stopped = !auto, picked = "";
   /* phones get the tall cut, tablets the 16:9 cut, everything wider the wide cut */
   function want() { return mqs[0] && mqs[0].matches ? "data-tall" : mqs[1] && mqs[1].matches ? "data-std" : "data-wide"; }
@@ -1194,7 +1195,7 @@ a.btn-ghost:hover::after{background-color:var(--lime)}
     new IntersectionObserver(function (en) { seen = en[0].isIntersecting; if (seen && !stopped) play(); else if (!seen && !v.paused) v.pause(); }, { threshold: 0.08 }).observe(hf);
   }
   if (document.readyState === "complete") start(); else window.addEventListener("load", function () { setTimeout(start, 120); });
-  /* Headline: the first line names a buyer and the second line answers, in step with the film's scenes. Stays still for reduced motion. */
+  /* Headline: the first line names a buyer and the second line answers, in step with the film's scenes. Stays still when the film does not autoplay, which only happens on phones. */
   var ask = document.querySelector(".hero-film h1 .hf-ask"), hl = ask && ask.parentNode.querySelector(".hl");
   if (!ask || !hl || !auto || !window.requestAnimationFrame) return;
   var ASKS = ["CEOs?", "Founders?", "Funded companies?", "Business owners?", "Marketing leaders?"], CUTS = [1.85, 4.5, 7.05, 9.2, 11.7, 14.45];
