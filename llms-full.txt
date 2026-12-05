@@ -1585,7 +1585,7 @@ We walk through the findings. We walk through those findings with you on a call.
 
 ## Meta ad account audits for dentists
 
-A dental Meta account often mixes new patient offers with treatment ads and local targeting. The audit looks at whether campaigns are split by service and place, whether the creative matches the offer and whether the booking path is tracked. It also looks at whether the audience is tight enough that spend is not reaching people who will never book. Ongoing work for this market is on our dental and med spa page (https://www.beleaded.com/industries/dental-med-spa/).
+A dental Meta account often mixes new patient offers with treatment ads and local targeting. The audit looks at whether campaigns are split by service and place, whether the creative matches the offer and whether the booking path is tracked. It also looks at whether the audience is tight enough that spend is not reaching people who will never book. Ongoing work for this market is on our dental and med spa page (https://www.beleaded.com/industries/dental-med-spa/). For a Meta program built for dental offices, see Facebook ads for dentists (https://www.beleaded.com/facebook-ads-for-dentists/).
 
 ## Meta ad account audits for med spas
 
@@ -1597,7 +1597,7 @@ A medical practice advertises in a regulated category, so copy and targeting nee
 
 ## Meta ad account audits for pharma
 
-Our team manages $100M in annual ad spend and has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms. Ongoing pharma campaign work is on our pharma paid social page (https://www.beleaded.com/pharma-paid-social-agency/).
+Our team manages $100M in annual ad spend and has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms. Ongoing pharma campaign work is on our pharma paid social page (https://www.beleaded.com/pharma-paid-social-agency/). For choosing a partner, see how to choose a pharma paid social agency (https://www.beleaded.com/guides/how-to-choose-a-pharma-paid-social-agency/). For the hire versus agency question, see pharma paid social agency vs in-house (https://www.beleaded.com/guides/pharma-paid-social-agency-vs-in-house/).
 
 ## Questions
 
@@ -2283,7 +2283,7 @@ Two different sets of limits shape this work, and they should not be collapsed i
 HIPAA is a federal rule about protected health information, and it is aimed at health care providers and their vendors, not at a social ad network's public ad policy. Whether a given list, reminder or intake record is subject to HIPAA is a question for the practice and its counsel, not a finding we make on this page. The U.S. Department of Health and Human Services publishes the current HIPAA privacy rule pages at https://www.hhs.gov/hipaa/for-professionals/privacy/index.html. Our part of the process is to keep clinical information out of the ad, the form, the audience and the event, and to send inquiries only to the practice. We do not give HIPAA advice, and we do not describe Meta approval as a substitute for the practice's own privacy review.
 Questions about business associate agreements, how long a record is kept or who inside the practice may see an inquiry are for the practice and its counsel. We will follow the process the practice sets for how inquiries are delivered and who can access the ad account. We do not use a patient list, a form response or a seated-visit note for any other practice.
 
-Buyers who want paid social work for a business-to-business pipeline, not local patient consults, can see our B2B paid social programs across Meta, LinkedIn and X at /paid-social-agency/.
+Buyers who want paid social work for a business-to-business pipeline, not local patient consults, can see our B2B paid social programs across Meta, LinkedIn and X at /paid-social-agency/. Buyers comparing agencies can read how to choose a B2B paid social agency at /guides/how-to-choose-a-b2b-paid-social-agency/.
 
 If Facebook and Instagram should be bringing the consult types you already offer, schedule a conversation. We will review your offices, your booking path and who signs off on ads.
 Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=facebook-ads-for-dentists
@@ -3288,6 +3288,7 @@ A: It shows the week's file on the direct track: outreach sent, replies received
 - /m-and-a-deal-flow/
 - /guides/best-m-and-a-deal-sourcing-firms/
 - guide to buy side deal sourcing firms (/guides/best-buy-side-deal-sourcing-firms/). For private equity teams and independent sponsors comparing firms that find companies to buy.
+- guide to search fund deal sourcing firms (/guides/best-search-fund-deal-sourcing-firms/). Published notes on firms that describe owner outreach for searchers, in alphabetical order, not a ranking.
 - /month-to-month-lead-generation/
 - /industries/m-and-a-advisors-business-brokers/
 - /services/
@@ -3989,7 +3990,7 @@ Search and ads reach companies that are already looking, and they take time to c
 
 They miss the owner who is unhappy with IT and is not searching today.
 
-Outbound fills that gap while SEO builds. Ads, when you want them, sit in paid social and search (https://www.beleaded.com/paid-social-agency/).
+Outbound fills that gap while SEO builds. Ads, when you want them, sit in paid social and search (https://www.beleaded.com/paid-social-agency/). Teams comparing outbound, paid social and inbound firms can read B2B customer acquisition agencies compared (https://www.beleaded.com/guides/best-customer-acquisition-agencies/).
 
 ## Target up to 25,000 new contacts a month
 
