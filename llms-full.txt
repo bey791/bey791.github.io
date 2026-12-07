@@ -18315,10 +18315,10 @@ Firm, model, main channels and what each firm publishes about price and terms. E
 | Martal Group | Full or partial sales team | Email, phone, LinkedIn | Not published | Fractional, full time and enterprise team structures |
 | Sales Focus Inc. | Full sales team | Inside and outside sales | Monthly fee plus commission, no commission only deals | Option to hire the team after 12 months |
 | The Sales Factory | Full or partial sales team | Phone and email | Not published | Launch or expand a team |
-| Abstrakt | Dedicated SDR program | Phone, email, LinkedIn, direct mail | Outbound BDR from $5,000 per month | One client per trade per territory for local programs |
+| Abstrakt | Dedicated SDR program | Phone, email, LinkedIn, direct mail | Outbound BDR priced per month | One client per trade per territory for local programs |
 | durhamlane | Dedicated SDR program | Outbound and lead follow up | Part fixed, part tied to agreed outcomes | Six months suggested to prove the concept |
 | memoryBlue | Dedicated SDR and AE teams | Phone, email, LinkedIn | Not published on the page we opened | Full or partial cycle support |
-| SalesRoads | Dedicated SDR program | Phone and email | $11,950 per four week engagement for one SDR | No long-term commitment, cancel anytime |
+| SalesRoads | Dedicated SDR program | Phone and email | Priced per four week engagement for one SDR | No long-term commitment, cancel anytime |
 | Belkins | Managed outbound campaign | Email, phone, LinkedIn, SMS, paid ads | Quote on request | Not published on the page we opened |
 | Callbox | Managed outbound campaign | Email, phone, LinkedIn | Scoped per campaign | Not published on the page we opened |
 | CIENCE | Managed outbound campaign | Phone, email, LinkedIn | Fixed monthly fee plus a commission per held meeting | Month to month, no long contract |
@@ -18390,7 +18390,7 @@ These firms put sales development reps on your account, backed by managers, data
 
 Abstrakt, formerly Abstrakt Marketing Group, describes itself as a business growth company that runs omnichannel outreach to book appointments. It sells three programs. Local programs serve contractors and service companies inside a defined territory, and the site says it runs one client per trade per territory so it will not run the same program for a direct competitor in your area. The national Outbound BDR program builds lists and runs phone, email, LinkedIn and direct mail across the markets you serve. Enterprise SDR/BDR provides dedicated teams for large companies, covering named accounts, new markets and channel partner recruitment.
 
-Its site lists Outbound BDR pricing starting at $5,000 per month, Inbound SDR packages from $1,000 per month, a Brand Boost package from $500 per month and the three together from $6,500 per month. Enterprise SDR/BDR is priced to the size of the team. On qualification, it says you agree what a qualified meeting means before the program starts and that each booked meeting is graded on a scorecard by a reviewer who did not make the call. Results sit in a client portal and a partner success manager reviews them with you each month.
+Its site lists monthly pricing for Outbound BDR, Inbound SDR packages, a Brand Boost package and the three together. Enterprise SDR/BDR is priced to the size of the team. On qualification, it says you agree what a qualified meeting means before the program starts and that each booked meeting is graded on a scorecard by a reviewer who did not make the call. Results sit in a client portal and a partner success manager reviews them with you each month.
 
 Built for: contractors, service firms and B2B companies selling into named territories, plus larger companies that want a dedicated phone led team with a published starting price.
 
@@ -18400,7 +18400,7 @@ Built for: contractors, service firms and B2B companies selling into named terri
 
 durhamlane describes itself as an outsourced SDR firm for complex B2B sales cycles, serving the UK, Europe and North America with native language reps. Its work covers proactive outbound, account based targeting and converting marketing leads into sales qualified ones. It also offers fully managed white labelled SDR teams and custom outbound playbooks.
 
-On handover, the site says its rep books the meeting with your seller, sends a written qualification summary, gives a verbal briefing and joins the first meeting. It reports weekly, monthly and quarterly. On price it describes a performance based model where part of the fee is fixed and part depends on outcomes agreed with you, such as accepted leads and revenue. It says campaigns can start from a few thousand per month, that its average new customer invests £10,000 to £20,000 per month and that six months should be allowed to prove the concept. Onboarding typically takes about 30 days.
+On handover, the site says its rep books the meeting with your seller, sends a written qualification summary, gives a verbal briefing and joins the first meeting. It reports weekly, monthly and quarterly. On price it describes a performance based model where part of the fee is fixed and part depends on outcomes agreed with you, such as accepted leads and revenue. It says campaigns can start from a few thousand per month and that six months should be allowed to prove the concept. Onboarding typically takes about 30 days.
 
 Built for: mid market and enterprise companies with long, complex sales cycles that want SDRs who can speak to senior buyers in several languages.
 
@@ -18420,7 +18420,7 @@ Built for: technology companies that want dedicated outbound teams with the opti
 
 SalesRoads describes itself as a sales outsourcing agency that runs outsourced SDR programs led by the phone, with email alongside. Each program includes dedicated SDRs who are not shared across accounts, plus a client strategist, an SDR performance coach, an optimization specialist and a research and data team. The firm says a program launches in 15 business days, with calling starting on the sixteenth business day.
 
-It runs two kinds of program on the same structure. In appointment setting, the SDR books a confirmed meeting with a decision maker. In lead generation, the SDR runs a discovery call first and sets a follow up with your team. Its pricing page lists $11,950 per four week engagement for one SDR and $16,750 for two, with the cost per rep falling as the team grows to six. Every program includes 500 prospect records per SDR per month, CRM integration and a live dashboard. The site says there is no long-term commitment and you can cancel at any time, while recommending a 12 week first phase. Inbound appointment setting and account reactivation are optional add ons.
+It runs two kinds of program on the same structure. In appointment setting, the SDR books a confirmed meeting with a decision maker. In lead generation, the SDR runs a discovery call first and sets a follow up with your team. Its pricing page lists a price per four week engagement for one SDR and for two, with the cost per rep falling as the team grows to six. Every program includes 500 prospect records per SDR per month, CRM integration and a live dashboard. The site says there is no long-term commitment and you can cancel at any time, while recommending a 12 week first phase. Inbound appointment setting and account reactivation are optional add ons.
 
 Built for: B2B companies that want a phone first program with a published price and a full support team behind each rep.
 
@@ -18573,10 +18573,10 @@ Cold calling, multilingual outreach or selling to a very senior buyer are skills
 
 Prices in this market are hard to compare because firms charge for different things. Before you line up quotes, work out which of these models each proposal uses.
 
-- Per rep, per period. You pay a set amount for each dedicated SDR or seller over a month or a four week cycle. SalesRoads publishes this kind of price, starting at $11,950 per four week engagement for one SDR.
+- Per rep, per period. You pay a set amount for each dedicated SDR or seller over a month or a four week cycle. SalesRoads publishes this kind of price, per four week engagement for one SDR.
 - Fixed fee plus commission. A monthly fee covers the team and a commission rewards results. CIENCE describes a commission per held meeting. Sales Focus describes a monthly fee plus a commission structure for its reps.
 - Part fixed, part tied to outcomes. Some of the fee is fixed and some depends on outcomes you agree up front, such as accepted leads or revenue. durhamlane describes this model.
-- Program packages. A named package with a starting monthly price, sometimes with add ons. Abstrakt publishes packages of this kind, with Outbound BDR from $5,000 per month.
+- Program packages. A named package with a starting monthly price, sometimes with add ons. Abstrakt publishes packages of this kind, including Outbound BDR priced per month.
 - Custom scope. The firm prices after a discovery call based on your market, channels and team size. Most enterprise providers and several campaign firms work this way.
 
 None of these is better in every case. A per rep price is easy to budget and easy to compare. A commission model shares some of the risk but needs a tight definition of what earns the commission. A custom quote can fit an unusual program well but makes side by side comparison harder.
@@ -18680,7 +18680,7 @@ Q: What is the difference between sales outsourcing and lead generation?
 A: Lead generation usually stops at a contact or a qualified lead. Sales outsourcing can go further, with reps who book meetings, run discovery and in some programs run demos and close. Many firms sell both, so check the scope of work rather than the label.
 
 Q: How much do sales outsourcing companies charge?
-A: It depends on the model. Some publish a price per rep, such as SalesRoads at $11,950 per four week engagement for one SDR. Some publish package prices, such as Abstrakt with Outbound BDR from $5,000 per month. Others combine a fixed fee with a commission or price each program after a call. Compare the full monthly cost with data, tools and management included.
+A: It depends on the model. Some publish a price per rep, such as SalesRoads, which prices one SDR per four week engagement. Some publish package prices, such as Abstrakt with its monthly Outbound BDR package. Others combine a fixed fee with a commission or price each program after a call. Compare the full monthly cost with data, tools and management included.
 
 Q: Is it cheaper to outsource sales or hire in house?
 A: It depends on your numbers. A fair comparison adds recruiting, ramp time, management, tools and turnover to the cost of a hire. It adds setup and your own management time to the cost of a firm. Then compare both against what a new customer is worth to you.
