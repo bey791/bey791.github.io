@@ -1153,6 +1153,281 @@ Or email sales@beleaded.com
 
 ---
 
+# LinkedIn Ads Agency for B2B Campaigns | Be Leaded
+
+URL: https://www.beleaded.com/linkedin-ads-agency/
+Title: LinkedIn Ads Agency for B2B Campaigns | Be Leaded
+Meta: A LinkedIn ads agency for B2B teams. We plan and run paid campaigns, set up tracking and report on the account each week. Book a 30-minute call.
+H1: LinkedIn ads agency for B2B paid campaigns
+
+LinkedIn ads agency for B2B paid campaigns
+
+By Ahmad Khan, Founder. Published and updated December 3, 2026.
+
+Be Leaded is a LinkedIn ads agency that plans and runs paid campaigns for B2B teams. We build audiences and write Sponsored Content, Message Ads, Document Ads and Thought Leader Ads. We set up the Insight Tag and Conversions API and report on the account each week. You hold the ad account.
+
+Example Software Co wrote a short brief for operations leaders who are reviewing vendor shortlists this quarter. Open the document or book a time to talk it through.
+
+A mock Sponsored Content ad plus the path from a view to a meeting. Example Software Co is made up for this picture and is not a real company.
+
+## What a LinkedIn ads agency does
+
+A LinkedIn ads agency plans, builds and runs paid campaigns inside LinkedIn Campaign Manager. The work is the ads themselves: who sees them, what they say, which format they use, how they are tracked and how the results are read with sales.
+
+Be Leaded does this as a managed program. We start from the accounts and roles you already want, then set up campaigns that can reach those people while they are on LinkedIn. We write the ads, choose the formats, build the audiences, install the tracking and sit with you each week to decide what to keep, pause or change.
+
+This is not a media plan that we hand over and leave. We work inside your ad account. You remain the account owner. LinkedIn bills the media to that account. Our work is the planning, the build, the weekly changes and the reporting.
+
+A useful partner will also tell you when LinkedIn is the wrong place for a given offer. Some products need a wider consumer audience. Some teams do not yet have a way to follow up when someone fills out a form or visits a page. In those cases we would rather say so on the first call than start campaigns that sales cannot use.
+
+- A written read of the roles, companies and offers the campaigns will support
+- Campaigns built in your LinkedIn ad account, with your Page connected
+- Audiences from LinkedIn targeting, from lists you provide and from people who already visited your site or engaged with your ads
+- Creative for the formats that fit the job, approved by you before anything goes live
+- The Insight Tag and, where your stack allows it, the Conversions API
+- A weekly review that sales can actually use, covering the period just ended
+
+## Paid LinkedIn campaigns and LinkedIn outreach are different jobs
+
+Teams often use "LinkedIn" to mean two separate kinds of work. Mixing them up leads to the wrong hire and the wrong brief.
+
+Paid LinkedIn campaigns run in Campaign Manager. They use formats such as Sponsored Content, Message Ads, Conversation Ads, Document Ads, Thought Leader Ads and Lead Gen Forms. You pay LinkedIn to place those ads in front of the people you choose. The person who sees the ad did not have to connect with you first.
+
+LinkedIn outreach is different. It is the work of sending connection notes and messages from a person's own profile. That work is about writing, timing and reply handling, often next to email. It is not bought as an ad placement.
+
+Be Leaded offers both, on separate programs. If you want outreach from your team's profiles, that lives on our page about LinkedIn outreach from your own profiles at /linkedin-lead-generation-agency/. This page covers only paid campaigns. A company can run both, and the two can support each other, but they should be scoped and measured as different jobs.
+
+When someone on your team says they want more from LinkedIn, ask which of those they mean before you write a brief. The audiences, the writing, the software and the way you score the work are not the same.
+
+## Ad formats we run
+
+LinkedIn offers several paid formats. We pick the format from the job, not from a default stack that we run for every account.
+
+### Sponsored Content
+
+This is the ad in the LinkedIn feed. It can be a single image, a carousel, a video or a document. It is usually the starting format because it can carry a clear offer to a tight audience without asking the person to accept a message. We use it for a point of view, a product story, an invitation to a page or a form.
+
+### Message Ads and Conversation Ads
+
+These arrive in LinkedIn messaging. A Message Ad is a single note. A Conversation Ad can branch, so the person chooses a path and you can send a document or a link as they go. These formats need a careful hand. People treat their inbox as private, so the copy has to earn the interruption. We use them when you have a tight list and a reason to speak to that person now, not as a blanket blast to a wide title group.
+
+### Document Ads
+
+A Document Ad lets someone open a PDF or a slide deck in the feed. This is useful when the offer is a brief, a checklist or a short research summary that a buyer might actually want to keep. The document has to be worth opening. A thin sales deck dressed up as a report will not hold attention, and it trains the audience to ignore the next one.
+
+### Thought Leader Ads
+
+These sponsor a post that already came from a person at your company, with that person's permission, rather than from the company Page alone. Buyers often give more time to a named person than to a logo. The format only works if the person is willing, the post is eligible and the voice already sounds like them. We do not invent a persona or force a post that the person would not have published.
+
+### Lead Gen Forms
+
+A Lead Gen Form sits on the ad and can be prefilled from the member's LinkedIn profile, so the person can share their details without loading a new page. This is an ad format, not a full marketing program on its own. It is useful when you want a lower friction path. It is a poor fit when you need the person to see a product walkthrough, a longer explanation or other context on your own site before they raise a hand. The choice between a form and a page is covered later on this page.
+
+### Retargeting ads
+
+The same formats can be shown again to people who already visited your site, opened a document, watched a video or submitted a form but did not take the next step. Retargeting often meets a warmer audience than a first visit, because the person has already seen you. It still needs new creative. Repeating the exact first ad is how audiences tire out.
+
+We do not run every format on day one. A new program usually starts with one or two formats, enough budget to learn and a clear next step for sales. We add formats when there is a reason, not to fill a menu.
+
+## Audiences, Matched Audiences and account based targeting
+
+The main reason teams come to LinkedIn is the professional targeting. The work is to use that targeting with care, then layer in your own lists and site activity so you are not guessing at every turn.
+
+LinkedIn lets you build audiences from company, industry, company size, job title, job function, seniority, years of experience and skills. Those filters are powerful and easy to overuse. Stacking too many of them can leave you with an audience too small to learn from. Using only a broad title, with no company or seniority limits, can spend on people who will never buy from you. We start from the roles and accounts you already sell to, then test a few clean cuts rather than one giant pile of titles.
+
+Matched Audiences let you bring your own data into the account. That can be a list of companies you want, a list of people you already know, visitors to your website or people who engaged with your ads or your Page. Website audiences depend on the Insight Tag being installed and firing. List audiences depend on the quality of the file you upload. A stale spreadsheet of every contact you have ever collected will not give you a sharp campaign.
+
+Account based work on LinkedIn is usually a Matched Audience of named companies, with role filters on top so you reach the buying group rather than everyone at the firm. This is useful when you already know the accounts that matter. It is not a shortcut if you cannot name those accounts yet. In that case we would rather tighten the industry and role filters first than pretend a vague market is a named list.
+
+Exclusions matter as much as the people you include. Current customers, your own employees, job applicants and people who already booked a meeting can all waste spend if they stay in a prospecting audience. We review exclusions at the start and again as the program runs, because the lists change.
+
+LinkedIn can also place ads off LinkedIn through the Audience Network. That placement is not the same as the LinkedIn feed. Some teams include it. Some prefer to leave it off. We decide that with you and we look at those placements on their own, so they do not hide inside the feed numbers.
+
+## Insight Tag, Conversions API and reporting signals
+
+Tracking is how you tell a useful action from a click. On LinkedIn that usually means the Insight Tag on your site, and often the Conversions API as a second path when browsers limit what a tag can see.
+
+The Insight Tag is a piece of code on your website. It helps Campaign Manager record visits, build website audiences for retargeting and count conversions you define, such as a thank you page after a form or a visit to a key URL. We help you place it, confirm it is firing and set the conversions that match the actions sales actually cares about.
+
+The Conversions API sends those events from your server as well as from the browser. This is useful when a browser blocks the tag, or when you want a more complete record of what happened after the click or the view. Setup depends on your site and your tools. We will tell you what your stack can support and what it cannot, rather than implying that every event will land perfectly.
+
+When your CRM can send a signal back, we also like to count meetings booked and opportunities created, not only form fills. LinkedIn supports offline conversions when the records can be matched. This is how you start to see whether a campaign is helping the pipeline, instead of stopping the story at the form.
+
+Be honest about the limits. A short click window will undercount a purchase that takes months and involves several people. View through numbers can overstate the role of an ad that a person barely noticed. We will show you what Campaign Manager reports, what your CRM reports and where those two views disagree. We will not dress a gap in the data as a result.
+
+## How a campaign is structured
+
+A clean structure makes the weekly review possible. When every title, offer and format sits in one campaign, you cannot tell what is working.
+
+We usually split campaigns by objective and by audience. A campaign that reaches people who already know you should not be mixed with a campaign that introduces you to a cold list. A campaign that offers a document should not share a budget and a bid strategy with a campaign that asks for a meeting. The exact split depends on how many offers you have and how much you can put into media at once.
+
+Warm audiences often come first: site visitors, people who engaged with your ads or your Page and open conversations already in the CRM when those lists can be used. Those groups tend to need less introduction. Colder prospecting comes next, once the tracking is in place and sales has a path for new records. Starting only with the most expensive cold reach is a common way to burn the first month.
+
+The media budget has to support the design. If you cannot fund more than one audience and one format at a time, you are running a single test, not a program. That can still be a fine way to start, but we will say so plainly on the call. We would rather narrow the plan than spread a thin budget across a structure it cannot fill.
+
+Bidding follows the objective you chose in Campaign Manager. We review delivery, frequency and cost as the ads run, and we change bids or budgets when the data supports it. We do not change five things on the same day and then guess which change mattered.
+
+## Creative that holds up in a professional feed
+
+LinkedIn is a professional feed. The ad has to look like it belongs next to a colleague's post. A loud banner style usually gets scrolled past.
+
+The strongest ads we see are specific. They name the role, the problem and the next step. "Learn more" without a reason gives the person nothing to judge. A short point of view, a document worth opening or a clear invitation to talk will do more than a slogan. If you sell to a buying group, different people may need different messages: the user of the product, the person who owns the budget and the person who has to live with the risk.
+
+Creative has to change. A tight audience will see the same ad often. When frequency rises or results fade, we refresh the hook, the image or the offer rather than leaving the first version up for months. Thought Leader Ads should stay in the person's own voice. We can help with a draft, but the post still has to sound like them, and they still have to approve the sponsorship.
+
+You sign off before anything goes live. We write and design. You, or the person you name, reviews the ads, the form or page and the audience plan. Nothing is submitted to LinkedIn until that review is done. If a claim in the copy needs a source or a legal read from your side, we wait for that too.
+
+## A form in the ad or a page on your site
+
+You can collect a response with a Lead Gen Form on the ad, or you can send the person to a page you own. The right choice depends on the offer, not on a house preference.
+
+A Lead Gen Form is fast. Fields can be prefilled from the LinkedIn profile, the person never has to load your site and the record can be sent to your CRM. You can add qualifying questions, but the form is still a short path. It works well when the next step is a conversation or a simple download. It works poorly when the person should see a product walkthrough, a longer explanation or other context before they raise a hand. Easy forms also collect people who were only mildly curious, so sales has to be ready to sort the records.
+
+A page on your site gives you room. You control the story, the layout and the follow up on that page. You also take on the load time, the mobile layout and the need for the Insight Tag or the Conversions API to record what happened. If the page is slow or vague, the ad cannot save it. We will look at the page, or help you plan a short one, before we send paid traffic there.
+
+Many programs use both. A document or a short offer can use a form. A request for a longer conversation can use a page that explains what the meeting is for. We will pick from the offer and from how your sales team wants to work the replies.
+
+## What we review with you each week
+
+The weekly review should be useful to marketing and to sales. A screenshot of Campaign Manager is not a review.
+
+We look at what ran, what it cost, who was reached and what those people did. Title, company, seniority and industry matter here, because they tell you whether the audience is the one you asked for. We look at which creative held attention and which did not. We look at form or page results, and at whether those records reached sales in the way you wanted.
+
+Then we look past the click. If your CRM is connected, we review meetings, opportunities and anything sales marked during the period just ended. Those figures describe that period only. They are not a forecast and they are not a claim about what the next period will do.
+
+If sales has not touched the records, that is part of the review, not a side note. An ad can only take a person so far. A form that sits in a shared inbox for a week will waste good spend. We will raise that directly and help you fix the handoff, because changing the bid will not fix a delayed reply.
+
+Each review ends with a decision: what to keep, what to pause, what to test next and whether any budget should move. You leave with that written down, not with a vague sense that things are being optimized.
+
+## How the work begins
+
+The first call is for scope. We need the accounts and roles you want, the offers you can stand behind, the tools you use and the way sales wants new records delivered.
+
+Bring what you already have. That might be a current LinkedIn ad account, a list of target companies, a sense of which offers have worked in sales conversations and the name of the person who will approve ads. If you already run campaigns, we will look at them with you on the call. We are not asking for a formal audit product here. We just want a clear picture of the starting point.
+
+After the call, we ask for access to the ad account you own, a connection to your LinkedIn Page and help from whoever can place the Insight Tag or approve the Conversions API work. We then build audiences, write creative, set up the form or page path, check the tracking and send the package to you for sign off. Nothing goes live without that sign off.
+
+Most programs go live in about three weeks. The first weeks after launch are for confirming that tracking is clean, that sales is receiving records and that the early audiences make sense. That period is not a verdict on the channel. Give the campaigns time to collect a pattern, especially if your sales cycle is long.
+
+If paid LinkedIn campaigns should be reaching the accounts and roles you already sell to, schedule a conversation. We will go over the audience, the formats, the tracking and the way sales should receive new records.
+
+## Who holds the ad account
+
+You own the LinkedIn ad account, the Page connection, the creative and the data. We work as a user on that account. We do not hold the account hostage.
+
+Ad spend is billed by LinkedIn to your account and is not part of our fee. You can see the spend in Campaign Manager at any time. The fee for our work is set on the first call, based on the scope we agree. Programs run month to month with no long-term contract.
+
+If we part ways, the account stays yours. So do the ads, the audiences you are allowed to keep and the history in Campaign Manager. We will hand off the weekly notes and the current structure so your team, or the next partner, can keep going.
+
+We will not ask you to run spend through us or to hide the account behind an agency login you cannot access. If your company needs a particular permission model, we will set that up with you at the start.
+
+## When this work is a fit
+
+This program is for B2B teams that can name the companies or roles they want, have an offer that can be explained in an ad and have someone in sales who will follow up.
+
+It is a good fit when you already sell to a defined market, you can describe the buying group and you want paid campaigns to reach those people on LinkedIn. It is also a fit when you have run LinkedIn ads before and want a cleaner structure, better tracking or a weekly rhythm that sales will actually attend.
+
+It is a poor fit when you need a wide consumer audience, when no one is available to pick up a form or a meeting request or when you are hoping ads will fix an offer that sales already cannot close. It is also the wrong page if what you actually want is outreach from a person's profile. That work is described on the outreach page linked above.
+
+We will tell you if we are the wrong firm for the brief. There is no value in starting a program that your team cannot support or that the channel cannot honestly serve.
+
+## Running LinkedIn ads next to Meta and X
+
+LinkedIn is the professional feed. Some teams also run campaigns on Meta and X. Those channels can carry a different story to a different mix of people.
+
+We also plan and run campaigns on Meta and X at /paid-social-agency/. This page does not cover that work. If you already have a program in one of those places, we will not force LinkedIn to copy it. We will ask what each channel is for and keep the measurement honest, so a result on one is not counted as a result on the other without a reason.
+
+Some buyers will see you in more than one place. That is fine. The brief still has to say which job LinkedIn is being asked to do: introduce you to a named set of accounts, stay in front of people who already visited or invite a specific role to a conversation. When that job is clear, the formats and the audiences are much easier to choose.
+
+## How to compare LinkedIn ads agencies
+
+This page is about hiring Be Leaded to run the work. If you are still comparing firms, ask the same questions of everyone, including us.
+
+Ask who will own the ad account. Ask how they report past the click, and whether they will sit with sales or only send a dashboard. Ask which formats they actually use and why, not which formats appear on a services list. Ask who writes the ads, how often creative is changed and how they treat placements off LinkedIn. Ask them to explain, in plain language, what the Insight Tag and the Conversions API can and cannot see.
+
+Ask for a view of how they would structure the first campaigns for your market, not a generic deck. A short, specific plan tells you more than a long list of logos. If a firm cannot tell you when they would turn work down, be careful.
+
+We published a comparison of B2B LinkedIn Ads firms at /guides/best-b2b-linkedin-ads-agencies/ for teams that want that side by side read. It is a guide, not this service page. Use it to shape the first call. Use this page when you want to talk about a program with us.
+
+## Mistakes that waste a LinkedIn ads budget
+
+Most wasted spend we see comes from structure and follow up, not from a single wrong bid.
+
+One campaign that holds every title, every offer and every format will not teach you anything. Measuring only clicks on a long sales cycle will make a useful campaign look weak and a noisy campaign look strong. Leaving off LinkedIn placements mixed into the feed results will hide where the money went. Running the same creative for months in a small audience will tire people out.
+
+Sending form fills to a shared inbox that no one owns is another quiet leak. So is uploading a messy list and calling it account based work. So is opening with Message Ads or Conversation Ads to a cold, wide title group. Those formats can work on a tight list with a real reason to write. They are a poor first move when you are still learning who responds.
+
+Buying a new format because it is new, rather than because it fits the job, belongs on this list too. So does starting before tracking is in place. If you cannot tell a meeting from a loose form fill, you are not ready to judge the ads, and you are not ready to scale them.
+
+## When to keep LinkedIn ads in house
+
+Not every team needs a firm for this. Some should keep the work.
+
+Keep it in house if you already have someone who lives in Campaign Manager, can write for this audience, can maintain the Insight Tag and the Conversions API and can meet sales every week. That person needs time, not a leftover hour after other channels. LinkedIn rewards that kind of attention because the audiences are tight and the creative wears out.
+
+Bring in help if that person does not exist, or if they are spread across too many channels to give this one the time it needs. Bring in help if tracking has never been set up cleanly, or if the account has been running for months without a structure sales can trust. We can also give a second read to a team that wants to keep the work and wants another pair of eyes on the plan.
+
+The decision is about capacity and skill, not about a rule that an agency is always the better path. We would rather you keep a strong in house setup than hire us for work you can already do well.
+
+## Questions
+
+Short answers about hiring a LinkedIn ads agency and how Be Leaded runs paid campaigns.
+
+Q: What does a LinkedIn ads agency do?
+A: It plans, builds and runs paid campaigns in LinkedIn Campaign Manager. That work covers audiences, creative and tracking. It also covers formats such as Sponsored Content, Message Ads, Document Ads and Thought Leader Ads, plus a regular review of the results with sales. Be Leaded does this as a managed program in the ad account you own.
+
+Q: How is this different from LinkedIn outreach?
+A: Paid campaigns are ads you buy in Campaign Manager. Outreach is connection notes and messages sent from a person's own profile. They are different jobs, with different writing, software and ways of scoring the work. We offer outreach on a separate page and keep this URL for paid campaigns only.
+
+Q: Which LinkedIn ad formats do you run?
+A: We run Sponsored Content, Message Ads, Conversation Ads, Document Ads, Thought Leader Ads, Lead Gen Forms and retargeting with those same formats. A new program usually starts with one or two, then adds more when there is a reason. The format follows the job, not a fixed menu.
+
+Q: Who owns the LinkedIn ad account and how is spend handled?
+A: You own the ad account, the creative and the data. We work as a user on that account. Ad spend is billed by LinkedIn to your account and is not part of our fee. The fee for the work is set on a 30-minute call. Programs run month to month with no long-term contract.
+
+Q: Should we use a Lead Gen Form or a page on our site?
+A: Use a Lead Gen Form when you want a short path and the next step is a conversation or a simple download. Use a page on your site when the person should see more context before they raise a hand. Many programs use both. We will choose from the offer and from how sales wants to work the replies.
+
+Q: How do you report on LinkedIn ads?
+A: Each week we review what ran, who was reached, which creative held up, what people did on the form or the page and what sales did with those records. When the CRM can send a signal back, we also look at meetings and opportunities for the period just ended. Those figures are a record of that period, not a forecast.
+
+Q: How long before we should judge the campaigns?
+A: The first weeks are for confirming that tracking is clean, that sales is receiving records and that the early audiences make sense. That period is not a verdict. Give the campaigns a full quarter before you treat the numbers as a pattern, and longer if your sales cycle itself runs past a quarter.
+
+Q: Can LinkedIn ads run next to work on Meta and X?
+A: Yes. LinkedIn can sit next to campaigns on Meta and X, as long as each channel has a clear job and you do not count the same result twice without a reason. We also run work on Meta and X on a separate program. This page covers paid LinkedIn campaigns only.
+
+## Related
+
+- /linkedin-lead-generation-agency/ (LinkedIn outreach from your own profiles): Connection notes and messages sent from your team's profiles, which is a different job from paid campaigns.
+- /guides/best-b2b-linkedin-ads-agencies/ (B2B LinkedIn Ads agencies compared): A guide for teams still comparing firms, kept separate from this service page.
+- /services/ (All services): The rest of what Be Leaded offers, if you want to set this program next to other work.
+
+## Sources
+
+Official LinkedIn product and help pages that the sections above rest on. LinkedIn updates these URLs, so check the live page before you lean on one sentence.
+
+- LinkedIn: Sponsored Content: https://business.linkedin.com/advertise/ads/sponsored-content
+- LinkedIn: Lead Gen Forms: https://business.linkedin.com/advertise/ads/sponsored-content/lead-gen-ads
+- LinkedIn: Conversation Ads: https://business.linkedin.com/advertise/ads/sponsored-messaging/conversation-ads
+- LinkedIn Ads Guide, including Thought Leader Ads: https://business.linkedin.com/advertise/ads/ads-guide
+- LinkedIn Help: Create document ads in Campaign Manager: https://www.linkedin.com/help/lms/answer/a733950
+- LinkedIn Help: Targeting options for LinkedIn Ads: https://www.linkedin.com/help/lms/answer/a420820
+- LinkedIn Help: Get started with LinkedIn Matched Audiences: https://www.linkedin.com/help/lms/answer/a421504
+- LinkedIn Help: LinkedIn Insight Tag: https://www.linkedin.com/help/lms/answer/a489169
+- LinkedIn Help: Add the LinkedIn Insight Tag to your website: https://www.linkedin.com/help/lms/answer/a418880
+- LinkedIn Help: Get started with LinkedIn Conversion Tracking: https://www.linkedin.com/help/lms/answer/a420536
+- LinkedIn Help: Set up a Conversions API integration in Campaign Manager: https://www.linkedin.com/help/lms/answer/a1657171
+- Microsoft Learn: LinkedIn Conversions API: https://learn.microsoft.com/en-us/linkedin/marketing/integrations/ads-reporting/conversions-api
+
+## Which accounts should we reach first?
+
+Tell us the companies and roles you want, the campaigns you already run and how sales should receive new records.
+
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=linkedin-ads-agency
+
+---
+
 URL: https://www.beleaded.com/paid-social-agency/
 
 - Home
@@ -1279,6 +1554,278 @@ Or email sales@beleaded.com
 
 ---
 
+# Facebook and Meta Ads Agency | Be Leaded
+
+URL: https://www.beleaded.com/facebook-ads-agency/
+Title: Facebook and Meta Ads Agency | Be Leaded
+Meta: Be Leaded is a Facebook and Meta ads agency. We plan and run Facebook and Instagram campaigns for you, from creative to lead handling. Book a 30-minute call.
+H1: Facebook and Meta ads agency run for you
+
+Facebook and Meta ads agency run for you
+
+By Ahmad Khan, Founder. Published and updated December 2, 2026.
+
+Be Leaded is a Facebook and Meta ads agency that plans and runs Facebook and Instagram campaigns for you. We handle strategy, creative, audiences, setup, tracking, landing pages, lead handling and reporting. You keep the ad account. Your team receives every inquiry.
+
+Example Company invites people nearby to request a conversation about its offer. Set a time to talk.
+
+A sample ad and the path after a form is submitted. Example Company is a fictional name used only here. A live ad also shows your brand and how to reach you.
+
+## What a Facebook and Meta ads agency does
+
+Hiring a Facebook and Meta ads agency means handing the planning and the day to day work on Facebook and Instagram to a firm, rather than building every campaign inside your own team. The useful output is not a rise in likes. It is a steady path from an ad someone actually stops on, to a form or a short page, to an inquiry your staff can act on.
+
+Be Leaded runs that work for companies that already have an offer people can say yes to and a way to handle the replies. We write the plan, produce the ads, stand up the campaigns, connect the tracking and pass each inquiry to the place you name. Your staff still owns the conversation with the person who responded. We do not sit in your inbox and speak for you.
+
+Teams look for this kind of help for a few ordinary reasons. The account may already be live and no one inside the company has time to test creative each week. The work may never have been turned on. In that case the first setup needs a clear structure before money is spent. Or the company already knows which markets it serves and wants Facebook and Instagram treated as a program rather than a side task. In each case the job is the same: keep the account tidy, keep the ads honest and keep the handoff to your team reliable.
+
+This page is about Meta placements only. Facebook and Instagram share one ads system, one pixel and one set of campaign tools. That is why the title and the heading name both Facebook and Meta. If you also want ads on LinkedIn and X, that wider mix is described on our page for Meta, LinkedIn and X campaigns (https://www.beleaded.com/paid-social-agency/). The sections below stay on Facebook and Instagram, including our sector programs.
+
+## What the program includes
+
+The program is the marketing work required to plan and run the campaigns. You keep the ad account. You choose the offers that go in market and you approve every ad before it is submitted. You also decide what a useful inquiry looks like and where that inquiry should arrive.
+
+We do the production and the account work. That includes the plan, the creative, the audiences, the campaign build, the tracking, the page or form, the route into your team and the weekly write up of what ran. The list below is the scope of a typical engagement. The exact mix is confirmed on the 30-minute call, because a practice with one office and a brand with a product catalog do not need the same setup.
+
+- A written plan for the first campaigns, including the offer, the audience and the event you want to count
+- Creative and copy for Facebook and Instagram, prepared for your review before anything goes live
+- Audience setup, including people already on lists you are allowed to use, people who visited a property you control and new audiences built from those sources
+- Campaign setup in your ad account, with names, budgets and placements agreed in advance
+- Tracking through the Meta pixel and, where your site can support it, the Conversions API
+- A lead form inside the ad or a short landing page, with one offer on each campaign
+- Handoff of each inquiry to your staff or your CRM, with alerts in the tools you already use
+- A weekly report covering what ran, what we recommend pausing and the next test
+
+Work runs month to month with no long-term contract. You can stop at the end of a month. The ad account stays yours the whole time, including after the work ends. This page does not publish a fee, because the scope changes with the number of offers, locations and catalogs in play. We talk through that on the call.
+
+## Strategy and account structure
+
+A strategy on this program is a short written plan, not a slide deck. It names the offer that will run first, the people it should reach, the event that counts as success and the way inquiries will arrive at your team. Everything else in the account is built to support that plan.
+
+We start with one offer, or a very small set, so the first campaigns can be read clearly. Mixing several offers in a single ad set makes it hard to see which one the audience actually wanted. The same is true of a budget that is split across too many unconnected campaigns on day one. The opening plan therefore keeps the structure tight: a prospecting campaign for people who do not yet know you, a way to reach people who already visited a page or opened a form and a clean naming system so the weekly review is readable.
+
+Account structure also covers the boring parts that later save time. Campaigns and ad sets are named after the offer and the audience, not after a date or a nickname only one person understands. Placements are chosen on purpose rather than left on a default that may not fit the creative. Exclusions are set so existing customers are not shown an acquisition offer unless you want that. And the events the pixel fires are limited to the ones you actually use, so the system is not optimizing for a cheap click that never becomes an inquiry.
+
+If you already have an account, the first step is to read it. We look at how campaigns are grouped, which ads are still delivering, whether tracking is complete and whether the offer in the ads still matches the offer on your page. The free Meta ad account audit (https://www.beleaded.com/paid-social-audit/) is available when you want that reading before a program starts. Findings from an audit can feed the plan, but they do not replace your approval of the first ads.
+
+## Creative and offer testing
+
+On Meta the ad does a large share of the targeting work. People scroll quickly. The image, the first line and the offer have to make sense on their own. That is why creative is treated as a core part of the program, not as decoration added at the end.
+
+We plan stills or short clips around the offer that is actually in market. The assets can come from what you already have, from a simple shoot we plan with you or from a clear product or location shot that does not invent a scene. Copy stays short. It names your company, the offer and the next step. A live ad also shows your business name. Each ad holds a single offer so the destination matches what the person just saw.
+
+Testing means changing one thing at a time when we can. A new first line, a new image or a different first question on the form each answers a single question. Ads that stop getting attention are replaced. Ads that keep earning inquiries stay in market until they fade. We do not rotate creative just to make the account look busy. We also do not claim a test will lift a number by a set amount. The weekly review is where we show what was tested and what we want to try next.
+
+Some creative is out of bounds on this program. We do not invent discounts you do not already offer. We do not write lines that pretend we already know a private fact about the viewer. We do not paste review quotes or before and after images into an ad unless you have a clear, approved reason to use them and they pass your own review. You see every ad, including variations, before it is submitted.
+
+## Audiences
+
+Audience work on Meta is a mix of who you already know, who has already shown interest and who looks like those people. The plan names which of those groups each campaign should reach and which groups should be kept out.
+
+If you have a customer list or a list of current accounts, that file can be used only when you already have permission to use it for this purpose. We do not upload a list you cannot stand behind. When a list is in good order, it can help us reach similar people or exclude people who already bought, already booked or already donated, depending on the offer. Website visitors and people who opened a form but did not finish it can be reached again from properties you control.
+
+New audiences are built from the offer and the geography you actually serve, not from a long stack of interest guesses. A tight radius around a local office is a different design from a state or national plan for a product that ships. We test a broader audience against a tighter one when the account has enough delivery to make that comparison readable. The goal is not to collect the largest audience. It is to reach people who can take the next step you named.
+
+Exclusions matter as much as inclusions. A person who just became a customer should not keep seeing the same first time offer unless you chose that on purpose. A person who already booked a consult should not be pressed by the same form the next morning. Those rules are written into the plan so the account does not spend against people you already won and so your staff is not chasing duplicates.
+
+## Campaign setup
+
+Setup is the work of turning the plan into live campaigns inside your ad account. Nothing is switched on until you have approved the creative, the destination and the path inquiries will take.
+
+We build the campaigns in your Business Manager, under names that match the plan. Budgets are set at the level you agreed, with a clear split between finding new people and reaching people who already visited. Placements are chosen to fit the creative. A square or vertical image that was made for the feed should not be forced into a placement that crops the offer off the screen.
+
+Each campaign holds one offer. If you later want a second offer in market, it gets its own campaign, its own creative and its own form or page. That is slower on day one and much easier to read on week three. It also keeps a person from submitting a form for one offer and landing in a process built for another.
+
+Launch is small on purpose. The first days are for confirming that events fire, that inquiries arrive where you said they would and that the ads are delivering in the area or market you named. We do not scale a campaign in the first days just to spend a budget. If something in the setup is wrong, it is cheaper to see that on a small delivery than on a large one.
+
+## Tracking, the pixel and the Conversions API
+
+Tracking tells Meta which events to learn from. It also tells you whether the ads are producing the inquiries you actually wanted. Without it, the system can optimize for cheap clicks or short video views that never become a form submit.
+
+The Meta pixel is a piece of code on your site that records browser events, such as a page view or a completed form. We install it or review the one you already have, then check that the events you care about fire once, with the right names and not on pages where they do not belong. A pixel that double counts, or that fires a purchase event on a thank you page that anyone can refresh, will mislead both the ads system and the weekly report.
+
+The Conversions API, often called CAPI, sends the same kinds of events from your server rather than only from the browser. That matters when browser tracking is blocked or incomplete. Where your site and your tools can support it, we set up server events and deduplicate them against the pixel so the same form submit is not counted twice. Where your site cannot support that yet, we say so on the call and work with the pixel you have, rather than pretending the setup is complete.
+
+We also agree, in writing, which events are the ones that matter. For many programs that is a form submit. For some it is a booking your team records in its own system. Store sales, donations and signed cases, when they are in scope, come from what your own tools and staff record, not from a vanity number inside Ads Manager. The weekly report uses those agreed events for the period just ended. It is a record of what happened. It is not a forecast of what will happen next month.
+
+## Landing pages, forms and lead handling
+
+The ad can only do so much. The person still has to complete a form or a short page. Someone on your side still has to pick up that inquiry. Lead handling is the part of the program that connects those two steps.
+
+A form inside the ad is brief and leaves the person in Facebook or Instagram. A short page on your site can say more about the offer before they send their details. We choose with you on the call, looking at the offer and at the inbox or CRM where your staff wants new inquiries to land. Each campaign keeps one offer and one path, so the person is not asked to choose among several unrelated asks on the same screen.
+
+The fields are limited to a name, a contact method and one routing question, such as a location, an offer or a preferred time. It does not ask for a medical history, an injury history or a payment file. Those conversations belong to your staff after they are already in touch. If a sector program has a tighter rule on what the form may ask, that rule lives on the sector page and we follow it there.
+
+Once the form is submitted, the inquiry is sent to the inbox, the desk, the CRM or the intake tool you named. We configure alerts in the tools you already use. Your team makes the first reply. We do not call or text the person who submitted the inquiry, unless a separate follow up program has been agreed in writing for that account. Speed on that first reply is mostly in your hands. Inquiries that sit overnight are harder to convert into a booked conversation, which is why the handoff path is settled before launch, not after the first form arrives.
+
+If you later want the same inquiry to update a custom audience, or to send a signed outcome back into Meta as an event, we can talk through that once the basic path is working. That kind of loop is useful only when your team is already recording outcomes in a system we can trust. It is not a day one requirement.
+
+## Reporting and the weekly review
+
+Reporting on this program is a weekly look at what ran, what it cost in media, what events and inquiries arrived and what your team recorded after that. The aim is to decide what to pause, what to keep and what to test next.
+
+A useful report is broken out by offer and, where it applies, by location or catalog. A strong offer should not hide a weak one. We include the media bill from Meta, the events the pixel and the Conversions API recorded, the inquiries your tools received and, when you share them, the downstream counts your team already keeps, such as booked conversations, orders, gifts or signed matters. Those downstream counts are yours. We do not invent them and we do not treat them as a forecast.
+
+Engagement totals such as likes, comments and low cost clicks are a weak way to read the program. Cost per inquiry can also mislead if the inquiries are a poor match or if your team cannot reach the people who submitted the form. We would rather read a smaller number of inquiries that your staff can actually handle than a large number that sits untouched. The weekly review is the place to say the volume is already more than the desk can take, so the campaigns can be slowed or paused.
+
+The review also covers creative and audience tests that finished plus the next test we recommend. You do not have to accept every recommendation. The account is yours. You can ask us to hold, cut spend or change the offer. The report describes the period just ended. It is not a scoreboard of future targets.
+
+## Who owns the ad account
+
+You own the Business Manager, the ad account, the Page, the pixel and the catalog, if you have one. Be Leaded is added as a partner with the access needed to build and manage the campaigns. That access can be removed when the work ends.
+
+This point gets missed in a surprising number of agency setups. If the ads run inside an account the firm owns, you may not be able to take the history, the audiences or the pixel with you later. We do not run your spend through an account you do not own. Partner access inside your Business Manager is the arrangement this program uses.
+
+You also keep the creative files produced for the campaigns, along with the weekly reports. If you already have an account, we work in that account rather than opening a second one without a reason. If you do not have an account yet, we help you open one in your name before the first campaign is built.
+
+Billing for media is paid by you to Meta. The media spend is not rolled into a mark up that hides the actual bill. How our fee is scoped is covered on the call, because it depends on the work above, not on a single figure published here.
+
+## Facebook, Instagram and the Meta name
+
+People still search for a Facebook ads agency. They also search for a Meta ads agency. Both queries point at the same kind of work: paid campaigns on the placements Meta owns, most often Facebook and Instagram.
+
+Meta is the company name. Facebook and Instagram are the apps where the ads appear. Messenger and the Audience Network can also carry placements, but this program is planned around Facebook and Instagram unless you ask for something else and it fits the offer. Creative is made so it can work in the feed and in the tighter formats Instagram uses, when both are in the plan.
+
+We use both names on this page so the heading matches the way people ask for the work. The campaigns themselves are built in Meta Ads Manager. If your team still says Facebook ads in conversation, that is fine. The account, the pixel and the reporting all live in the same system either way.
+
+This is also why a sector page may say Facebook ads in its title and Meta in the body, or the other way around. The dentists and personal injury pages lead with Facebook because that is how those searches are phrased. The distributors page leads with Meta. The work underneath is the same family: campaigns on Facebook and Instagram, run for you, with the account in your name.
+
+## Meta programs by market
+
+Be Leaded has a dedicated Facebook and Instagram program for several markets. Each market has its own page, with the rules and the measures that apply there. The notes below are short summaries so you can find the right page. They are not a substitute for those pages. They do not add new claims.
+
+If your market is in this list, start with the sector page. This agency page is the general program for teams whose work is Meta campaigns run for them, including companies that sit outside a single sector URL. If your market is not listed, the 30-minute call is the place to see whether the general program still fits.
+
+### Pharmaceutical brands
+
+For pharmaceutical brand teams, Meta work is planned around the product, the audience the brand is allowed to reach and the review path the brand already uses. Ads go through that review before they go live. Comment threads are watched for possible adverse event reports, because a public reply can carry information the brand has to handle. Audiences may be professional or consumer, as the brand permits. The fuller program, including platforms beyond Facebook and Instagram, is on our page for Meta campaigns for pharmaceutical brands (https://www.beleaded.com/pharma-paid-social-agency/). This summary does not add medical claims, spend figures or a review timeline.
+
+### Dental practices
+
+Dental offices use Facebook and Instagram to advertise consults they already provide, with each consult type in its own campaign so the creative and the destination stay aligned. The office holds the account. A dentist reviews every ad before it is sent to Meta. New inquiries go to the front desk. We stay out of that conversation. Booked and attended visits are read from what the office writes down for the period just ended. Reach stays around each office, with an adult only setting when the offer is cosmetic. We handle marketing only. The full program is on our page for Facebook ads for dental practices (https://www.beleaded.com/facebook-ads-for-dentists/).
+
+### Personal injury firms
+
+Injury firm campaigns on Facebook and Instagram are split by the matter types the firm already wants to take. A person looking for counsel lands on a form or a brief page, then intake at the firm receives the inquiry. The firm sets the bar for a qualified intake and for a signed matter. Counsel at the firm reviews every ad and page before launch. Reach is limited to the states and practice areas the firm names. Copy talks about the firm's services and stays silent on the viewer's condition. Be Leaded is not a law firm. Full detail is on our page for Facebook ads for personal injury firms (https://www.beleaded.com/facebook-ads-for-personal-injury-lawyers/).
+
+### Distributors and wholesalers
+
+Distributor and wholesaler campaigns on Meta are usually built for dealer or reseller recruitment, new business accounts and later ads to people who already visited a page or opened a form. Lead forms can pass into the CRM the team already uses. A customer list, when the company is allowed to use it, can support lookalike audiences or can keep current accounts out of a first time offer. The distributor page also covers the follow up after the click, because a form that sits until morning is often a lost conversation. This general agency page still treats that first reply as your team's job unless a follow up program is agreed separately. Read the detail on our page for Meta ads for distributors and wholesalers (https://www.beleaded.com/meta-ads-for-distributors/).
+
+### Retailers
+
+Retail campaigns may aim at store visits, online orders or both. Before any proposal we talk through which locations and products should carry the ads and what the team can actually measure. Product catalogs need a feed that stays in step with stock, with product identifiers that match the site. Sale messages have to match the offer that is really available. Online orders can be read with the Meta pixel and the Conversions API. Store sales, when they can be tied back at all, depend on what the point of sale system can share. The fuller discussion of feeds, promotions, click and collect and marketplace overlap is on our page for Facebook and Instagram ads for retailers (https://www.beleaded.com/retail-paid-social-agency/).
+
+### CPG brands
+
+For a CPG brand, the first question is where the sale happens: the brand's own checkout, retail distribution or both. Availability comes before spend. There is little point advertising a product a shopper cannot actually buy in the area or the channel the ad names. Product claims in the ads need support the brand already has. Measurement has to stay honest about what the pixel can see versus what a retailer later reports. Meta is the usual starting point on Facebook and Instagram. Other placements are discussed on the sector page when they are relevant. The full program is on our page for Meta ads for CPG brands (https://www.beleaded.com/cpg-paid-social-agency/).
+
+### Nonprofits
+
+Nonprofit campaigns on Facebook and Instagram treat a one time gift and a monthly gift as different asks, because the message and the page behind each one are not the same. The donation page matters as much as the ad. We measure gifts the organization records, not likes or shares. Supporter lists are uploaded only when the organization already has permission to use them for this purpose. Cause ads can fall under Meta's social issue rules, so the organization should be ready for that review. The calendar follows the organization's own appeals, not a generic season we invent. The full program is on our page for Facebook and Instagram ads for nonprofits (https://www.beleaded.com/nonprofit-paid-social-agency/).
+
+## How we start
+
+The work opens with a 30-minute call. If it looks like a fit, we gather access and assets, draft the first campaigns and wait for your approval before anything goes live. Launch timing depends on how long that review takes, so this page does not name a go live window.
+
+### The first conversation
+
+On the call we cover your market, the offers you want in market, how inquiries should arrive and whether you already have a Meta ad account. We also talk through what your team can handle in a week, because a campaign that produces more inquiries than the desk can reach is not useful. If the work is a poor fit, we say that on the call.
+
+### Account and assets
+
+You open or confirm the Business Manager and ad account in your name. We are added as a partner. You share the offers, the images or clips you already have, the page or form destination and any list you are allowed to use. If tracking is missing or incomplete, we plan that work before launch rather than bolting it on later.
+
+### Your sign off
+
+You review the creative, the destination and the handoff path. Nothing is submitted to Meta until that sign off is in hand. If a sector program needs a named reviewer, such as a dentist, counsel or a brand review team, that person is the one who signs, not a stand in.
+
+### One offer first
+
+The first live work is one offer, or a very small set, in the market you named. More offers or more locations are added after the handoff is working and your team can keep up. This keeps the first weekly reports readable.
+
+### Each week's review
+
+Once the campaigns are live, we meet the weekly cadence described above. You get a written look at what ran and a recommendation for the next test. You can ask us to hold or to change direction at any of those reviews.
+
+## When the program is a match
+
+The program fits a company that has an offer people can understand on a phone screen, a way to handle inquiries and a willingness to keep the ad account in its own name. It is a poor fit when those pieces are missing, or when the brief is really a request for a set number of leads as a condition of starting.
+
+### A match if
+
+- You want Facebook and Instagram campaigns run for you, rather than a training session on Ads Manager
+- You can name the offer that should run first and you can approve creative in a reasonable time
+- Someone on your side can reply to new inquiries, in a desk, a CRM or an intake queue
+- You are willing to hold the ad account, the Page and the pixel in your own Business Manager
+- You want the weekly reading to be inquiries and the outcomes your team records, not likes or cheap clicks
+
+### Not a match if
+
+- You need a firm to run ads inside an account you will not own
+- You want a fixed number of leads, sales or appointments as a condition of starting
+- No one on your side can take the inquiries once they arrive
+- The brief is mainly organic social posting, influencer work or a site redesign
+- You want this page to stand in for a sector program that already has tighter rules, such as pharma, dental or personal injury work
+
+If you already have ads running and mainly want a reading of the account, start with the free Meta ad account audit (https://www.beleaded.com/paid-social-audit/). If you want LinkedIn and X in the same program as Facebook and Instagram, use the page for Meta, LinkedIn and X campaigns (https://www.beleaded.com/paid-social-agency/) rather than stretching this Meta only scope.
+
+## Questions
+
+Short answers about hiring a Facebook and Meta ads agency and about how Be Leaded runs the work.
+
+Q: What does a Facebook ads agency do?
+A: A Facebook ads agency plans and runs advertising on Facebook and Instagram, which now sit under Meta. At Be Leaded that means strategy, creative, audiences, campaign setup, tracking, landing pages, lead handling and a weekly review. You keep the ad account. Your team receives the inquiries and decides what to do with each one.
+
+Q: Is a Meta ads agency the same thing as a Facebook ads agency?
+A: People use both names for the same work. Meta is the company. Facebook and Instagram are the placements where the ads appear. When Be Leaded acts as a Meta ads agency, campaigns are planned for both placements, not Facebook alone. The offer, the audience and the page or form stay aligned across them.
+
+Q: Who owns the ad account?
+A: You do. The Business Manager, the ad account, the Page and the pixel stay in your name. Be Leaded is added as a partner on that account so we can build and manage the campaigns. If the engagement ends, the account, the history and the creative files stay with you.
+
+Q: What is included when the work is run for you?
+A: The program covers strategy, creative, audiences, campaign setup, tracking (including the Meta pixel and the Conversions API where your site allows it), landing pages or lead forms, the handoff of each inquiry to your team and a weekly report. You approve the ads before they go live. The scope is agreed on the call, because it depends on the market and the offers you want in market.
+
+Q: How do you track what the ads produce?
+A: We install or review the Meta pixel and, where your site can support it, the Conversions API so browser events and server events can be reconciled. We agree with you what a useful event is, such as a form submit or a booking your team records. Weekly reports describe what ran and what those events show for the period just ended. They are a record, not a forecast.
+
+Q: Do you run Instagram ads as well as Facebook ads?
+A: Yes. The campaigns are planned as Meta campaigns, so Instagram is in scope along with Facebook. We choose placements with you based on the offer and the people you want to reach. Creative is written so it can work in both places when that is the plan.
+
+Q: How is this different from a program that also includes LinkedIn and X?
+A: This page is only about Facebook and Instagram campaigns run for you. Some teams also want ads on LinkedIn and X. That wider mix lives on a separate Be Leaded page covering Meta, LinkedIn and X. The sector pages linked above stay on the Meta work for one market.
+
+Q: How do we get started?
+A: Book a 30-minute call. We talk through your market, the offers you want in market, how inquiries should arrive and whether you already have a Meta ad account. If it looks like a fit, we gather assets, add partner access on your account, draft the first campaigns and wait for your approval before anything goes live.
+
+## Related
+
+- /paid-social-audit/ (Free Meta ad account audit): A review of a live Facebook and Instagram account, delivered in writing, plus a call to walk through what we found.
+
+- /lead-generation-services/ (Lead generation services): Outbound and inbound programs for teams that want conversations on the calendar, including work that sits beside ads.
+
+- /demand-generation-agency/ (Demand generation): A broader plan that can sit outreach, advertising and newsletters on one path toward booked conversations.
+
+- /services/ (All services): Every Be Leaded offer in one place, from outreach programs to advertising and newsletters.
+
+## Sources
+
+These Meta documents describe the pixel, the Conversions API and the advertising standards mentioned above. Meta can update them, so check the live page before you rely on a single line.
+
+- Meta Business Help: the Meta pixel (https://www.facebook.com/business/help/952192354843755)
+- Meta for Developers: the Conversions API (https://developers.facebook.com/docs/marketing-api/conversions-api/)
+- Meta Advertising Standards (https://transparency.meta.com/policies/ad-standards/)
+
+## Ready to talk through a Facebook and Meta ads program?
+
+Tell us the market, the offers you want in market and how inquiries should arrive. We will say whether the work is a fit.
+
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=facebook-ads-agency
+
+Or email sales@beleaded.com
+
+---
+
 URL: https://www.beleaded.com/paid-social-audit/
 
 - Home
@@ -1313,7 +1860,7 @@ We walk through the findings. We walk through those findings with you on a call.
 
 ## Meta ad account audits for dentists
 
-A dental Meta account often mixes new patient offers with treatment ads and local targeting. The audit looks at whether campaigns are split by service and place, whether the creative matches the offer and whether the booking path is tracked. It also looks at whether the audience is tight enough that spend is not reaching people who will never book. Ongoing work for this market is on our dental and med spa page (https://www.beleaded.com/industries/dental-med-spa/).
+A dental Meta account often mixes new patient offers with treatment ads and local targeting. The audit looks at whether campaigns are split by service and place, whether the creative matches the offer and whether the booking path is tracked. It also looks at whether the audience is tight enough that spend is not reaching people who will never book. Ongoing work for this market is on our dental and med spa page (https://www.beleaded.com/industries/dental-med-spa/). For a Meta program built for dental offices, see Facebook ads for dentists (https://www.beleaded.com/facebook-ads-for-dentists/).
 
 ## Meta ad account audits for med spas
 
@@ -1325,7 +1872,7 @@ A medical practice advertises in a regulated category, so copy and targeting nee
 
 ## Meta ad account audits for pharma
 
-Our team manages $100M in annual ad spend and has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms. Ongoing pharma campaign work is on our pharma paid social page (https://www.beleaded.com/pharma-paid-social-agency/).
+Our team manages $100M in annual ad spend and has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms. Ongoing pharma campaign work is on our pharma paid social page (https://www.beleaded.com/pharma-paid-social-agency/). For choosing a partner, see how to choose a pharma paid social agency (https://www.beleaded.com/guides/how-to-choose-a-pharma-paid-social-agency/). For the hire versus agency question, see pharma paid social agency vs in-house (https://www.beleaded.com/guides/pharma-paid-social-agency-vs-in-house/).
 
 ## Questions
 
@@ -1347,6 +1894,163 @@ A: Yes. There is no fee for the findings or the call walkthrough.
 Q: Will the audit promise leads or a cost?
 A: No. The audit does not promise leads or a cost for your account.
 
+---
+
+URL: https://www.beleaded.com/paid-social-for-medical-practices/
+
+- Home (https://www.beleaded.com/)
+- Services (https://www.beleaded.com/services/)
+- Paid social for medical practices
+
+# Paid social for medical practices on Meta
+
+By Be Leaded. Updated December 3, 2026.
+
+Be Leaded runs done-for-you Meta ads for medical practices on Facebook and Instagram. We build local campaigns, policy-aware creative, lead forms or landing pages, then reply by email, text or voice. We describe services and consult offers. We do not target people by health condition.
+
+Already running Meta ads? Start with our free Meta ad account audit (https://www.beleaded.com/paid-social-audit/).
+
+This hub covers multi-specialty paid social for practices. Dentists and med spas have their own pages: Facebook ads for dentists (https://www.beleaded.com/facebook-ads-for-dentists/) and Facebook and Instagram ads for med spas (https://www.beleaded.com/facebook-ads-for-med-spas/). For every other practice, start here and on the call we map the first service line.
+
+Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=hero&utm_content=paid-social-for-medical-practices)
+
+
+Sample Meta creative and reply sequence. Practice name and people are fictional.
+
+Northbridge Family Practice Sponsored
+New-patient consultations open this month in Brookline. Meet the care team and ask about membership options.
+Book a consult
+Learn more Request a time
+0:00 Lead form submitted with contact details only
+0:03 Text: "Hi Jordan, it's Alex at Northbridge. Tuesday morning or Thursday afternoon?"
+0:38 Voice follow-up confirms the preferred window
+1:05 Consult held on the practice calendar
+
+## What paid social covers for a practice
+
+Facebook and Instagram placements around your offices. Creative built around a clear service line. Instant forms or a focused landing page. Retargeting for people who watched a video or visited a non-clinical page, using consented signals that stay free of treatment detail.
+
+### Local Meta reach
+
+Radius and city targeting matched to where patients actually travel, with adult settings when a service line requires them.
+
+### Service-line creative
+
+One offer per campaign. Practice photos, provider intros and plain consult language. No copy that asserts a viewer has a condition.
+
+### Forms and pages
+
+Short instant forms or landing pages that ask for contact and scheduling logistics only, then pass the lead to your desk.
+
+### Fast follow-up
+
+Each inquiry gets an email, a text or a voice reply so it does not sit overnight. The practice keeps the conversation and the calendar.
+
+## How this differs from our B2B paid social work
+
+Our done-for-you paid social programs (https://www.beleaded.com/paid-social-agency/) for B2B teams focus on pipeline meetings across Meta, LinkedIn and X. This hub is for local medical and elective practices that need Facebook and Instagram campaigns aimed at consults and appointment requests. Same craft on creative and follow-up. Different buyer, different offer and different policy bar.
+
+## Policy-aware creative and targeting
+
+Health advertising on Meta has limits. We write ads that name the practice and the service. We do not use health-condition targeting language. We do not imply the viewer has a diagnosis. Tracking stays free of clinical fields. Pixel and conversion setups avoid patient portals and intake steps. Policies change, so we re-check Meta Health and Wellness standards before each launch.
+
+Topic We avoid We use
+
+### Audience
+
+Audiences built from condition labels or clinical list uploads.
+Location, age floors when required and engagement from non-clinical pages.
+
+### Copy
+
+Lines that tell the viewer what is wrong with them.
+Service descriptions and consult invitations in plain language.
+
+### Forms
+
+Questions about symptoms, medications or insurance details.
+Name, phone, email and preferred time or location only.
+
+## Specialties in this program
+
+We support dentists, med spas, concierge and direct primary care, chiropractic and physical therapy, plastic surgery, dermatology and GLP-1 clinics. Dedicated market pages ship on a fixed calendar. This hub stays the umbrella so each specialty page can go deep without competing for the same title.
+
+### Dentists and orthodontics
+
+New-patient, implant consult and aligner consult campaigns on their own page when live.
+
+### Med spas and aesthetics
+
+Adult-restricted creative for consult offers, measured on booked visits rather than vanity clicks.
+
+### Membership and specialty care
+
+Concierge, DPC, chiropractic, dermatology and other lines with policy notes that match the offer.
+
+## When outbound fits beside ads
+
+Some dental and med spa groups want reactivation and owner outreach in the same quarter as Meta. For that lane see outbound for dental and med spa groups (https://www.beleaded.com/industries/dental-med-spa/). This page stays on Facebook and Instagram ads for practices.
+
+## How a practice program runs
+
+A short discovery call, a clear first offer, creative that shows your team, then launch and weekly optimization. Programs can go live in about two weeks once the offer and creative inputs are ready. We reply to each inquiry quickly so the front desk is not starting cold.
+
+Call
+### Map the first offer
+Pick one service line and one geographic radius. Agree on the consult invite and the form fields.
+
+Build
+### Creative and review
+Ads, form or landing page and follow-up copy. Policy pass before anything spends.
+
+Launch
+### Go live and tighten
+Watch lead quality with your desk and adjust creative and delivery each week.
+
+## Questions
+
+Straight answers on scope, policy and fit.
+
+### What is paid social for medical practices?
+Done-for-you Facebook and Instagram campaigns for local practices that want consult or appointment inquiries, with forms or landing pages plus a reply after each lead.
+
+### Do you target people by health condition?
+No. We target by location and other allowed signals and we describe the service. We do not build audiences or ad copy that imply a viewer has a condition.
+
+### Is this the same as your B2B paid social page?
+No. That program is built for B2B pipeline. This hub is for local medical and elective practices. See ad programs with reply handling (https://www.beleaded.com/paid-social-agency/) for the B2B plan.
+
+### Can dental or med spa groups still get outbound?
+Yes. For outbound, reactivation and newsletters use our dental and med spa industry page. This hub stays on Meta ads for practices.
+
+### Which specialties do you support?
+Dentists, med spas, concierge and direct primary care, chiropractic and physical therapy, plastic surgery, dermatology and GLP-1 clinics, with dedicated pages as they publish.
+
+### How much does it cost?
+Programs start from $2,000 a month plus ad spend. Ad spend is paid to Meta directly and isn't part of our fee. Programs run month to month with no long-term contract. We do not publish patient or lead counts.
+
+### How soon can campaigns go live?
+Programs can go live in about two weeks once the offer and creative inputs are clear.
+
+## Related
+
+### B2B paid social with follow-up (https://www.beleaded.com/paid-social-agency/)
+B2B paid social programs when the buyer is a sales team, not a clinic waiting room.
+
+### Industries we serve (https://www.beleaded.com/industries/)
+Market pages across software, services, home services and more.
+
+### Lead generation services (https://www.beleaded.com/lead-generation-services/)
+The wider menu of outbound, ads and follow-up programs.
+
+### All services (https://www.beleaded.com/services/)
+Compare every program on one list.
+
+## Tell us which practice market you want booked.
+
+Share the specialty, the cities and the first offer. We will map a Meta plan on the call.
+
+Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=paid-social-for-medical-practices)
 ---
 
 URL: https://www.beleaded.com/meta-ads-for-distributors/
@@ -1688,7 +2392,7 @@ None of these are presented as a score against other firms. They are the points 
 
 Not every personal injury practice needs an outside team to run Meta ads. The right choice depends on who can already do the work inside the firm.
 
-Keeping the work in house makes sense when the firm already has someone who can build campaigns in Meta, write ads that counsel will approve, watch the inbox every day and sit in a weekly review of wait times and signed matters. That person needs time, not only access to the ad account. If they are already covering intake or trial work, the advertising will slip.
+Keeping the work in house makes sense when the firm already has someone who can build campaigns in Meta, write ads that counsel will approve, watch the inbox every day and sit in a weekly review of wait times and signed matters. That person needs time, not only access to the ad account. If they are already covering intake or trial work, the advertising will slip. B2B teams facing the same choice can read B2B paid social agency vs in-house (https://www.beleaded.com/guides/b2b-paid-social-agency-vs-in-house/).
 
 Hiring help is a better fit when the firm wants the ads, forms, tracking and weekly review handled for it, still inside the firm's own account, with counsel in charge of approval and intake in charge of every call and text. We do not argue that every firm must outsource. We also do not take over follow-up. The comparison is about capacity and review, not about a claim that one path always wins on signed cases.
 
@@ -1854,7 +2558,7 @@ Two different sets of limits shape this work, and they should not be collapsed i
 HIPAA is a federal rule about protected health information, and it is aimed at health care providers and their vendors, not at a social ad network's public ad policy. Whether a given list, reminder or intake record is subject to HIPAA is a question for the practice and its counsel, not a finding we make on this page. The U.S. Department of Health and Human Services publishes the current HIPAA privacy rule pages at https://www.hhs.gov/hipaa/for-professionals/privacy/index.html. Our part of the process is to keep clinical information out of the ad, the form, the audience and the event, and to send inquiries only to the practice. We do not give HIPAA advice, and we do not describe Meta approval as a substitute for the practice's own privacy review.
 Questions about business associate agreements, how long a record is kept or who inside the practice may see an inquiry are for the practice and its counsel. We will follow the process the practice sets for how inquiries are delivered and who can access the ad account. We do not use a patient list, a form response or a seated-visit note for any other practice.
 
-Buyers who want paid social work for a business-to-business pipeline, not local patient consults, can see our B2B paid social programs across Meta, LinkedIn and X at /paid-social-agency/.
+Buyers who want paid social work for a business-to-business pipeline, not local patient consults, can see our B2B paid social programs across Meta, LinkedIn and X at /paid-social-agency/. Buyers comparing agencies can read how to choose a B2B paid social agency at /guides/how-to-choose-a-b2b-paid-social-agency/.
 
 If Facebook and Instagram should be bringing the consult types you already offer, schedule a conversation. We will review your offices, your booking path and who signs off on ads.
 Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=facebook-ads-for-dentists
@@ -2727,6 +3431,218 @@ Need sellers? Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?
 
 ---
 
+URL: https://www.beleaded.com/private-equity-deal-sourcing/
+
+- Home (https://www.beleaded.com/)
+- Services (https://www.beleaded.com/services/)
+- Private equity deal sourcing
+
+# Private equity deal sourcing for PE firms and search funds
+
+Private equity deal sourcing here means confidential outreach to business owners who fit your buy box, so PE firms and search funds can start proprietary conversations before a formal sale process. Be Leaded researches targets, opens notes in your name and hands warm intros to your deal team. Your partners run diligence and the transaction.
+
+Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=hero&utm_content=private-equity-deal-sourcing)
+M&A deal flow for advisors (https://www.beleaded.com/m-and-a-deal-flow/)
+
+Buy box: niche services platforms, US lower middle market
+Business Signal Status
+
+Industrial inspection Texas, 18 years, founder owned No succession plan on file Mapping Intro booked
+Specialty logistics Illinois, 24 years, family held Second generation not in ops Mapping Replied
+Facilities maintenance Florida, 14 years, PE-ready scale Hired first COO Mapping Open to talk
+Dental support org Arizona, multi-site Owner reduced clinical days Mapping In sequence
+Environmental testing Pennsylvania, lab network Recent tuck-in interest Mapping In sequence
+
+Example buy-box target view.
+
+## Who this program is for
+
+Built for PE firms and search funds with a written buy box. Not a broker listing page, and not a substitute for a full banker coverage desk.
+
+Funds
+
+### Private equity firms
+
+Platform hunts and add-on theses where your BD calendar cannot cover every owner who fits. We open the first conversation; your investment team decides what moves.
+
+Search
+
+### Search funds
+
+When a clear thesis exists and the bottleneck is owner conversations, not another spreadsheet. Outreach stays under your name so the relationship starts with you.
+
+Not this page
+
+### Advisors and brokers
+
+Sell-side firms that need owner mandates use our broker and advisor seller program (https://www.beleaded.com/m-and-a-deal-flow/). Brokers sourcing buyers for a live listing use a separate buy-side track once that page is live.
+
+## What private equity deal sourcing means here
+
+Thesis first. Then a living target list. Then confidential notes to owners. Then screened intros your partners take. Proprietary conversations start when you reach the owner before a formal sale process crowds the room.
+
+Stage Common default This track
+
+### Universe
+
+Common default A static export from a shared database, refreshed rarely, with contacts that no longer match the thesis.
+
+This track Owners scored against your buy box: sector, size, geography, ownership and signals that a talk could be timely.
+
+### First touch
+
+Common default Generic buyer language that treats every owner like an auction already started.
+
+This track A short note from your firm, specific to the business, with no fake urgency and a clear way to decline.
+
+### Handoff
+
+Common default Raw reply dumps that burn partner time on curiosity and noise.
+
+This track Intent screened before anything hits the calendar. Your deal team meets owners who asked to talk and fit the box.
+
+## How it differs from a deal database
+
+Software helps you see companies. This program adds research capacity, sending infrastructure and reply handling so intros show up on your calendar. Pick tools when you only need data. Pick this track when the gap is owner conversations.
+
+### Buy-box lists
+Targets researched and checked before outreach, tied to the thesis you approve.
+
+### Brand-safe sending
+Email and LinkedIn under domains tied to your firm. You approve the copy.
+
+### Timing cues
+We lean toward owners where succession, management changes or scale hints make a talk more likely.
+
+### Screened replies
+Curiosity and misfits are filtered. Serious owners move forward. Every reply stays visible to you.
+
+### Intros on your calendar
+Qualified conversations book with your deal team, not with a generic setter queue.
+
+### Quiet by default
+No public owner names, no listing theater and no naming your thesis in the open without approval.
+
+## How the work runs
+From an aligned buy box to live outreach in about three weeks.
+
+- Kickoff
+### Buy box call
+Sector, geography, size, ownership and what a qualified owner conversation means for your partners.
+
+- Setup window
+### Research and infrastructure
+Map targets to the thesis, confirm contacts, stand up branded inboxes, warm them and clear the first copy with you.
+
+- Go live
+### Owner outreach
+Email and LinkedIn start at a careful pace. Replies are reviewed and intros booked.
+
+- Ongoing
+### Weekly readout
+Owners contacted, replies, intros and conversations still open.
+
+Owner approach
+
+## Specific, calm, easy to decline.
+
+Owners of durable businesses ignore loud buyer spam. They answer a person at your firm who clearly looked at the company and is not rushing a process.
+
+- A short note from a real person under your brand
+
+- One true detail about the business, never a fake buyer claim
+
+- An offer of a quiet conversation or a valuation view
+
+- Opt-outs honored immediately
+
+From jordan@northriver.pe
+To Owner, industrial inspection, Texas
+Subject Eighteen years
+
+Maria, eighteen years building an inspection practice through oil cycles is rare.
+
+I work with owners of specialty services businesses across the South. Most are not selling. Some want a quiet read on options while they still control the timeline.
+
+If a short confidential conversation would help, I am glad to set one up. Easy to say no.
+
+Jordan
+North River Partners
+
+Example first email.
+
+Clear lines
+
+## We open the door. Your deal team walks through it.
+
+Our work ends at a qualified owner introduction. Diligence, terms and close stay with your partners.
+
+- We do not advise on transactions, set valuations or negotiate terms
+
+- We do not publish owner names or pretend a process already exists
+
+- No AUM claims, no meeting quotas and no promised outcomes
+
+- We stop contact the moment an owner opts out
+
+## How this sits next to our advisor program
+
+Advisors and business brokers use how the same outreach works for brokers (https://www.beleaded.com/m-and-a-deal-flow/). PE firms and search funds use this page. Same underlying motion: confidential owner outreach. Different ICP, thesis language and examples. For deeper owner-research tactics, see reading the signs an owner may sell (https://www.beleaded.com/blog/how-to-find-business-owners-who-want-to-sell/).
+
+## Questions about PE deal sourcing
+Bring the buy box to the call.
+
+### What is private equity deal sourcing?
+It is how a PE firm or search fund builds conversations with owners who fit the buy box, often before a banker runs a process. Be Leaded covers the outbound piece: research, confidential notes in your name and screened intros your deal team takes from there.
+
+### Do you work with search funds as well as PE firms?
+Yes. The page is built for PE firms and search funds. The same owner outreach motion applies when a searcher has a clear thesis and needs calendar capacity for first conversations.
+
+### Is this the same as buying a deal sourcing platform?
+No. A platform helps you find companies. This program runs outreach under your brand and returns owner conversations. If you only need data, buy data. If you need intros, this is the track.
+
+### Do you send outreach in our firm's name?
+Yes. Sending domains sit under your brand and copy stays in your voice. You approve messages before they go. Meetings book onto your deal team's calendar.
+
+### How is this different from Be Leaded's M&A deal flow page?
+The M&A deal flow page serves advisors and business brokers. This page serves PE firms and search funds. Both open owner conversations; the ICP, thesis language and examples differ.
+
+### Who keeps the target file and reply threads?
+Your firm does. Contacts and threads remain yours. We supply research and outreach capacity for the engagement and do not treat the file as our retained asset afterward.
+
+### Who runs diligence and the transaction?
+Your partners and deal team. We stop at a qualified owner introduction. We do not value the company, negotiate terms or close the deal.
+
+### Do you work with family offices?
+This page is scoped to PE firms and search funds. Family offices sometimes run a similar buy box; ask on the call if that is your case. It is not the default ICP here.
+
+## Related
+
+Related
+### M&A deal flow for advisors
+Owner outreach for M&A advisors and business brokers. Sibling program, different ICP.
+
+See the page (https://www.beleaded.com/m-and-a-deal-flow/)
+Related
+### Owners who might sell
+Research angles for finding owners before a company is marketed.
+
+Read the post (https://www.beleaded.com/blog/how-to-find-business-owners-who-want-to-sell/)
+Related
+### Brokers and M&A advisors
+Lead generation for business brokers and advisors when that is your audience.
+
+See the page (https://www.beleaded.com/industries/m-and-a-advisors-business-brokers/)
+
+## Ready to talk about your buy box?
+
+Thirty minutes with the founder. Bring the thesis. We will say plainly whether owner outreach for PE or a search fund fits.
+
+Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=private-equity-deal-sourcing)
+Or email sales@beleaded.com
+
+---
+
 # Private Equity Deal Sourcing and Search Funds | Be Leaded
 URL: https://www.beleaded.com/search-fund-deal-sourcing/
 Updated: 2026-11-27
@@ -2859,6 +3775,7 @@ A: It shows the week's file on the direct track: outreach sent, replies received
 - /m-and-a-deal-flow/
 - /guides/best-m-and-a-deal-sourcing-firms/
 - guide to buy side deal sourcing firms (/guides/best-buy-side-deal-sourcing-firms/). For private equity teams and independent sponsors comparing firms that find companies to buy.
+- guide to search fund deal sourcing firms (/guides/best-search-fund-deal-sourcing-firms/). Published notes on firms that describe owner outreach for searchers, in alphabetical order, not a ranking.
 - /month-to-month-lead-generation/
 - /industries/m-and-a-advisors-business-brokers/
 - /services/
@@ -2979,7 +3896,7 @@ Email and LinkedIn. Calling is quoted separately.
 
 Seller outreach finds owners who may be open to a sale or a valuation. Buyer outreach finds buyers for listings you already have. Most firms run both.
 
-The seller program is off market deal flow (https://www.beleaded.com/m-and-a-deal-flow/). The same pairing is described on the page for M&A advisors and business brokers (https://www.beleaded.com/industries/m-and-a-advisors-business-brokers/), and the working steps for the buy side sit in how business brokers find buyers (https://www.beleaded.com/guides/how-business-brokers-find-buyers/).
+The seller program is off market deal flow (https://www.beleaded.com/m-and-a-deal-flow/). The same pairing is described on the page for M&A advisors and business brokers (https://www.beleaded.com/industries/m-and-a-advisors-business-brokers/), and the working steps for the buy side sit in how business brokers find buyers (https://www.beleaded.com/guides/how-business-brokers-find-buyers/). For buyers looking for companies that have not been listed, see how to find off-market businesses for sale (https://www.beleaded.com/guides/how-to-find-off-market-businesses-for-sale/).
 
 You own the list and every reply. Most programs go live in about three weeks.
 
@@ -3015,6 +3932,9 @@ Most programs go live in about three weeks. Inboxes warm up first, and nothing s
 
 **Who owns the list and the replies?**
 You own the list and every reply. When the program stops, the contacts and the threads stay with you.
+
+**What are the best buyer-seller matchmaking services in M&A?**
+Matchmaking services range from listing marketplaces to firms that contact buyers directly for a broker's listing. If you hold the mandate, direct outreach reaches strategic acquirers, search funds and PE groups who never browse a marketplace. Be Leaded runs blind first outreach in your firm's name, with detail shared only after an NDA.
 
 ## Related
 
@@ -3560,7 +4480,7 @@ Search and ads reach companies that are already looking, and they take time to c
 
 They miss the owner who is unhappy with IT and is not searching today.
 
-Outbound fills that gap while SEO builds. Ads, when you want them, sit in paid social and search (https://www.beleaded.com/paid-social-agency/).
+Outbound fills that gap while SEO builds. Ads, when you want them, sit in paid social and search (https://www.beleaded.com/paid-social-agency/). Teams comparing outbound, paid social and inbound firms can read B2B customer acquisition agencies compared (https://www.beleaded.com/guides/best-customer-acquisition-agencies/).
 
 ## Target up to 25,000 new contacts a month
 
@@ -4444,6 +5364,8 @@ Be Leaded runs lead generation for medical billing and RCM companies: we build t
 
 Target up to 25,000 new contacts a month. Programs start from $2,000 a month.
 
+Be Leaded, founded by Ahmad Khan, runs medical billing lead generation as a monthly program for billing and revenue cycle firms. We start from the specialties and states you name, write to one billing problem that practice already has and put the call on your calendar.
+
 ## Why most billing outreach gets ignored
 
 A physician owner on Reddit says he gets 20 to 30 billing pitches a month and that the offerings "sound alike and blend together."
@@ -4459,7 +5381,7 @@ Our appointment setting copy leads with those specifics in your specialty.
 
 ## Who this is for
 
-Billing and revenue cycle companies that sell to US practices, including teams based offshore. The steps you can run yourself start at who decides on a billing company (https://www.beleaded.com/industries/medical-billing-rcm/#h-rcm-decides).
+Billing and revenue cycle companies that sell to US practices, including teams based offshore. The steps you can run yourself start at who decides on a billing company (https://www.beleaded.com/industries/medical-billing-rcm/#h-rcm-decides). This page is also rcm lead generation for those same firms. We start with the practice administrator or office manager and put the call on your calendar.
 
 - US billing and RCM companies. Companies that bill US practices and want specialty and state lists.
 - Offshore and nearshore teams. Billing teams outside the US that serve US practices.
@@ -4526,7 +5448,7 @@ Proof: 400K+ emails a day of sending capacity. 99% delivery rate across programs
 
 Pay per lead marketplaces sell shared or exclusive inquiries, priced per lead. Practices often talk to several billers.
 
-Starting prices printed on October 25, 2026: Billing Direct (https://billingdirect.com/medical-billing-leads/) lists exclusive leads at $90 to $390 a lead. We do not sell pay per lead. These are exclusive leads, not the shared lists in the channel table below.
+Starting prices printed on October 25, 2026: Billing Direct (https://billingdirect.com/medical-billing-leads/) lists exclusive leads at $90 to $390 a lead. We do not sell pay per lead. These are exclusive leads, not the shared lists in the channel table below. Bought medical billing leads are often shared with other billers. We do not sell those lists. Outreach goes out in your name and the list and the reply threads stay with you.
 
 A Be Leaded program is outreach in your name, on your list. Programs start from $2,000 a month. You own the list and every reply.
 
@@ -4584,6 +5506,16 @@ Business contacts only. No patient data or PHI, ever. CAN-SPAM compliant B2B sen
 
 Week 1: specialties, states and lists, domains set up. Weeks 2 to 3: warmup and copy you approve. Then live sending and weekly review. Most programs go live in about three weeks. They can run across email, LinkedIn and cold calling (https://www.beleaded.com/cold-calling-services/), with phone work quoted separately if needed.
 
+## How we book meetings with medical billing company buyers
+
+A program starts when you name the specialties and states you serve. Week 1 is lists and sending domains. Weeks 2 to 3 are warmup and copy you approve. Then we begin live sending and a weekly review. Most programs go live in about three weeks. Email, LinkedIn and calling can all be in the plan. Phone work is quoted on its own when you want it.
+
+The first person we write is the practice administrator or office manager, then the physician owner. In a larger group we also write the revenue cycle director or CFO. A note sent to the physician first is why so many billing pitches get ignored.
+
+Each note names one specialty problem such as a denial rate, days in A/R, a clean claim rate, slow submissions or a credentialing delay. The ask is small: a look at last month's denials, not a generic audit. Cold email goes out on dedicated warmed domains. LinkedIn outreach sits beside it. Replies get a same business day response. When a practice replies, your sellers get that thread. The call is booked on your calendar.
+
+Lists are built fresh and sends are spread across the specialties, states and roles you can serve. A contact who already said no does not get the same cold sequence again. We plan to a ceiling of up to 25,000 new contacts a month. The list is practice staff only. Patient files are never part of the send.
+
 ## Questions
 
 **Should a billing company use a lead generation agency?**
@@ -4604,7 +5536,7 @@ Yes. We build US practice lists by specialty and state and write copy for US pra
 
 **Won't high volume burn through my specialty?**
 
-We spread outreach across every specialty, state and role you can serve, build each list fresh and never repeat a cold sequence to someone who declined. Target up to 25,000 new contacts a month is the ceiling we plan to.
+We spread outreach across every specialty, state and role you can serve, build each list fresh and never repeat a cold sequence to someone who declined. We plan to a ceiling of up to 25,000 new contacts a month.
 
 **How does Be Leaded keep outreach to practices compliant?**
 
@@ -4613,6 +5545,22 @@ Our sends follow CAN-SPAM on separate warmed domains: a real sender and a workin
 **Why does Be Leaded build verified lists instead of selling leads?**
 
 Pay per lead sellers sell inquiries, often to more than one biller. We run outreach in your name. You own the list and every reply.
+
+**How do you get medical billing clients?**
+
+Billing companies usually win new clients through referrals, events, purchased lists and outreach they run themselves. Be Leaded runs the direct outreach path. We start from the specialties and states you name, write to one billing problem that practice already has and put the call on your calendar. The list and every reply stay with you.
+
+**What is medical billing lead generation?**
+
+Medical billing lead generation is outreach that puts a billing or RCM firm in front of the people who choose a billing partner. On this page that work is specialty and state lists, copy about one problem the practice already has and a call booked on your calendar through email and LinkedIn.
+
+**What is rcm lead generation?**
+
+RCM lead generation is the same work aimed at revenue cycle companies: lists of US practices, a first note to the practice administrator or office manager and a call booked on your calendar. Offshore and nearshore teams that serve US practices use the same steps.
+
+**Do you sell pay per call medical leads?**
+
+No. We do not sell pay per call medical leads or pay per lead inquiries. Be Leaded handles appointment setting for billing and RCM firms. Email and LinkedIn go out in your name, phone work is quoted on its own when you want it and the call is booked on your calendar.
 
 **How much does it cost?**
 
@@ -9065,6 +10013,8 @@ By Ahmad Khan, founder of Be Leaded. Updated November 11, 2026. 4 min read.
 
 The short answer: In 2026 the B2B lead generation strategies with the best cost per meeting are still the direct ones: cold email and LinkedIn outreach for reaching a defined list of buyers, paid search for catching people already looking, and fast follow-up on inbound leads, which most companies neglect. Newsletters keep a list warm between purchases. Referrals, events and content work but are slow or hard to scale. Below is each strategy with what it costs, how fast it works and what it needs from you.
 
+Be Leaded is a US B2B outbound agency founded by Ahmad Khan. We run done-for-you cold email and LinkedIn outreach and book qualified meetings on your calendar. Calling is quoted separately.
+
 - The nine strategies at a glance
 - 1. Cold email
 - 2. LinkedIn outreach
@@ -9149,6 +10099,10 @@ Paid search produces leads within days. Cold email and LinkedIn take two to four
 **Should we hire an agency or do it in-house?**
 
 An agency is faster to start and brings the infrastructure and data. In-house makes sense once a channel is proven and the volume justifies a full-time person. If the gap is reps rather than a channel, an outsourced SDR service (https://www.beleaded.com/outsourced-sdr-team/) covers prospecting and follow-up without a full-time hire. Many companies prove the channel with a B2B lead generation agency (https://www.beleaded.com/lead-generation-services/) first. Ten of them are compared side by side in best B2B lead generation agencies (https://www.beleaded.com/guides/best-b2b-lead-generation-agencies/).
+
+**Does Be Leaded run these lead generation strategies for clients?**
+
+Be Leaded runs done-for-you cold email and LinkedIn outreach and books qualified meetings on your calendar. Paid social on Meta, LinkedIn and X is a separate program.
 
 ## Sources
 
@@ -9359,6 +10313,8 @@ M&A deal flow
 By Ahmad Khan, founder of Be Leaded. Updated November 17, 2026. 4 min read.
 
 The short answer: Owners who might sell rarely announce it. You find them by building a list of companies that fit your mandate, prioritizing the ones showing timing signals (long tenure, no named successor, a first general manager hire, a second location, a recent partner exit), and approaching the owner personally with a short, respectful note that offers a confidential conversation rather than a buyer. Done well, a sourcing program produces a steady flow of owner conversations, and the best ones never reach a listing.
+
+Be Leaded runs confidential owner outreach in the firm's name, screens replies for intent and books meetings with owners open to a sale. Buyer outreach for a listing is a separate program. See off-market deal flow for M&A advisors and business brokers (https://www.beleaded.com/m-and-a-deal-flow/).
 
 - Why off-market matters
 - Start from the mandate
@@ -10171,7 +11127,7 @@ Check a domain in your browser with the free inbox setup checker (https://www.be
 
 ## Warm up every new inbox
 
-New inboxes have no sending history, and providers treat them with suspicion. We warm every new inbox for two to three weeks before any real send, starting with a small daily volume and raising it steadily. Warmup keeps running at a low level after launch.
+New inboxes have no sending history, and providers treat them with suspicion. We warm every new inbox for two to three weeks before any real send, starting with a small daily volume and raising it steadily. Warmup keeps running at a low level after launch. Teams deciding between running this on software or with an agency can read cold email software vs agency (https://www.beleaded.com/guides/cold-email-software-vs-agency/).
 
 ## Keep volume per inbox low
 
@@ -14718,6 +15674,8 @@ Programs start from $2,000 a month
 
 Open the comparison table.
 
+Be Leaded is the US B2B outbound agency Ahmad Khan founded. We write short connection notes and the messages that follow, send them on your own profiles at a pace a person would keep, and carry every reply through until a meeting is booked. Most programs pair this with cold email. Calling is quoted separately.
+
 On this page
 
 - What Cleverly publishes
@@ -14918,6 +15876,10 @@ Programs start from $2,000 a month.
 How do I keep my LinkedIn profile safe when an agency runs outreach?
 
 Ask whose profile sends, what daily limits the agency keeps, whether any tool logs in as you, and who approves the messages. Get those answers in writing before launch.
+
+Is Be Leaded a good Cleverly alternative for done-for-you LinkedIn outreach?
+
+Yes. Be Leaded is the US B2B outbound agency Ahmad Khan founded. LinkedIn outreach is one of the channels in the program. Short connection notes and messages go out on your own profiles and are often paired with cold email. Replies are taken through to a meeting. Calling is quoted separately.
 
 Related
 
@@ -18180,7 +19142,7 @@ Built for: contractors, service firms and B2B companies selling into named terri
 
 ### memoryBlue
 
-memoryBlue sells fully managed SDR and AE teams dedicated to outbound prospecting and pipeline growth, working from an in-office delivery model. It also offers marketing packages meant to support outbound and generate inbound interest, plus sales training and recruiting. Its site states that it has no single published rate, since the price depends on the service, the structure of the engagement and the size of the team. On contract length it says terms vary by service and that larger engagements are often scoped with agreed checkpoints.
+memoryBlue sells fully managed SDR and AE teams dedicated to outbound prospecting and pipeline growth, working from an in-office delivery model. It also offers marketing packages meant to support outbound and generate inbound interest, plus sales training and recruiting. Its site states that it has no single published rate, since the price depends on the service, the structure of the engagement and the size of the team. On contract length it says terms vary by service and that larger engagements are often scoped with agreed checkpoints. Our guide to memoryBlue alternatives (https://www.beleaded.com/guides/memoryblue-alternatives/) compares other options.
 
 Built for: technology and professional services companies that want a dedicated outbound sales team without hiring one, including firms entering new markets.
 
@@ -18201,7 +19163,7 @@ Finally, check your own follow up. Outbound produces replies at odd hours from b
 
 ## Paid social firms: Meta, LinkedIn and X
 
-Paid social firms buy reach on social platforms and turn it into leads. The core work is audience choice, ad creative, the page or form behind each ad and the tracking that shows which ads produced real buyers. The firms below lead with paid media, with social platforms central to the work.
+Paid social firms buy reach on social platforms and turn it into leads. The core work is audience choice, ad creative, the page or form behind each ad and the tracking that shows which ads produced real buyers. The firms below lead with paid media, with social platforms central to the work. For LinkedIn alone, see our guide to the best B2B LinkedIn ads agencies (https://www.beleaded.com/guides/best-b2b-linkedin-ads-agencies/). For X alone, see our guide to the best B2B X ads agencies (https://www.beleaded.com/guides/best-x-ads-agencies-for-b2b/).
 
 ### Aimers
 
@@ -18226,7 +19188,7 @@ Paid social is a strong first motion when your buyers are easy to describe but h
 
 It also helps when your offer needs to be seen before it is bought. A short video, a clear before and after or a simple demo can do in a few seconds what a cold email struggles to do in a paragraph. Retargeting then keeps you in front of people who visited your site and left.
 
-The weak spot is the step after the click. A form fill from a social ad is a person who was mildly interested for a moment. If nobody calls or writes back quickly, most of those leads go nowhere and the ads get blamed. Before you hire a paid social firm, decide who replies to each lead and how fast. If nobody can, hire a firm that does that part too.
+The weak spot is the step after the click. A form fill from a social ad is a person who was mildly interested for a moment. If nobody calls or writes back quickly, most of those leads go nowhere and the ads get blamed. Before you hire a paid social firm, decide who replies to each lead and how fast. If nobody can, hire a firm that does that part too. See also our guide on how to choose a B2B paid social agency (https://www.beleaded.com/guides/how-to-choose-a-b2b-paid-social-agency/). If you are weighing a hire instead, read B2B paid social agency vs in-house (https://www.beleaded.com/guides/b2b-paid-social-agency-vs-in-house/).
 
 Paid social is a poor first motion when your budget is too small to test more than one audience. Platforms need enough spend to learn who responds. A plan that splits a small budget across three platforms usually teaches you very little.
 
