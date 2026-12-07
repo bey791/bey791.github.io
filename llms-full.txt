@@ -6278,7 +6278,7 @@ Cold email
 
 # Is cold email legal?
 
-By Ahmad Khan, founder of Be Leaded. Updated December 9, 2026. 10 min read.
+By Ahmad Khan, founder of Be Leaded. Updated October 14, 2026. 10 min read.
 
 The short answer: Cold email is legal in the United States if it follows CAN-SPAM: accurate headers, an honest subject, a clear ad disclosure, a postal address, and a working opt-out. The UK allows it to most companies without consent. Canada and Australia start from consent. EU company inboxes depend on national law.
 
@@ -6339,8 +6339,6 @@ Conspicuous publication works only if the person published the address, it is no
 The Australian Communications and Media Authority requires consent before a commercial electronic message, including when a vendor sends it, and says a message sent only to ask for consent is itself marketing. Schedule 2 treats consent as express or inferred from the relationship, and says publication of an address is not consent by itself. A published work address can count only when it meets the Schedule's tests and the message is relevant to the work.
 
 Identify yourself, include contact details, and, if a vendor sends, still name the business that authorized the message. The unsubscribe must be clear, work for at least 30 days, add no fee, and skip extra personal data or a login. ACMA says you honor it within 5 working days, and you must be able to prove the consent.
-
-If you plan to hand sending to an outside team, our comparison of sales outsourcing companies (https://www.beleaded.com/guides/best-sales-outsourcing-companies/) sets out who does this work and how each firm charges.
 
 ## A compliance checklist for B2B senders
 
@@ -8053,7 +8051,7 @@ Cold email
 
 # 45 cold email subject lines that get opened, and why
 
-By Ahmad Khan, founder of Be Leaded. Updated December 9, 2026. 3 min read.
+By Ahmad Khan, founder of Be Leaded. Updated September 24, 2026. 3 min read.
 
 The short answer: The best cold email subject lines are short (two to five words), lowercase or sentence case, specific to the recipient, and honest about what's inside. Hunter's 2026 study found subject lines of five to six words performed best and that adding one personalized detail lifted open rates to 35.4%. "Quick question" is worn out. Below are 45 subject lines we use, grouped by the job they do.
 
