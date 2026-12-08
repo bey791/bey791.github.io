@@ -3224,15 +3224,26 @@ URL: https://www.beleaded.com/ai-voice-agents/
 - Services
 - AI voice follow-up
 
-# AI voice agents that call your leads back in under a minute
+# AI voice agents built and taken live for your business
 
-Be Leaded builds AI voice agents on Retell AI and ElevenLabs. When someone fills in your form, the agent calls within a minute, answers their questions, qualifies them and books the appointment on your calendar. It works for inbound leads and customers who asked to hear from you. We don't use it for cold calls.
+By Ahmad Khan, Founder. Updated December 12, 2026.
+
+Be Leaded builds AI voice agents for any business, takes them live and sets up the integrations so you are notified the moment a lead wants something. Each agent answers when someone dials your business number, calls back leads who asked to hear from you within a minute, books them on your calendar and hands anything unusual to a person.
 
 - Agent Hi Mark, this is Rob's assistant at Copperline. You just asked for a furnace tune-up online. Is now a bad time?
 - Mark No, that's fine. How soon can someone come out?
 - Agent We have Tuesday at 9 or Wednesday at 1. Which works better?
 - Mark Wednesday.
 - Agent Wednesday at 1, and I'll text you the confirmation. Is the address still 41 Elm Street?
+
+## What an AI voice agent agency sets up for you
+
+Setup is the job. We build the agent, connect it to your tools and take it live, so your team does not have to wire anything together.
+
+- Step 1 Script and voice We write the script with you, choose a natural voice and load the answers to the questions your team hears every day. Nothing goes on a call until you have signed off on the wording.
+- Step 2 Integrations We connect the agent to the form or ad that creates the lead, to your calendar and to your CRM or inbox, and we set up the calling and texting number it uses. Nobody copies data from one tool to another.
+- Step 3 Test period Before the agent talks to a real lead, we review every test call. The build takes about two weeks from script to go live.
+- Step 4 Live and notified We take the agent live and set up an instant alert by text, email or Slack, so you hear about a lead the moment they want something. Every call is transcribed and reviewed each week.
 
 ## Speed is the whole game.
 
@@ -3262,6 +3273,42 @@ Recordings and transcripts in your inbox or CRM, reviewed weekly to improve the 
 
 Retell AI for the conversation, ElevenLabs for the voice, connected to your tools with n8n.
 
+## How the voice agent connects to your CRM and calendar
+
+n8n is the connector that carries data among your form, your calendar and your CRM, so a new lead flows in and the call record flows back.
+
+| Connection | What it does |
+| Form, ad platform or CRM | Starts the call within a minute of the lead arriving, around the clock or only in the hours you choose. |
+| Inbound calls | A caller dials your business number and reaches the voice agent. |
+| Calendar | Reads Google Calendar, Outlook or Calendly, offers times that are free and books the one the lead picks. |
+| CRM | HubSpot and Salesforce connect through n8n. Recordings and transcripts also go to your inbox. |
+| Instant alerts | A text, an email or a Slack message tells you the moment a lead qualifies, books or asks for a person. |
+| Calling and texting number | We set up the number the agent calls and texts from, and usage is billed at cost. |
+| Text confirmation | Sends the booking confirmation by text after the lead picks a time. |
+
+Retell AI runs the conversation and can pass a call to a person. ElevenLabs provides the voice. If your team already works in Zapier or Make, either can stand in for n8n on request. You can pause the agent without losing the lead, and a person on your team can test the questions by phone before anything is wired to a live form.
+
+Texts follow their own consent rules, which differ from the rules for calls. The steps are in the SMS compliance checklist, and the call side is covered in the guide on AI voice calling for B2B lead generation.
+
+## How a call hands off to booking
+
+Each call is short and has one ask. The agent does not close. It screens each lead against your buyer description and passes the meeting to your team.
+
+- Open Name, business, automated The agent says the lead's name and your business, says it is an automated assistant and asks whether now is a bad time.
+- Qualify One or two questions It skips anything the form already told it and asks one or two things that decide the match, such as who owns the problem and whether it is a priority this quarter.
+- Book Two times a person can take It offers two times from your calendar, holds the one the lead picks and confirms the email on the form.
+- Hand off A person takes over If the question is outside the script, the call transfers when someone is free. Otherwise the agent takes a message, books a time and flags the call, and you are alerted by text, email or Slack.
+
+If nobody picks up, the agent follows a short retry plan and then lets email carry the follow-up. Price and the product tour wait for the meeting.
+
+| Try | Timing | Action |
+| 1 | Right after the form arrives, inside your calling hours | The whole short script |
+| 2 | Same day, if the line went unanswered | A retry, then a brief voicemail |
+| 3 | The following business day | A final try, then email takes over |
+| Stop | When the lead says stop | The call ends, the request is logged and the number is suppressed |
+
+When the goal is a meeting with a B2B buyer, appointment setting can own the handoff after the call.
+
 The rules we follow
 
 ## Follow-up, not cold calling.
@@ -3273,6 +3320,19 @@ In the US, calls made with an artificial or AI-generated voice need the recipien
 - Calls placed within the hours you set, never late at night
 - Do-not-call requests honored immediately and logged
 - Recordings kept only as long as you need them
+
+## Where the agent fits and where it stays off
+
+Five kinds of contact. The agent stays off the last one.
+
+| Lead source | Earlier step | Agent action |
+| Website or ad form | The person filled in a form | Phones back, checks the match and offers two times |
+| Inbound request | The person requested a conversation | Follows the same script, matched to the offer they requested |
+| Inbound call | The person dialed your business number | Answers, qualifies and books on your calendar |
+| Warm reply | The person replied to an email or a LinkedIn message and requested a call | Makes the callback that was requested |
+| Cold list | Nobody requested a call | Stays off. Cold email or LinkedIn outreach is the route |
+
+A lead from a paid form is most interested in the first few minutes, a window covered in speed to lead. Set up the form, the consent line and the callback before you raise ad spend, and fix any form that does not ask for consent to call.
 
 ## Where it earns its keep
 
@@ -3294,7 +3354,50 @@ B2B demo requests
 
 Asks the three questions your sales team asks anyway, then books the right rep. The operator guide is how AI voice calling works for B2B lead generation.
 
+## What we need from you and what we track
+
+A short list on your side, and a short list of numbers we freeze before the first live call.
+
+From you
+
+- The form, ad or reply path that creates leads, with consent to call in plain words
+- Access to the calendar the agent books on, whether Google Calendar, Outlook or Calendly
+- The CRM or inbox where transcripts should land
+- Answers to the questions your team hears every day
+- A person who takes transferred calls and booked meetings
+
+What we track
+
+- Time to first dial, from form submit to the first attempt
+- Connect rate, where a person answered, divided by attempts
+- Qualified rate, against the buyer you defined in writing
+- Booked meetings and show rate
+- Opt-outs, as a check on the consent line and the opener
+
+We name no connect rate until we know the lead source, since it moves with the form, the consent and the buyer. We read transcripts weekly and change one line at a time. We add a second source or more hours only once booked meetings match your written definition.
+
+## Is it the right fit?
+
+Buyers ask this before anything else. Here is the plain answer.
+
+A fit if
+
+- Leads arrive through forms, ads or replies that asked to hear from you
+- You want every lead called back within a minute, including evenings in the hours you set
+- Someone on your team can take a transfer or a booked meeting
+- You can add consent language to the form itself
+
+Not a fit if
+
+- You want cold calls to a purchased list
+- You want a connect rate or a booking count promised before the source is known
+- Nobody can take the meetings that get booked
+
 ## Questions about AI voice agents
+
+**What does an AI voice agent agency do?**
+
+An AI voice agent agency builds the voice agent for your business, takes it live and sets up the integrations around it. At Be Leaded that covers the script, the voice, the connection to your forms, calendar and CRM, a test period, go live and notifications, so you hear about a lead the moment they want something.
 
 **What is an AI voice agent?**
 
@@ -3316,9 +3419,61 @@ It transfers to a person if one is available, or takes a message and flags the c
 
 About two weeks: script, voice, integrations and a test period where we review every call before it goes live for real leads.
 
+**What do you set up?**
+
+We build the agent, connect it to the form or ad that creates the lead, your calendar and your CRM or inbox, review every call in a test period and take it live. We also set up the notifications that tell you when a lead wants something.
+
+**How does the agent connect to our CRM and calendar?**
+
+n8n carries data among the form, the calendar and the CRM. The agent reads your calendar to offer times, books the time the lead picks and sends the confirmation by text. Recordings and transcripts go to your inbox or CRM, so the lead record shows what was said.
+
+**How will we know when a lead wants something?**
+
+We set up the integrations so you are notified the moment a lead wants something: an instant alert by text, email or Slack when a lead qualifies, books or asks for a person. Calls that need a person are flagged for follow-up, and every call is transcribed.
+
+**How does a call hand off to booking?**
+
+The agent names your business, says it is an automated assistant, asks one or two qualifying questions, offers two times a person can take and confirms the email on the form. If the question is outside the script, it transfers when someone is free, or takes a message and books a time.
+
+**Which businesses is it for?**
+
+Any business with leads who asked to hear from it, such as form fills, paid leads, inbound requests and replies that asked for a call. Home services, vehicle and equipment buying and B2B demo requests are the cases described on this page.
+
+**What do we need to provide?**
+
+The form, ad or reply path that creates leads with consent to call, access to the calendar the agent books on, the CRM or inbox where transcripts should land, answers to the questions your team hears every day and a person who takes transferred calls and booked meetings.
+
+**Is it a robocall?**
+
+No. A robocall pushes a pitch at people who never asked. This agent phones someone who requested contact, says who it works for, asks a question or two, then stops. A person who wants out ends the call, and the request is logged.
+
+**How many times does it try a lead?**
+
+Up to three attempts. The first is as close to the form as your hours allow, the second is a retry later the same day with a short voicemail and the third is the next business day. After that, email carries the follow-up. A do-not-call request stops everything at once.
+
+**Can it answer inbound calls?**
+
+Yes. A caller dials your business number and reaches the voice agent, which answers their questions, qualifies them and books the appointment on your calendar. The same transfer, message and alert rules apply as on a callback.
+
+**Which CRMs and calendars does it connect to?**
+
+HubSpot and Salesforce for the CRM, through n8n. Google Calendar, Outlook and Calendly for booking. Recordings and transcripts also land in your inbox.
+
+**Can you use Zapier or Make instead of n8n?**
+
+Yes, on request. n8n is the default connector, and Zapier or Make can stand in for it if your team already works there.
+
+**Who sets up the phone number?**
+
+We do. We set up the calling and texting number the agent uses, and usage is billed at cost.
+
+**Does it replace our sales team?**
+
+No. The agent screens each lead against your buyer description and passes the meeting to your team. Price and the product tour are for the meeting.
+
 **What does it cost?**
 
-Programs start from $2,000 a month, plus platform usage for call minutes, which is billed at cost. You'll have an exact number after a 30-minute call.
+Pricing is agreed on the first call.
 
 ## Tell us who you want to meet.
 
