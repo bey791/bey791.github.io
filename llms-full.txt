@@ -3218,6 +3218,159 @@ Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=bel
 
 ---
 
+URL: https://www.beleaded.com/sms-marketing-agency/
+
+- Home
+- Services
+- SMS marketing
+
+# SMS marketing for B2C brands
+
+By Ahmad Khan, Founder. Published and updated December 12, 2026.
+
+This page is for B2C brands that already have a customer list and want to text it. We handle SMS for subscribers who opted in, and the steps below show what is set up before the first text goes out. Email for the same list sits under Newsletters, email and SMS.
+
+## How the SMS program is set up
+
+Five things are in place before a customer gets a text.
+
+Before the first text
+
+### The five checks before a customer gets a text.
+
+- Is the sending number registered for business texting (A2P 10DLC)?
+- Did the form ask for consent in words the person could read?
+- Are STOP and HELP replies handled without anyone stepping in?
+- Is there one thread per customer, sent in reasonable hours?
+- No purchased or scraped numbers, ever
+
+## What the texting rules ask for, in plain terms
+
+This is general information, not legal advice. Ask counsel to review your consent wording before anything goes out.
+
+### Consent comes first
+
+US law, through the Telephone Consumer Protection Act, calls for prior express written consent before marketing texts go out through an automated system. In practice that means the person typed their number into your form and said yes, in plain wording, to marketing texts from your business. A pre-ticked box does not count. A scraped number does not count. A past purchase does not count unless the customer also agreed to texts.
+
+Save the wording the form showed, the time of the submission and the source. When a complaint comes in months later, that record is what answers it.
+
+### Registration before the first send
+
+Mobile carriers expect a business that texts from an ordinary 10-digit number to register the brand and the campaign first. Messages from an unregistered sender get filtered or blocked. The process takes a few days and asks for sample messages and the way people sign up, so it belongs before the first send.
+
+### STOP, HELP and sending hours
+
+A STOP reply must end the messages at once and get a single confirmation. A HELP reply should return the business name and a way to reach it. The first message names the business, and later messages respect the frequency the customer was told at opt-in. Texts go out in reasonable hours for the recipient's time zone.
+
+The step-by-step list is in our SMS compliance guide.
+
+## What a good first text carries
+
+Four things fit in one short message, and the sample at the top of this page shows them.
+
+- 1 A person's name The text comes from a named person at the brand, not from a faceless number.
+- 2 The brand name The customer can tell at a glance who is writing.
+- 3 A reason The text says why it exists and what the customer asked for or agreed to.
+- 4 The opt-out line Reply STOP to opt out appears in the first message.
+
+## Text messages B2C brands send, and when each fits
+
+Every type below goes only to people who opted in. What changes is the reason for the text.
+
+| Message type | What it says | When it fits |
+| Welcome text | Thanks the new subscriber, names the brand and says what to expect and how often. | Right after the person signs up on your form. |
+| New arrival or restock | One short note about a product the customer showed interest in. | When there is real news, not on a fixed weekly slot. |
+| Reminder | The time, the place and a way to reschedule. | Before an appointment, a pickup or a delivery window. |
+| Follow-up | A personal reply to a question or a request for an offer. | The same day the customer asked. |
+| Win-back | A short check-in with an easy way to say yes or stop. | When a customer has gone quiet for a while. |
+
+One conversation per customer is easier to follow than several overlapping campaigns. When a customer replies, a person should read the answer and write back in the same thread. A text that reads like a person following up gets a different reception than a broadcast.
+
+## Questions to ask any SMS marketing agency
+
+Bring these to the first call, whoever you hire.
+
+Before you sign
+
+### Eight questions, in the order they matter.
+
+- Where did every number on the list come from?
+- What did the form say when the person agreed to texts?
+- Is the business number registered for A2P 10DLC before the first send?
+- What happens when someone replies STOP or HELP?
+- Who writes the texts, and who approves them before they go out?
+- Which hours do texts go out, and in whose time zone?
+- Who answers when a customer replies?
+- What gets reported after each send?
+
+## What to look at after each send
+
+Read the same few numbers every time and change one thing before the next send.
+
+Replies show whether the text read like a person. Clicks and bookings show whether the offer was worth acting on. Opt-outs show whether the list, the timing or the frequency is wrong, and a rise in opt-outs after one send is a reason to look at that send before the next. Complaints and carrier filtering show whether the registration and the wording are holding up.
+
+Compare a segment with itself from one send to the next rather than with another brand's figures, because a list built from a loyalty program behaves differently from a list built from a lead form.
+
+## Where texts fit next to email
+
+Texts are short and personal. Email carries the longer story. Most brands with a list need both.
+
+A text suits a time-sensitive nudge to a customer who agreed to hear from you: a back-in-stock note, an appointment reminder or a reply to a question they asked. A newsletter suits the longer story, the new arrival or the useful tip. Welcome and re-engagement flows connect the two, so a new subscriber hears from the brand in a sensible order.
+
+People who have not asked to hear from you stay off the text list. For new prospects, cold email is the route. Newsletters, campaign email and automations for the same list are covered under Newsletters, email and SMS, and designed issues are in the newsletter gallery.
+
+## Questions about SMS marketing
+
+**Is SMS marketing legal?**
+
+Yes, under three conditions: each person gave prior express written consent, the sending number is registered for A2P 10DLC and every opt-out is honored automatically. A business that texts people who never agreed risks TCPA claims, and those are counted message by message. This is general information, not legal advice.
+
+**Do I need 10DLC registration to text customers?**
+
+Yes, when the texts come from an ordinary 10-digit US number. Carriers filter or block messages from senders that never registered. Registration goes through The Campaign Registry, usually by way of the texting provider, ahead of the first send.
+
+**Can I text someone who filled in a lead form?**
+
+Only when the form plainly said texts would follow and the person agreed to that. The consent wording belongs on the form, because a link to a privacy policy is not enough on its own.
+
+**What is the one-to-one consent rule?**
+
+A rule from the FCC that would have made every consent name one specific seller. A court threw it out in January 2025 and the FCC removed it in July 2025, so the older standard of prior express written consent still governs. Consent collected on your own form, for your own business, was the safe route before the rule and remains so.
+
+**What hours can texts go out?**
+
+Reasonable hours in the recipient's time zone, and a few states set tighter limits than the federal rules for calls. Our sends stay between 9 AM and 7 PM local time, apart from a conversation the customer began.
+
+**What should the consent language on a form say?**
+
+The form should tell the person, in plain words, that marketing texts from your business are coming and roughly how often. It should add that agreeing is not required to buy, that message and data rates may apply, and that STOP ends the texts while HELP gets assistance. Counsel should read the wording before it goes live.
+
+**How often should a brand text?**
+
+Tell people how often at opt-in and keep to it. Fewer texts with a clear reason hold a list better than frequent ones, and the right pace depends on the brand and its list.
+
+**What is set up before the first text?**
+
+Registration, consent capture, STOP and HELP handling, sending hours and a list with no purchased or scraped numbers. The five steps are listed near the top of this page.
+
+**Which brands is this page for?**
+
+Consumer brands with a customer list to work, texting people who opted in.
+
+**Can texts and email run together?**
+
+Yes. Email can carry the longer story and a text the short follow-up, as long as the person agreed to each. The email side is described under Newsletters, email and SMS.
+
+## Tell us about your customer list.
+
+Thirty minutes with the founder. Bring the list, the form it came from and what you want the texts to do.
+
+Or email sales@beleaded.com
+
+Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=bookbar&utm_content=sms-marketing-agency)
+
+---
+
 URL: https://www.beleaded.com/ai-voice-agents/
 
 - Home
