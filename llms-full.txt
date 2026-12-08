@@ -3065,7 +3065,9 @@ URL: https://www.beleaded.com/newsletter-agency/
 
 # Newsletters people open, written and sent for you
 
-Be Leaded is a newsletter and email marketing agency. We design, write and send newsletters, run campaign and lifecycle email, and handle SMS for subscribers who opted in. The newsletters we run average a 49 to 51% open rate and a 99% delivery rate.
+By Ahmad Khan, Founder. Updated December 12, 2026.
+
+Be Leaded is a newsletter and email marketing agency. We design, write and send newsletters, run campaign and lifecycle email, and handle SMS for subscribers who opted in. It is for B2B and B2C brands with a list to work.
 
 ## Recent results
 
@@ -3085,7 +3087,7 @@ Sends in 30 days on one client account, three campaigns a week.
 
 Spam complaint rate on that account over the same period.
 
-Figures from August and September 2026. For comparison, MailerLite's 2025 benchmark put the median open rate at 43.46% across 3.6 million campaigns ( source).
+Figures from August and September 2026. For comparison, MailerLite's 2025 benchmark put the median open rate at 43.46% across 3.6 million campaigns (source).
 
 ## What's included
 
@@ -3157,6 +3159,95 @@ Email newsletters for the brand, plus text follow-up for people who asked for an
 
 See the newsletter gallery
 
+## Newsletters for B2C brands with a customer list
+
+A sample issue and the texts that go with it, designed for an example brand. Hover to scroll the issue, click to read it in full.
+
+### What a B2C brand newsletter carries
+
+A good consumer newsletter earns the open before it asks for a sale. The sample leads with one product story, adds a short useful note, signs off with a personal line from a named sender and ends with a few product tiles. Nothing in it is priced or discounted, because the issue is meant to be worth reading on its own.
+
+Consumer lists behave differently from B2B lists. Subscribers arrive from a purchase, a sign-up form or a loyalty program, they read on phones and many see only the sender name and the preview line before they decide. The first screen has to work on its own.
+
+### What gets a newsletter opened
+
+### A sender people recognize
+
+For a consumer brand that is usually a named person at the brand, not a team inbox.
+
+### A subject line that says what's inside
+
+A customer scanning a crowded inbox opens the one that tells them what they get.
+
+### One idea per issue
+
+One product story or one useful tip, with a single button to follow.
+
+### A clean list
+
+Customers who stopped opening are better re-engaged or removed than left to drag placement down.
+
+### A schedule readers expect
+
+The same day and time each send, so the newsletter becomes a habit.
+
+### Design that survives every inbox
+
+Text that still reads when images are off, since many shoppers open on a phone with images blocked.
+
+Email newsletter best practices goes through the same points in more detail.
+
+### B2B and B2C newsletter cadence
+
+Cadence is how often an issue goes out, and the right answer depends on who is reading. A B2B reader often opens a newsletter between meetings, looks for one useful point and moves on, so a steady weekly or twice-monthly send fits most of them. A consumer reader decides in a second on a phone, and a brand that texts the same list has to count every message that reaches that person, not only the emails. The question to settle first is not how often you can write, but how often the reader wants to hear from you.
+
+A few things decide the pace. How much genuinely new material the brand has each month sets the ceiling. Seasonal products and events pull sends forward around a launch or a holiday, and pull them back in quiet weeks. The cost of unsubscribes matters too: a list that hears from you too often drifts toward the exit, and a list that hears from you too rarely forgets the name.
+
+For B2C brands, a simple pattern is a regular newsletter on a fixed day plus occasional extras tied to news the customer cares about. For B2B, a fixed day and a fixed time matter more than volume, because the reader builds a habit around it. Whichever audience you serve, write the cadence down, tell subscribers what to expect and review it after a few sends. If unsubscribes climb after you raise the frequency, go back one step before you change the content.
+
+### List growth sources that respect consent
+
+A list grows well when each person chose to join it. The sources that hold up over time are sign-up forms on the website, a checkbox at checkout or on a contact form that is not pre-ticked, an event or webinar registration that asks whether the person wants the newsletter, a referral from an existing subscriber and content that people ask to receive. Each of these leaves a record of what the person agreed to.
+
+Sources to avoid are purchased lists, scraped contacts and lists rented from another business. People on them never asked to hear from the brand, they complain more often and their complaints hurt delivery for everyone else on the list. For consumer brands, a text list is separate from the email list: a customer can agree to emails without agreeing to texts, so the opt-in for texts has to be its own clear step.
+
+It helps to write down where each subscriber came from. When a segment goes quiet or a complaint arrives, that record shows which source is worth more effort and which one to stop using.
+
+### How to judge a newsletter partner
+
+Before you hire anyone, ask who owns the list and the sending domain, because the answer should be you. Ask who writes each issue, who approves it and how long approval takes. Ask how the partner handles bounces, complaints and unsubscribes, and how the report after each send is presented. A partner should be able to explain each of those in plain words.
+
+Look at samples. A sample shows whether the writing sounds like the brand, whether the design reads on a phone and whether there is a clear next step at the end. Ask for a sample that matches your audience, a B2B reader or a consumer, since the tone and length differ. Ask what happens if you want to leave, and whether the list and the template come with you.
+
+### What a sample issue should show
+
+A sample issue should show the sender name and the preview line a reader sees first, a headline that says what the issue is about, one main story and one useful note. It should have a single clear button, a personal line from a named sender and a footer with an unsubscribe link and the reason the reader is getting it. If the brand also texts, a matching text should show the same offer in fewer words.
+
+Check the sample with images turned off. The text should still make sense, because many readers open email that way. Check it on a phone as well as on a desktop, and look for a label if the sample uses an example brand, so nobody mistakes it for a real customer.
+
+### Newsletter and SMS on one list
+
+The same customer can get a newsletter every week or every two weeks and an occasional text, as long as they agreed to both. Consent for email and consent for texts are separate, so each one is captured and recorded on its own. The SMS section below covers how texting is set up.
+
+### Questions to ask a newsletter agency for a consumer brand
+
+- Who writes in the brand's voice, and who approves each issue before it goes out?
+- How is the list cleaned and segmented before the first send?
+- How are unsubscribes, bounces and complaints handled?
+- What does the sending domain look like, and is it authenticated?
+- What does the report show after each send, and what changes in the next one?
+- How is consent kept apart for email and for SMS?
+
+### A retail program we have run
+
+Specialty tile retailer
+
+### Campaign emails for a retailer
+
+Campaign emails built to the brand's standards, with animated product visuals that render in the major inboxes.
+
+The outdoor cooking retailer and vehicle buying service programs are in the formats above.
+
 SMS
 
 ## Texts for people who asked to hear from you.
@@ -3207,6 +3298,34 @@ Yes, with consent. In the US, marketing texts need the recipient's prior express
 **What does it cost?**
 
 Programs start from $2,000 a month. The price depends on how often you send, how many audiences you have and whether SMS is included. You'll get an exact number after a 30-minute call.
+
+**Do you work with B2C brands?**
+
+Yes. Programs we have run include a recurring newsletter for an outdoor cooking retailer, email newsletters with text follow-up for a vehicle buying service and campaign emails for a specialty tile retailer. The B2B programs are described above.
+
+**What does a B2C newsletter look like?**
+
+The sample on this page is an issue for an example home fragrance shop: one product story, a short care note, a personal line from a named sender and three product tiles, with a text message that goes with it. It is a design sample, not a real business.
+
+**Can a brand run a newsletter and SMS on one list?**
+
+Yes, as long as each person agreed to both. Email consent and text consent are separate, so each is captured and recorded on its own. The SMS section on this page lists how texting is set up.
+
+**How is a newsletter different from promotional email?**
+
+A newsletter earns attention with something worth reading, on a schedule readers expect. A promotional email asks for one action around an offer. Most consumer brands send both, and campaign email is part of the program.
+
+**How often should a B2C brand send a newsletter?**
+
+Often enough to stay familiar and rarely enough that readers do not tune out. A regular newsletter on a fixed day, plus occasional extras tied to news the customer cares about, is a simple pattern. Write the cadence down, tell subscribers what to expect and review it after a few sends.
+
+**How should a list grow?**
+
+Through sources where each person chose to join: website sign-up forms, an opt-in that is not pre-ticked at checkout or on a contact form, event registrations that ask about the newsletter and referrals. Purchased, scraped and rented lists are best avoided, because those people never asked to hear from the brand.
+
+**What should a sample issue show?**
+
+The sender name and preview line, a headline that says what the issue is about, one main story, a single clear button, a personal line from a named sender and a footer with an unsubscribe link. It should still read with images turned off and on a phone.
 
 ## Tell us who you want to meet.
 
