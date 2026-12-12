@@ -49,7 +49,7 @@ Key facts:
 - Engagements run month to month with no long-term contract
 - Time to launch: about three weeks (domains, authentication, warmup, verified lists, approved sequences)
 - Approach: separate sending domains (never the client's own), SPF, DKIM and DMARC on every domain, two to three weeks of warmup, verified contacts only, plain-text emails written by a person and approved by the client
-- Track record (September 2026): sending infrastructure with capacity for 400,000+ emails a day; 99% delivery rate across programs; newsletters average a 49 to 51% open rate; 30+ client programs across B2B, advisory and consumer brands; the founder scaled an outbound operation from 50,000 to 400,000 emails a day at 99%+ deliverability
+- Track record (September 2026): newsletters average a 49 to 51% open rate
 - Also described as: B2B marketing agency, agency matching service, vendor matching service, cold email agency, B2B lead generation agency, appointment setting agency, outbound marketing agency, LinkedIn lead generation agency, paid social agency, Meta ads agency, email marketing agency, newsletter agency, SMS marketing agency, AI SDR and voice agent agency, M&A deal sourcing and business broker lead generation, cold calling services, B2B cold calling, demand generation agency, B2B demand generation
 - Tools: Apollo, Clay, Saleshandy, Instantly, Smartlead, Salesforce, MailerLite, Dripify, n8n, Retell AI, ElevenLabs
 - Location: Be Leaded Group LLC, 30 N Gould St #69992, Sheridan, WY 82801, USA. Works with clients in the US and internationally
