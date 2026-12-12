@@ -25,7 +25,7 @@ URL: https://www.beleaded.com/
 - Your market 1,000 accounts researched Every dot is a company that fits your buyer. We build the list from your ideal customer profile and research each account before it enters the system.
 - Research 940 verified List, verify, enrich. Addresses are checked before a single send and every person gets a line written for them. Bounce rates stay under 2%.
 - Be Leaded runs everything inside the ring The team in the US and the systems behind it. Strategy, copy, infrastructure, sending, replies and booking all run from here, and the weekly report comes back to you from here.
-- Infrastructure 6 inboxes, 2 domains, warm Separate sending domains with SPF, DKIM and DMARC, two to three weeks of warmup, and blocklist checks every morning. The same setup scales past 400,000 emails a day.
+- Infrastructure 6 inboxes, 2 domains, warm Separate sending domains with SPF, DKIM and DMARC, two to three weeks of warmup, and blocklist checks every morning.
 - Channels 3,760 touches, five channels Email, LinkedIn, paid ads, SMS and AI voice, timed together. The lines sweeping out to your market are touches going to real people, in their time zone.
 - Conversations 96 replies, 32 positive The green lines coming back are replies. A person reads and answers each one the same business day. Positive replies go to booking, not-nows go into next quarter's follow-up.
 - Outcomes Meetings on your calendar Qualified meetings land on your calendar with context. You take the meeting and close. Every week, the numbers come back to the center and the list, the copy and the volume get adjusted.
@@ -58,21 +58,9 @@ Programs run for
 
 ## Built for scale
 
-400K+
-
-Emails a day of sending capacity across our infrastructure.
-
-99%
-
-Delivery rate across the programs we run.
-
 49 to 51%
 
 Average open rate on the newsletters we run.
-
-30+
-
-Client programs across B2B, advisory and consumer brands.
 
 Figures as of September 2026.
 
@@ -81,7 +69,7 @@ Want more meetings with the right buyers? Book a 30-minute call (https://calendl
 - Input Your target list
 - 01 Targeting 1,000 accounts We build the list from your ideal customer: title, company size, industry, region and buying signals. Every account is researched before it enters the system.
 - 02 Verification 940 valid Every address is verified before a single send. Catch-alls and unknowns stay off the list, which is how bounce rates stay under 2%.
-- 03 Infrastructure 6 inboxes, 2 domains Separate sending domains set up for you with SPF, DKIM and DMARC, warmed for two to three weeks and checked against blocklists every morning. The same infrastructure scales past 400,000 emails a day.
+- 03 Infrastructure 6 inboxes, 2 domains Separate sending domains set up for you with SPF, DKIM and DMARC, warmed for two to three weeks and checked against blocklists every morning.
 - 04 Sequencer 3,760 touches Three emails and one LinkedIn touch per person, written for your buyer and sent 8 AM to 5 PM in their time zone. Personalized first lines, never a template blast.
 - 05 Replies 96 replies, 32 positive Every reply is read and answered the same business day. Positive replies go to booking. Not-nows go into a follow-up for next quarter, so nothing is wasted.
 - 06 Calendar Qualified meetings land on your calendar with context: who they are, what they said and what they want to talk about. Reminders go out so they show up.
@@ -190,7 +178,7 @@ Infrastructure
 
 ## Built like a network, not a mailbox.
 
-Every program runs across many small domains and inboxes, each carrying a little, so no single one ever carries enough to get noticed. That's how the same setup scales to 400,000 emails a day.
+Every program runs across many small domains and inboxes, each carrying a little, so no single one ever carries enough to get noticed.
 
 Lime bars are replies. Hover a domain, an inbox or a provider to trace its routes.
 
@@ -350,21 +338,9 @@ Voice agents that call new leads back within a minute, answer questions and book
 ### Off-market deal flow
 Owner outreach in your firm's name, and meetings with owners open to a sale, a recapitalization or a valuation.
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 Not sure which program fits? Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mid&utm_content=services) and we'll match a channel mix to your market.
 
@@ -425,21 +401,9 @@ A cold email agency finds the buyers you name, sends plain-text email from separ
 
 Verified lists, warmed domains, and plain-text sequences. We handle replies and put qualified meetings on your calendar, with the context your team needs.
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=cold-email-agency)
 
@@ -551,21 +515,9 @@ A working conversation about your buyer and your market, not a sales demo.
 
 Bring your offer, a rough picture of the buyer, and any lists or past campaigns you already have. No slides, and nothing to sign on the call.
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 These numbers are as of September 2026. The engagements behind them are on our work page (https://www.beleaded.com/work/), with client names kept private.
 
@@ -605,9 +557,9 @@ Volume and tools
 
 ## Any volume you need. Never at the cost of the inbox.
 
-We keep daily volume per inbox low and ramp new inboxes slowly. When a program needs more reach, we add inboxes and domains instead of pushing harder through the ones we have. That's how the same infrastructure runs 400K+ emails a day without losing placement.
+We keep daily volume per inbox low and ramp new inboxes slowly. When a program needs more reach, we add inboxes and domains instead of pushing harder through the ones we have.
 
-Target up to 25,000 new contacts a month. Delivery holds at 99% on those sends.
+Target up to 25,000 new contacts a month.
 
 How we protect deliverability (https://www.beleaded.com/cold-email-deliverability/)
 
@@ -701,7 +653,7 @@ No. We register separate sending domains that point back to your brand, so your 
 
 **How many emails do you send?**
 
-It depends on the size of your market. Each new inbox is warmed for two to three weeks and kept to a low daily volume, and we add inboxes rather than push more through each one. Our infrastructure can send 400K+ emails a day, so volume is never the limit. Your market is.
+It depends on the size of your market. Each new inbox is warmed for two to three weeks and kept to a low daily volume, and we add inboxes rather than push more through each one. Volume is never the limit. Your market is.
 
 **What counts as a qualified meeting?**
 
@@ -766,21 +718,9 @@ B2B appointment setting services find buyers who match your definition, run the 
 
 30 minutes: fit for your market + what a campaign looks like. No pitch deck.
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 You will get an exact number after the call. Outreach runs on separate domains, so your company domain never carries cold volume.
 
@@ -862,7 +802,6 @@ A straight path from a written buyer to a meeting on your calendar. Most program
 
 Cold email leaves from separate domains with SPF, DKIM and DMARC. Your company domain stays on the mail your customers already expect. LinkedIn, when we use it, runs from your team's own profiles. We do not send both channels on the same day, and a reply on either one stops the other. You approve every sequence before it sends. Catch-all and unverifiable addresses, customers, open opportunities, and anyone who already said no stay off the list.
 
-As of September 2026, the infrastructure on our work page (https://www.beleaded.com/work/) has capacity for 400K+ emails a day, a 99% delivery rate, and 30+ client programs.
 
 ## Outsourced appointment setting: what you hand over and what you keep
 
@@ -918,21 +857,9 @@ Phone work is quoted as its own program.
 
 LinkedIn alongside email is included when the program calls for it. See demand generation (https://www.beleaded.com/demand-generation-agency/) when the job is demand rather than a held meeting. Paid ads, SMS, and AI voice are separate programs. Ad spend is paid to the platform. Voice minutes are billed at cost. If you only want the warm reply handed to your team, say so on the call. The fee follows that scope. Sending domains we set up for cold volume stay off your company domain.
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 Pricing
 
@@ -977,7 +904,7 @@ Client names stay private unless a client agrees otherwise. These are engagement
 
 - Outbound for an Arizona advertising agency (https://www.beleaded.com/work/#eng-adagency). Verified lists, a plain-text sequence in the agency's voice, and replies put on the partners' calendars.
 
-- Sending infrastructure scaled to 400K+ emails a day (https://www.beleaded.com/work/#eng-scale), with delivery at 99%. That is the capacity behind the programs, not a meeting tally.
+- That is the capacity behind the programs, not a meeting tally.
 
 References are available. Ask on the call and we will connect you with a current client. The full set, including newsletter work that is not appointment setting, is on work (https://www.beleaded.com/work/).
 
@@ -3065,17 +2992,13 @@ URL: https://www.beleaded.com/newsletter-agency/
 
 # Newsletters people open, written and sent for you
 
-Be Leaded is a newsletter and email marketing agency. We design, write and send newsletters, run campaign and lifecycle email, and handle SMS for subscribers who opted in. The newsletters we run average a 49 to 51% open rate and a 99% delivery rate.
+Be Leaded is a newsletter and email marketing agency. We design, write and send newsletters, run campaign and lifecycle email, and handle SMS for subscribers who opted in. The newsletters we run average a 49 to 51% open rate.
 
 ## Recent results
 
 49 to 51%
 
 Average open rate across the newsletters we run.
-
-99%
-
-Delivery rate across the newsletters we run.
 
 ~34,000
 
@@ -4142,9 +4065,6 @@ Book a 30 minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=bele
 
 ## Capacity behind the program
 
-400K+ Emails a day of sending capacity
-99% Delivery rate across programs
-30+ Client programs
 
 ## Questions about buyer outreach
 
@@ -4347,7 +4267,7 @@ Compare quotes on held, qualified demos. Zenbee's example: a $200 headline price
 
 ## Proof you can check
 
-49 to 51% open rate on newsletters, 99% delivery, 400,000 emails a day, 30-plus client programs. Illustrative examples are on the work page.
+49 to 51% open rate on newsletters. Illustrative examples are on the work page.
 
 ## Software categories
 
@@ -4520,10 +4440,7 @@ Channels: cold email (https://www.beleaded.com/cold-email-agency/) and demo book
 
 ## Sending infrastructure behind the program
 
-- 400K+ emails a day of sending capacity
-- 99% delivery rate across programs
 - 49 to 51% average open rate on newsletters
-- 30+ client programs
 
 Examples on the work page are illustrative.
 
@@ -4696,7 +4613,7 @@ Moments when a company reconsiders its IT provider:
 
 Tell us your region and size range. We will show you the list on the call.
 
-Sending capacity: 400K+ emails a day of sending capacity. 99% delivery rate across programs. 49 to 51% average open rate on newsletters. 30+ client programs.
+Sending capacity: 49 to 51% average open rate on newsletters.
 
 ## What counts as a qualified MSP lead
 
@@ -4908,10 +4825,7 @@ Replies are worked inside the thread and the call goes on your recruiter's calen
 
 The strip shows sending capacity, delivery rate, the newsletter open rate, and a count of client programs.
 
-- 400K+ Emails a day of sending capacity
-- 99% Delivery rate across programs
 - 49 to 51% Average open rate on newsletters
-- 30+ Client programs
 
 ## Contract, temp to perm, and direct hire
 
@@ -5047,21 +4961,9 @@ Every lead called back within a minute.
 ### Newsletters, email and SMS
 Newsletters people open.
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 Selling to home services businesses? Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=industries-home-services) and we'll map who signs off on the work.
 
@@ -5143,21 +5045,9 @@ Newsletters people open.
 ### AI voice follow-up
 Every lead called back within a minute.
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 Selling to dental practices or med spas? Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mid&utm_content=industries-dental-med-spa) and we'll chart a path to the owners.
 
@@ -5290,10 +5180,7 @@ A quarterly note for owners and referral partners who said not now, so the relat
 
 These four figures describe capacity and delivery across programs. Your mandate gets its own read on the call.
 
-- 400K+ Emails a day of sending capacity
-- 99% Delivery rate across programs
 - 49 to 51% Average open rate on newsletters
-- 30+ Client programs
 
 ## How we keep it confidential
 
@@ -5447,21 +5334,9 @@ Qualified meetings on your calendar.
 ### Newsletters, email and SMS
 Newsletters people open.
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 Want more conversations with firms that need your services? Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mid&utm_content=industries-professional-services) and we'll size the firm list we'd build.
 
@@ -5541,21 +5416,9 @@ Newsletters people open.
 ### Paid social and search
 Ads with the follow-up built in.
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 Want outbound you can resell under your own brand? Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=industries-marketing-agencies-white-label) and we'll spell out the white-label handoff.
 
@@ -5680,7 +5543,7 @@ The copy is written only from those specialties, states, titles, and changes. A 
 
 Cold email on dedicated warmed domains. Our newsletters average a 49 to 51% open rate. The setup is cold email deliverability. Replies handled the same business day (speed to lead). LinkedIn to administrators and owners. AI voice follow up for warm replies.
 
-Proof: 400K+ emails a day of sending capacity. 99% delivery rate across programs. 49 to 51% average open rate on newsletters. 30+ client programs.
+Proof: 49 to 51% average open rate on newsletters.
 
 ## Pay per lead vs a monthly program
 
@@ -5923,18 +5786,6 @@ References available. Ask on the call and we'll connect you with a current clien
 
 ## Track record
 
-30+
-
-Client programs across B2B, advisory and consumer brands.
-
-400K+
-
-Emails a day of sending capacity across our infrastructure.
-
-99%
-
-Delivery rate across the programs we run.
-
 49 to 51%
 
 Average open rate on the newsletters we run.
@@ -5977,7 +5828,7 @@ An ongoing monthly retainer, with outreach running across all three audiences.
 
 Outbound infrastructure
 
-### Scaling outbound from 50,000 to 400,000 emails a day
+### Scaling outbound emails a day
 
 #### The brief
 
@@ -5989,10 +5840,8 @@ Multi-domain sending infrastructure across Google Workspace and Microsoft inboxe
 
 #### Where it landed
 
-Deliverability reached 99% or better as volume grew, and booked demos still came from that volume.
+Booked demos still came from that volume.
 
-- Emails a day: 400K
-- Deliverability: 99%+
 
 B2B demand generation firm
 
@@ -6282,21 +6131,9 @@ A defined program for a fixed monthly fee. Best when you want outbound running e
 - Weekly reporting
 - Target up to 25,000 new contacts a month
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 Want a quote for your market? Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mid&utm_content=pricing) and we'll scope a program for it. Programs start from $2,000 a month.
 
@@ -6537,7 +6374,7 @@ No. We send from separate domains that we set up, warm and monitor every day. Yo
 
 **How many emails do you send?**
 
-It depends on your market. Each inbox sends 25 to 50 cold emails a day and we add inboxes and domains as a program grows. Our infrastructure can carry more than 400,000 emails a day.
+It depends on your market. Each inbox sends 25 to 50 cold emails a day and we add inboxes and domains as a program grows.
 
 **Is cold email legal?**
 
@@ -6660,7 +6497,7 @@ URL: https://www.beleaded.com/glossary/
 - Cold email: An unsolicited business email to someone who hasn't heard from you before, sent one to one with a specific reason. Distinct from a newsletter, which goes to people who subscribed. Read more
 - Cost per meeting: Total program cost divided by qualified meetings held. The number that matters more than cost per lead or cost per click. Read more
 - Deliverability: Whether email reaches the inbox rather than spam or the void. Decided by authentication, sender reputation, list quality, content and volume. Read more
-- Delivery rate: The share of emails accepted by the receiving server. Not the same as inbox placement, which is where the email lands once accepted. Be Leaded's programs hold a 99% delivery rate. Read more
+- Delivery rate: The share of emails accepted by the receiving server. Not the same as inbox placement, which is where the email lands once accepted. Read more
 - DKIM: DomainKeys Identified Mail. A cryptographic signature added to each email and checked against a key published in the sender's DNS, proving the message wasn't altered in transit. Read more
 - DMARC: Domain-based Message Authentication, Reporting and Conformance. A DNS policy that tells receivers what to do when SPF and DKIM fail and where to send reports. Required by Gmail, Yahoo and Microsoft for bulk senders, with p=none the minimum. Read more
 - Domain reputation: A mailbox provider's running score of a sending domain, built from complaint rates, bounces, engagement and authentication history. Visible in Google Postmaster Tools. Read more
@@ -6924,10 +6761,7 @@ Questions worth asking an agency before a contract are the 12 questions in the c
 
 The figures under this heading are ours. They are not rows from the survey.
 
-- 400K+: Emails a day of sending capacity
-- 99%: Delivery rate across programs
 - 49 to 51%: Average open rate on newsletters
-- 30+: Client programs
 
 Our team runs Email, LinkedIn and cold calling (https://www.beleaded.com/cold-calling-services/), and on the first call we agree whether we book the meeting or pass the warm reply to your team.
 
@@ -7030,7 +6864,7 @@ Split the replies before you treat a higher percentage as progress. "Not interes
 
 If the mail is in spam, the reply rate is measuring the folder. Pause that inbox. Confirm SPF, DKIM, and DMARC pass and align with the From domain, then check warmup, volume per inbox, bounces, complaints, and links. The order of those checks is in why cold emails go to spam. The records are in the SPF, DKIM and DMARC guide. Do not rewrite the first line while those checks are failing.
 
-Google's email sender guidelines expect a spam rate below 0.3% for mail to personal Gmail accounts. In Postmaster Tools, stay under 0.10%, and treat 0.30% as the line you do not cross. Our infrastructure holds a 99% delivery rate. Below that line, fix authentication, the list, or volume before the copy. Hunter's May 2026 report found custom domains replied 108% higher than free mailboxes, and mail without open tracking replied at 7.4%, against 4.4% with tracking. Use your own sending domain. Turn the pixel off.
+Google's email sender guidelines expect a spam rate below 0.3% for mail to personal Gmail accounts. In Postmaster Tools, stay under 0.10%, and treat 0.30% as the line you do not cross. Fix authentication, the list, or volume before the copy. Hunter's May 2026 report found custom domains replied 108% higher than free mailboxes, and mail without open tracking replied at 7.4%, against 4.4% with tracking. Use your own sending domain. Turn the pixel off.
 
 Email one can be plain text: no image, no attachment, and no calendar URL. A link can wait until they have answered. Tracking domains are a common reason a plain seed reaches the inbox and the tracked copy does not. A working opt-out, and a real postal address, belong on the message so someone who wants out does not have to click report spam. Country rules for that line are in is cold email legal.
 
@@ -7097,13 +6931,13 @@ Write down what you changed. If you rewrite the first line, swap the list, and a
 | 5. Follow-up | Two more touches that add a fact, then a stop | Email one | The later notes are not bumps |
 | 6. Volume | More inboxes, not a higher daily count on a tired inbox | Everything above | The segment's reply rate is one you would run again |
 
-Step 1 is still open if delivery is off the 99% line our infrastructure holds. Hunter's 20 to 49 emails per inbox per day is a ceiling, not a quota. If the rate does not move, go back up the table.
+Step 1 is still open if delivery is off. Hunter's 20 to 49 emails per inbox per day is a ceiling, not a quota. If the rate does not move, go back up the table.
 
 Read interested replies beside the total. Sort a yes the same day. The sheet needs the segment sentence, the definition, people who got email one, total replies, interested replies, complaints, and the one change allowed next week. Do not buy a bigger list, switch tools, or email five people at one account to escape a flat week.
 
 One segment, five weeks, no results claimed: split a mixed file, keep the email, then remove the calendar link, then add two follow-ups that each carry a new fact, and only then add inboxes. If it is not worth repeating, change the offer or the title. Do not scale a second segment in that same week.
 
-Across 30-plus client programs, the order is placement, list, ask, then volume. The copy is approved before it sends. Skipping to volume produces a low rate and a tired domain in the same month.
+The order is placement, list, ask, then volume. The copy is approved before it sends. Skipping to volume produces a low rate and a tired domain in the same month.
 
 ## When the rate stays low after that order
 
@@ -7385,7 +7219,7 @@ Read which list hit. An IP can be listed while the domain is clean, or the rever
 
 - Repeat the seed test. Resume low, and raise volume only while placement holds.
 
-Be Leaded runs this diagnosis on infrastructure with capacity for 400,000+ emails a day, 99% delivery rate, 30+ client programs. Domains, authentication, warmup, and list checks in the cold email program follow this order.
+Be Leaded runs this diagnosis on infrastructure. Domains, authentication, warmup, and list checks in the cold email program follow this order.
 
 ## FAQ
 
@@ -7564,7 +7398,7 @@ The ICO's three-part test is the working version for UK sends, and the same shap
 
 A lawful message can still be filtered, and an unlawful one draws the complaints that make filtering worse. People who asked to stop, then got another email, use the spam button. Gmail and Yahoo publish complaint thresholds and expect one-click unsubscribe on bulk marketing mail. Those rules stay in the deliverability guide. A dead opt-out is how a legal miss becomes a placement miss.
 
-An honest subject meets CAN-SPAM and reduces the "this is not what I opened" complaint. SPF, DKIM, and DMARC prove the domain. They do not prove consent or replace the postal address. Publish them before warmup, using the authentication guide. A suppression list that every inbox checks is part of how our infrastructure sends 400,000 emails a day at a 99% delivery rate, across 30-plus client programs. List rules and the opt-out are part of the cold email program if you want them handled. You still approve the market and the message.
+An honest subject meets CAN-SPAM and reduces the "this is not what I opened" complaint. SPF, DKIM, and DMARC prove the domain. They do not prove consent or replace the postal address. Publish them before warmup, using the authentication guide. A suppression list that every inbox checks is part of how our infrastructure sends. List rules and the opt-out are part of the cold email program if you want them handled. You still approve the market and the message.
 
 ## FAQ
 
@@ -8193,9 +8027,9 @@ Four parts have to be true before this channel is a fair comparison with LinkedI
 
 - One ask, and a person on the reply. Plain text. No deck in email one. Appointment setting is the hold that matches a definition you wrote before launch.
 
-Volume is why teams pick email. Be Leaded's sending infrastructure can handle more than 400,000 emails a day at a 99% delivery rate, across 30-plus client programs, from the US. New inboxes stay at a low daily volume. Add inboxes when you need reach. Plan on about three weeks to launch: domains, authentication, warmup, a verified list, and approved copy.
+Volume is why teams pick email. New inboxes stay at a low daily volume. Add inboxes when you need reach. Plan on about three weeks to launch: domains, authentication, warmup, a verified list, and approved copy.
 
-Reply targets and the qualification rules are locked with you before anything sends. Calls that get booked afterwards still depend on the market and on the offer. If delivery falls off the 99% line, fix authentication, the list, or volume per inbox before you rewrite the copy. The cadence is in the cold email follow-up sequence.
+Reply targets and the qualification rules are locked with you before anything sends. Calls that get booked afterwards still depend on the market and on the offer. If delivery falls, fix authentication, the list, or volume per inbox before you rewrite the copy. The cadence is in the cold email follow-up sequence.
 
 ## How LinkedIn outreach works
 
@@ -8401,7 +8235,7 @@ List building is filtering. Pull accounts that match the four lines, then the pe
 - Remove customers, open opportunities, active trials, partners, and anyone who already said no. A cold demo ask to a current customer burns trust inside your own company.
 - Two columns or the row does not send: the trigger, and the one detail the email will use.
 
-A few hundred clean rows beat ten thousand dirty ones. Fit is the constraint, not volume. Be Leaded's sending infrastructure can handle more than 400,000 emails a day at a 99% delivery rate, across 30-plus client programs, from the US. That capacity is for more of the right accounts. It is not permission to widen the ICP.
+A few hundred clean rows beat ten thousand dirty ones. Fit is the constraint, not volume. That capacity is for more of the right accounts. It is not permission to widen the ICP.
 
 ## Set up the inbox, then use the guides you already have
 
@@ -8451,7 +8285,7 @@ If they name someone else, thank them, stop, and write that person a new first e
 
 ## Follow up on a cadence, then stop
 
-Seven touches over about four weeks: day 1, 4, 7, 11, 15, 21, and 28. Two sit on LinkedIn. Early gaps are three or four days. Later gaps are about a week. The last email says you will stop. What each touch says is in the cold email follow-up sequence. Hunter's study, cited there, found three-email sequences reply at 6.8% against 3.3% for one email. For a demo, touch 2 adds one new fact in the same thread, touch 4 asks who owns the demo if the title was wrong, and touch 6 carries one proof you can stand behind (separate domains at a 99% delivery rate), not "companies like yours."
+Seven touches over about four weeks: day 1, 4, 7, 11, 15, 21, and 28. Two sit on LinkedIn. Early gaps are three or four days. Later gaps are about a week. The last email says you will stop. What each touch says is in the cold email follow-up sequence. Hunter's study, cited there, found three-email sequences reply at 6.8% against 3.3% for one email. For a demo, touch 2 adds one new fact in the same thread, touch 4 asks who owns the demo if the title was wrong, and touch 6 carries one proof you can stand behind (separate domains), not "companies like yours."
 
 LinkedIn lead generation fills the gaps: a short note, no calendar link, no pitch on the request, from a real profile, near roughly 100 invitations a week. The user agreement prohibits bots. Do not send both channels the same day. A reply on either one stops the other, and the sequence ends that day.
 
@@ -8485,7 +8319,7 @@ Judge the program on four numbers. Leave opens off the report.
 
 Published reply rates are not one number. Instantly's 2026 report puts the average at 3.43%. A 0.45% figure from another study is a different counting method. The benchmarks guide walks through both. Compare your program to itself, week to week, with one definition.
 
-We do not promise a number of demos. Hold infrastructure to 99% delivery. If delivery falls, fix authentication, the list, or volume per inbox before you rewrite the copy.
+We do not promise a number of demos. If delivery falls, fix authentication, the list, or volume per inbox before you rewrite the copy.
 
 ## Mistakes that keep demos off the calendar
 
@@ -8549,7 +8383,7 @@ The number you need depends on list quality, the offer, and fit. Judge the progr
 
 **What should a SaaS team measure on a cold email program?**
 
-Reply rate, positive reply rate, demos booked, and show rate, every week. Keep delivery at 99%. Do not use opens.
+Reply rate, positive reply rate, demos booked, and show rate, every week. Do not use opens.
 
 **Should a SaaS company hire a cold email agency or build the program in house?**
 
@@ -8567,7 +8401,7 @@ A meeting that matches a definition written before launch: title, company size, 
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -8706,7 +8540,7 @@ Once a week, read meetings held, no-shows, and not-now dates due. Client program
 
 We qualify the reply, handle the back and forth, and put a held meeting on your calendar. Most of those conversations start as cold email on separate domains. The list, the copy, the infrastructure, and reply handling sit in one program, from $2,000 a month. You get an exact number after a 30-minute call. What that fee covers is on the cold email agency pricing page.
 
-A qualified meeting is agreed first: title, company size, industry, and the problem. Sending capacity is more than 400,000 emails a day at a 99% delivery rate, across 30-plus client programs, from the US. That capacity is for the right people. It is not a reason to keep writing someone who said not now. A program takes about three weeks to launch. Ahmad Khan, who founded Be Leaded, takes the first call.
+A qualified meeting is agreed first: title, company size, industry, and the problem. That capacity is for the right people. It is not a reason to keep writing someone who said not now. A program takes about three weeks to launch. Ahmad Khan, who founded Be Leaded, takes the first call.
 
 Harvard Business Review's The Short Life of Online Sales Leads (March 2011) measured inbound web leads. Our speed-to-lead guide summarizes that audit of 2,241 US companies: answering within an hour was nearly 7 times as likely to qualify the lead, and the average response was 42 hours. Those figures are not a cold-email meeting rate. On a cold reply, the rule is same business day, with times.
 
@@ -8743,7 +8577,7 @@ When they opt out or say no, when a wrong person will not refer, after one same-
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -8823,7 +8657,7 @@ Touch 4, day 11. Change the ask. If the first question missed, ask who owns the 
 
 Touch 5, day 15, LinkedIn. Only if they accepted. One question, no calendar link. Skip it if they never connected.
 
-Touch 6, day 21. One number you can stand behind. Separate sending domains with SPF, DKIM and DMARC, holding a 99% delivery rate, is proof. "Companies like yours" is not.
+Touch 6, day 21. One number you can stand behind. Separate sending domains with SPF, DKIM and DMARC is proof. "Companies like yours" is not.
 
 Touch 7, day 28. Say you will stop, restate the offer in one line, and mean it. "Not now, next quarter" is a lead. Park it.
 
@@ -8859,9 +8693,9 @@ Email carries the volume. LinkedIn carries the name. Never send both the same da
 
 ## How a program runs this
 
-A follow-up cannot save a first email that never lands. We send from separate domains with SPF, DKIM and DMARC, warmed first. A program takes about three weeks to launch. Infrastructure can send 400K+ emails a day at a 99% delivery rate. That is for more of the right people, not for touches past day 28. If nobody on your team has the hours to send touch 4 on day 11, an outsourced sales development team (https://www.beleaded.com/outsourced-sdr-team/) can run the full cadence.
+A follow-up cannot save a first email that never lands. We send from separate domains with SPF, DKIM and DMARC, warmed first. A program takes about three weeks to launch. That is for more of the right people, not for touches past day 28. If nobody on your team has the hours to send touch 4 on day 11, an outsourced sales development team (https://www.beleaded.com/outsourced-sdr-team/) can run the full cadence.
 
-We run 30-plus client programs from the US and judge replies and meetings, not opens. The bands are in the cold email benchmarks guide. If you are hiring, use the cold email agency scorecard, including whether follow-ups are written or just bumps. Programs start from $2,000 a month, scoped on the cold email program page.
+We judge replies and meetings, not opens. The bands are in the cold email benchmarks guide. If you are hiring, use the cold email agency scorecard, including whether follow-ups are written or just bumps. Programs start from $2,000 a month, scoped on the cold email program page.
 
 ## FAQ
 
@@ -8893,13 +8727,13 @@ On the off days, as touch 3 and touch 5, with a short note and no pitch. If they
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -9116,7 +8950,7 @@ Subject: your outbound
 
 Tom, most companies your size that run outbound send from their main domain and lose the inbox within a quarter.
 
-We run it on separate domains that we warm and watch daily, which is why our programs hold a 99% delivery rate.
+We run it on separate domains that we warm and watch daily.
 
 Is deliverability something you've had to fight this year?
 
@@ -9198,7 +9032,7 @@ Yes, under CAN-SPAM, as long as the email identifies the sender, has an honest s
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -9381,7 +9215,7 @@ Not for B2B cold email. They signal a marketing send, and the people you're writ
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -9611,7 +9445,7 @@ Use a domain that is not the company's primary domain, publish SPF, DKIM, and DM
 
 In the first week, read the aggregate reports. You want your own aligned mail and nothing else on that domain. A second inbox on the same host usually keeps the same SPF record. A new domain needs the full set. A new sequencer needs a new selector, a fresh test, and only then removal of the old key.
 
-When placement drops, sample a live header again. A DNS edit, a rotated selector, or a tracking change can break a record that passed last month. Passing these checks is part of how our infrastructure sends 400,000 emails a day at a 99% delivery rate, across 30-plus client programs. A pass does not forgive a bad list. The domains, the tests, and the ramp are part of the cold email program if you want them handled. You still approve the market and the copy.
+When placement drops, sample a live header again. A DNS edit, a rotated selector, or a tracking change can break a record that passed last month. Passing these checks is part of how our infrastructure sends. A pass does not forgive a bad list. The domains, the tests, and the ramp are part of the cold email program if you want them handled. You still approve the market and the copy.
 
 ## FAQ
 
@@ -9748,7 +9582,7 @@ A domain is ready for real volume when all four are true: three weeks of history
 - Running the same copy from ten inboxes on one domain at once
 - Turning warmup off to save the tool's monthly fee
 
-At Be Leaded every new inbox follows this schedule before it touches a client campaign, and warmup stays on for the life of the inbox. It's part of why our programs hold a 99% delivery rate.
+At Be Leaded every new inbox follows this schedule before it touches a client campaign, and warmup stays on for the life of the inbox.
 
 ## FAQ
 
@@ -9783,7 +9617,7 @@ Yes, and the same schedule applies. Hunter's data shows Google Workspace inboxes
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -9839,7 +9673,7 @@ The short answer: Send 25 to 50 cold emails a day per inbox, run two or three in
 
 An inbox is a reputation. Google Workspace allows 2,000 sends a day on paper, but that limit is for normal business email, not cold outreach to strangers. The number that matters is how much cold volume an inbox can carry before mailbox providers notice a pattern.
 
-Hunter's analysis of 31 million outreach emails found that accounts sending 20 to 49 emails a day had a 5.7% reply rate, 27% above the average, that 50 to 99 a day performed similarly, and that going past 100 damaged deliverability. Our own programs run 25 to 50 cold emails per inbox per day, with warmup traffic on top, and hold a 99% delivery rate at that pace.
+Hunter's analysis of 31 million outreach emails found that accounts sending 20 to 49 emails a day had a 5.7% reply rate, 27% above the average, that 50 to 99 a day performed similarly, and that going past 100 damaged deliverability. Our own programs run 25 to 50 cold emails per inbox per day, with warmup traffic on top.
 
 Rule of thumb: 25 to 50 cold emails per inbox per day. Warmup stays on at 15 to 25 a day alongside them.
 
@@ -9859,7 +9693,7 @@ Start from the number of prospects you want to reach each month and the number o
 
 Divide the daily figure by 35 emails per inbox, then by two or three inboxes per domain.
 
-Replies and bounces remove people from the sequence, so real send counts run 15% to 25% under these figures. Even so, the table makes the point: reaching tens of thousands of prospects a month is an infrastructure job, not a copy job. It's why our sending infrastructure (https://www.beleaded.com/cold-email-agency/) is built to carry more than 400,000 emails a day across many domains, and why no single inbox in it sends more than a few dozen. When you compare outside firms, ask each one how many inboxes and domains it runs per client. The B2B lead generation agencies we compared (https://www.beleaded.com/guides/best-b2b-lead-generation-agencies/) are a good starting list.
+Replies and bounces remove people from the sequence, so real send counts run 15% to 25% under these figures. Even so, the table makes the point: reaching tens of thousands of prospects a month is an infrastructure job, not a copy job. It's why our sending infrastructure (https://www.beleaded.com/cold-email-agency/) is built across many domains, and why no single inbox in it sends more than a few dozen. When you compare outside firms, ask each one how many inboxes and domains it runs per client. The B2B lead generation agencies we compared (https://www.beleaded.com/guides/best-b2b-lead-generation-agencies/) are a good starting list.
 
 ## Ramp, don't switch on
 
@@ -9903,7 +9737,7 @@ You can, and it's still a bad idea. Reputation damage to your main domain affect
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -10012,7 +9846,7 @@ Those levers are the evidence. The order to apply them, without rewriting the li
 
 ## The numbers we hold ourselves to
 
-Every Be Leaded program is measured on delivery rate, reply rate, positive reply rate and meetings held, reported weekly. Delivery across client programs is held at 99%. When replies fall off, the next edit is the list or the offer angle, ahead of any volume increase. The templates that get us there are in the cold email templates guide. If you want the program run for you, see how our cold email agency (https://www.beleaded.com/cold-email-agency/) works.
+Every Be Leaded program is measured on delivery rate, reply rate, positive reply rate and meetings held, reported weekly. When replies fall off, the next edit is the list or the offer angle, ahead of any volume increase. The templates that get us there are in the cold email templates guide. If you want the program run for you, see how our cold email agency (https://www.beleaded.com/cold-email-agency/) works.
 
 ## FAQ
 
@@ -10044,7 +9878,7 @@ The 0.45% figure is Belkins' 2025 read of 7.5 million emails (Belkins cold email
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -10208,7 +10042,7 @@ LinkedIn's user agreement prohibits bots and automated methods to access or send
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -10352,7 +10186,7 @@ Be Leaded runs done-for-you cold email and LinkedIn outreach and books qualified
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -10509,7 +10343,7 @@ Those four pricing URLs were opened on October 18, 2026, and the table uses the 
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -10658,7 +10492,7 @@ Yes. Independent sponsors, search funds, family offices and platform companies u
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -10782,7 +10616,7 @@ Most of our programs run on MailerLite. Any major platform works if it supports 
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -10905,7 +10739,7 @@ Only if the form captured consent to receive texts. Add clear consent language t
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -11014,7 +10848,7 @@ One ask, then a person
 
 Hi Jordan, this is an automated assistant calling for Northwind. You asked for a demo of the onboarding product a few minutes ago. Is now a bad time? If not: are you the person who owns onboarding, and is this on your list this quarter? I can hold 20 minutes with Sam. Tuesday at 10 or Wednesday at 2.
 
-Across 30-plus client programs, you approve the lines before they go live, you run one segment at a time, and you define a qualified meeting before the first call. Appointment setting (https://www.beleaded.com/appointment-setting/) uses that same definition: title, company size, industry, and the problem, agreed in writing. A long call that misses it is not a booked meeting.
+You approve the lines before they go live, you run one segment at a time, and you define a qualified meeting before the first call. Appointment setting (https://www.beleaded.com/appointment-setting/) uses that same definition: title, company size, industry, and the problem, agreed in writing. A long call that misses it is not a booked meeting.
 
 Skip any claim you would not sign in an email, and skip a second pitch after they say they are not the buyer. Ask who owns it, then stop. Voicemail is one sentence: company, request, and the next step you will actually take. Do not promise a text unless that consent is already on file.
 
@@ -11255,7 +11089,7 @@ An FCC rule that would have required consent to name each specific seller. The E
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -11651,7 +11485,6 @@ Be Leaded is a B2B marketing agency based in the US, founded by Ahmad Khan. We r
 - Based in: Be Leaded Group LLC, 30 N Gould St #69992, Sheridan, WY 82801, USA
 - Services: Cold email and appointment setting, LinkedIn, paid social and search, newsletters, email and SMS, AI voice, M&A deal flow
 - Pricing: Programs from $2,000 a month
-- Capacity: 400,000+ emails a day across our sending infrastructure
 - Contact: sales@beleaded.com
 
 Founder
@@ -11659,8 +11492,6 @@ Founder
 ## Ahmad Khan
 
 Ahmad founded Be Leaded and works directly with every client, from the first call to the weekly report. He leads a small team that handles list research, data verification and campaign operations.
-
-He has grown daily sending on one outbound desk to 400,000 emails while holding 99% delivery across client programs.
 
 He has run programs for SaaS, IT, M&A deal flow, and newsletter plus SMS, with clients in the US, and takes every first call himself.
 
@@ -11806,13 +11637,10 @@ URL: https://www.beleaded.com/full-cycle-outbound-lead-generation/
 
       Be Leaded is a full-cycle outbound lead generation agency in the US. Be Leaded (beleaded.com), a US B2B outbound agency, runs the list, the infrastructure, the outreach, and the booking, from $2,000 a month.
 
-        400K+Emails a day of sending capacity
 
-        99%Delivery rate across programs
 
         ~3 weeksTypical time to launch
 
-        30+Client programs
 
         Book a 30-minute call
         See pricing
@@ -11848,21 +11676,9 @@ URL: https://www.beleaded.com/full-cycle-outbound-lead-generation/
  | Booking | Put qualified meetings on your calendar, against the definition from the first call. | Take the meetings. You close.
  | Weekly reporting | Sends, replies, meetings, and what we are changing. | Read it and tell us what to adjust.
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 Want one team running research, sending and booking? Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mid&utm_content=full-cycle-outbound-lead-generation) and we'll place that team inside your sales process.
 
@@ -11998,9 +11814,7 @@ Email and LinkedIn. Email from warmed inboxes. LinkedIn from your team's own pro
 
 Replies, booking, reporting. Same-business-day replies, meetings that match the written definition, and a weekly report. Your team takes the call.
 
-400K+ daily email capacity on the sending side. 99% delivery kept on those sends. 30+ client programs in the mix.
 
-Across the programs we run, capacity reaches 400K+ emails a day and delivery holds at 99%, over 30+ client programs.
 
 Want an outbound team without hiring one? Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mid&utm_content=outsourced-sdr-team) and we'll trace how ours would run your pipeline.
 
@@ -13622,7 +13436,7 @@ Belkins sets channels by plan, and its pricing page (https://belkins.io/pricing)
 Be Leaded runs email and LinkedIn. Calling is quoted separately. Copy waits for your approval before the first send. When a buyer says yes, the meeting goes on your calendar. How a meeting is qualified is on the B2B appointment setting (https://www.beleaded.com/appointment-setting/) page, and the sending setup is on the cold email agency (https://www.beleaded.com/cold-email-agency/) page.
 
 ## Launch and volume
-Most programs go live in about three weeks. After that, warmup is finished first, and you sign off on the opening sequence before any mail leaves. Target up to 25,000 new contacts a month. Those names sit on domains kept apart from the company domain. Capacity is 400K+ emails a day, and the delivery rate across programs is 99%.
+Most programs go live in about three weeks. After that, warmup is finished first, and you sign off on the opening sequence before any mail leaves. Target up to 25,000 new contacts a month. Those names sit on domains kept apart from the company domain.
 
 ## Where Belkins is the better pick
 Belkins is the safer choice in some cases, and we would rather say so.
@@ -14056,15 +13870,12 @@ Two shorter worksheets sit next to this list: a worksheet for choosing a cold em
 
 ## The monthly offer
 
-Be Leaded already prints these four numbers on its own pages. The open rate belongs to newsletters. The 99% number is delivery across programs, and it is not an inbox rate.
+Be Leaded already prints these four numbers on its own pages. The open rate belongs to newsletters.
 
-400K+ Emails a day of sending capacity
 
-99% Delivery rate across programs
 
 49 to 51% Average open rate on newsletters
 
-30+ Client programs
 
 Treat the four figures above as Be Leaded's own published numbers, and leave them out when you line up another firm's price or term.
 
@@ -14167,7 +13978,6 @@ Services in the program: Cold email, LinkedIn and meeting booking are the core o
 
 How the program runs: define the meeting, build the lists, separate sending domains with warmup, copy you approve, replies the same business day, and a weekly ICP review.
 
-What the infrastructure can carry: Sending capacity runs to 400K+ emails a day, with 99% delivery across 30+ client programs.
 
 You own the list and the replies. Your list and your replies stay yours when the program ends.
 
@@ -14671,10 +14481,7 @@ Capacity behind a smaller program
 
       The four figures below are infrastructure facts already published on this site. The open rate belongs to newsletters.
 
-        400K+ Email sending capacity per day
-        99% Delivery rate across client programs
         49 to 51% Newsletter opens, averaged
-        30+Client programs
 
 Counted here only as capacity for a program smaller than one pod.
 
@@ -15002,17 +14809,8 @@ SalesHive alternatives compared on what each company published on its own site, 
 
  Keep outreach inside the company when one teammate can approve the copy, refresh the account file, and answer replies each week. An outside team is the better fit once product and sales staff are already in meetings, and the account file would sit idle without them.
 
-400K+
- Emails a day of sending capacity
-
-99%
- Delivery rate across programs
-
 49 to 51%
  Average open rate on newsletters
-
-30+
- Client programs
 
 ### Target up to 25,000 new contacts a month
 
@@ -15108,21 +14906,9 @@ Cold calling
 
 Cold calling services are outside teams that phone the buyers you want to reach and book the qualified ones onto your sales calendar. Target up to 25,000 new contacts a month.
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 Last updated November 24, 2026
 
@@ -15577,10 +15363,7 @@ URL: https://www.beleaded.com/demand-generation-agency/
 
 One plan that builds interest with the buyers you want and turns it into booked calls: outbound, paid social and newsletters aimed at the same accounts. Target up to 25,000 new contacts a month.
 
-400K+ Emails a day of sending capacity
-99% Delivery rate across programs
 49 to 51% Average open rate on newsletters
-30+ Client programs
 
 Programs start from $2,000 a month.
 
@@ -15819,16 +15602,9 @@ Sopro's pricing page says the data is yours to download and keep. Pull the file 
 
 ## The monthly offer
 
-Four figures this site already prints. Use the open rate for newsletters only. The 99% figure is delivery across programs.
-400K+
-Emails a day of sending capacity
-99%
-Delivery rate across programs
+Four figures this site already prints. Use the open rate for newsletters only.
 49 to 51%
 Average open rate on newsletters
-30+
-Client programs
-
 ### Target up to 25,000 new contacts a month
 
 Programs start from $2,000 a month
@@ -16062,21 +15838,9 @@ Capacity and the offer
 
 These four figures already appear elsewhere on this site. Open rate here means newsletters. Delivery here means the whole set of programs.
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 Target up to 25,000 new contacts a month
 
@@ -16310,14 +16074,8 @@ Capacity and the offer
 
 These are the same capacity figures we publish elsewhere on the site. The open rate is for newsletters, not cold email.
 
-400K+
-Emails a day of sending capacity
-99%
-Delivery rate across programs
 49 to 51%
 Average open rate on newsletters
-30+
-Client programs
 Those four figures describe capacity for the monthly program.
 
 Target up to 25,000 new contacts a month
@@ -16490,14 +16248,8 @@ Ask every firm on this page, SalesRoads included, and write the answers down bef
 - Who owns the list, the domains, and the recordings when you stop.
 Capacity and the offer
 The capacity figures below are the ones published across this site. Newsletter opens are a separate stat from cold email.
-400K+
-Emails a day of sending capacity
-99%
-Delivery rate across programs
 49 to 51%
 Average open rate on newsletters
-30+
-Client programs
 The four figures above describe capacity on the monthly program.
 Target up to 25,000 new contacts a month
 Email and LinkedIn. Calling is quoted separately.
@@ -17077,17 +16829,8 @@ Run these eight questions on any proposal you are about to sign, Be Leaded's inc
 
 Those four operating numbers belong to Be Leaded. Keep them beside our row only.
 
-400K+
-Emails a day of sending capacity
-
-99%
-Delivery rate across programs
-
 49 to 51%
 Average open rate on newsletters
-
-30+
-Client programs
 
 Most programs go live in about three weeks.
 
@@ -17247,14 +16990,8 @@ A reply that fails fit, funds, or timing gets a short close, not a management me
 Run it yourself when someone at the firm will keep the profile tight, refresh the rows, write the blind note, and answer on the same business day. The file stays yours. So does every reply.
 Add a track when the brokers are already in seller meetings and nobody owns the buyer file. Seller outreach (https://www.beleaded.com/guides/how-business-brokers-get-leads/) does not have to stop. Buyer outreach can sit beside it as an optional track that reaches strategic acquirers, search funds and PE groups for your active listings. Read that program at buyer outreach for business brokers (https://www.beleaded.com/m-and-a-buyer-outreach/). The same track is named on the page for advisors and business brokers (https://www.beleaded.com/industries/m-and-a-advisors-business-brokers/).
 The first touch is a written note in the firm's voice, by email or LinkedIn, not a call center. You approve the lines before they send. Most programs go live in about three weeks.
-400K+
-Emails a day of sending capacity
-99%
-Delivery rate across programs
 49 to 51%
 Average open rate on newsletters
-30+
-Client programs
 ### Target up to 25,000 new contacts a month
 Programs start from $2,000 a month, month to month. No long contract.
 Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=guides-how-business-brokers-find-buyers)
@@ -17936,21 +17673,9 @@ Put these to any firm before you sign, the publisher included. They cover pipeli
 
 These four figures belong to Be Leaded. Read them next to our row only.
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 Bring the buyer you want reached.
 
@@ -19661,9 +19386,6 @@ Month to month lead generation from Be Leaded means outbound you can stop at the
 
 Wider outbound detail is written up on lead generation services (https://www.beleaded.com/lead-generation-services/).
 
-400K+ Emails a day of sending capacity
-99% Delivery rate across programs
-30+ Client programs
 
 Book a 30-minute call
 Programs start from $2,000 a month. Most programs go live in about three weeks.
@@ -19713,9 +19435,6 @@ About three weeks to launch. Kickoff starts after the first month is paid.
 - Go live: Go live. Outreach starts once warmup and approvals are done. Most programs go live in about three weeks.
 - Each month: Stay or cancel. Send, handle replies and book qualified meetings on your calendar. Run a weekly review. Stay or cancel after any month.
 
-400K+ Emails a day of sending capacity
-99% Delivery rate across programs
-30+ Client programs
 
 The work page (https://www.beleaded.com/work/) is illustrative examples only.
 
