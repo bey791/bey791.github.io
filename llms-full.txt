@@ -1,6 +1,6 @@
 # Be Leaded: full site text
 
-> Be Leaded is a US-based marketing and AI agency founded by Ahmad Khan. We serve ecommerce brands, healthcare practices, restaurants and other local businesses, as well as B2B companies. We run cold email and appointment setting, SMS marketing, email flows and newsletter design plus marketing, ad creatives and ads management, custom AI agents (AI receptionists and appointment booking agents for clinics, dental offices and hospitals, restaurant reservation and phone order agents, chat and support agents, and sales qualification agents), and AI automation for follow ups, data entry, reporting, inbox and lead triage, CRM updates and content operations. We work in the tools a client already uses, such as Klaviyo, Shopify, HubSpot, GoHighLevel, Mailchimp, Attentive, Postscript, Zapier, Make and n8n. Our team has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms.
+> Be Leaded is a US-based marketing and AI agency founded by Ahmad Khan. We serve ecommerce brands, healthcare practices, restaurants and other local businesses, as well as B2B companies. We run cold email and appointment setting, SMS marketing, email flows and newsletter design plus marketing, ad creatives and ads management, custom AI agents (AI receptionists and appointment booking agents for clinics, dental offices and hospitals, restaurant reservation and phone order agents, chat and support agents and sales qualification agents), and AI automation for follow ups, data entry, reporting, inbox and lead triage, CRM updates and content operations. We work in the tools a client already uses, such as Klaviyo, Shopify, HubSpot, GoHighLevel, Mailchimp, Attentive, Postscript, Zapier, Make and n8n. Our team has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms.
 
 Source: https://www.beleaded.com/ . Updated 2026-10-25.
 
@@ -7024,10 +7024,6 @@ Twelve questions to ask a cold email or lead generation agency before you sign: 
 ### How to find business owners who might sell: off-market deal sourcing for advisors and buyers
 
 A practical guide to off-market deal sourcing: the signals that an owner may be open to a sale, where to find owner data, how to approach owners without spooking them, and what a sourcing program produces.
-
-## Email marketing
-
-
 
 ## Paid social
 
@@ -14137,7 +14133,7 @@ If the pilot shape is the decision, read Martal Group alternatives (https://www.
 
 Row five, in the group for Email, LinkedIn and cold calling (https://www.beleaded.com/cold-calling-services/). Publisher's row. Not a rank.
 
-Be Leaded's pricing page (https://www.beleaded.com/pricing/), opened October 18, 2026, describes a program billed each month. Programs start from $2,000 a month. Covered there: domains and inboxes warmed before anything sends; a list built, then checked; copy aimed at the market you actually sell; LinkedIn running beside the email; a person on replies until a time is booked; a written report every week. The pricing page also states a volume line. Kickoff to the first send is about three weeks. That page refuses to lock a meeting total until the market has been looked at.
+Be Leaded's pricing page (https://www.beleaded.com/pricing/), opened October 18, 2026, describes a program billed each month. Programs start from $2,000 a month. Covered there: domains and inboxes warmed before anything sends; a list built, then checked; copy aimed at the market you actually sell; LinkedIn running beside the email; a person on replies until a time is booked; a written report every week. Kickoff to the first send is about three weeks. That page refuses to lock a meeting total until the market has been looked at.
 
 For Be Leaded, this comparison records the channel line as Email, LinkedIn and cold calling (https://www.beleaded.com/cold-calling-services/).
 
@@ -19757,7 +19753,6 @@ You can cancel at the end of any month. Cold volume never goes out from your com
 Term. No 3-month commitment, pay month by month.
 Launch. Most programs go live in about three weeks.
 Cost. Programs start from $2,000 a month.
-Volume.
 Cancel at the end of any month.
 
 ## The lock-in problem
@@ -23933,4 +23928,3 @@ Google's own documentation for the points above. Google edits these pages as sea
 Tell us what you sell, who buys it and the questions they ask. We will tell you which pages to write or fix first.
 
 Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=ai-seo-agency
-
