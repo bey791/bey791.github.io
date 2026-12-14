@@ -10194,7 +10194,7 @@ A typical campaign replies at 3.43% of emails sent, according to Instantly's 202
 
 ## Open rates: use with care
 
-We don't track opens on cold email at all. Reply rate and the share of replies that are positive are what we watch there. Newsletter issues, counted apart from cold sends, land between 49 and 51 percent opened.
+We don't track opens on cold email at all. Reply rate and the share of replies that are positive are what we watch there.
 
 ## What moves the numbers
 
@@ -10225,7 +10225,7 @@ Between 3% and 5% of emails sent is normal for a well-run B2B campaign in 2026, 
 
 **What is the average cold email open rate?**
 
-Privacy features inflate published open rates, and open tracking itself lowers reply rates. On cold email we watch replies. Our newsletter issues, kept separate from cold sends, open between 49 and 51 percent.
+Privacy features inflate published open rates, and open tracking itself lowers reply rates. On cold email we watch replies.
 
 **Why do benchmarks disagree so much?**
 
