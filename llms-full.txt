@@ -23065,7 +23065,7 @@ H1: AI SEO agency for B2B companies
 
 AI SEO agency for B2B companies
 
-By Ahmad Khan, Founder. Published and updated December 11, 2026.
+By Ahmad Khan, Founder. Published and updated December 15, 2026.
 
 Be Leaded is an AI SEO agency that helps B2B companies get found in Google and cited in AI search answers. We write answer-first pages, add schema that matches what a visitor can read and fix the content and site problems that keep a brand out of those answers. You book a 30-minute call, we look at where your brand shows up today and we agree which pages to write or fix first.
 
@@ -23162,7 +23162,7 @@ Some sites also publish a plain text file called llms.txt that summarizes the si
 
 AI answers change with the person asking, the wording and the day, so measuring them takes care.
 
-In Google, Search Console shows impressions, clicks and the queries that bring people to a page. Google also provides reports on how a site performs in its generative AI features. We read those next to your own analytics.
+In Google, Search Console shows impressions, clicks and the queries that bring people to a page. Search Console counts clicks and impressions from AI Overviews and AI Mode inside its Performance report. We read those next to your own analytics.
 
 In AI assistants, we ask the buyer questions by hand and note what is said about your brand and what is cited. We then repeat the questions over time. Results vary, so one screenshot is not evidence. We look at the pattern across many questions and many weeks.
 
