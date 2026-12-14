@@ -519,7 +519,7 @@ Bring your offer, a rough picture of the buyer, and any lists or past campaigns 
 
 Average open rate on newsletters
 
-These numbers are as of September 2026. The engagements behind them are on our work page (https://www.beleaded.com/work/), with client names kept private.
+The engagements behind them are on our work page (https://www.beleaded.com/work/), with client names kept private.
 
 Want to see what cold email could do in your market? Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mid&utm_content=cold-email-agency) and we'll sketch the first sequence.
 
@@ -904,7 +904,6 @@ Client names stay private unless a client agrees otherwise. These are engagement
 
 - Outbound for an Arizona advertising agency (https://www.beleaded.com/work/#eng-adagency). Verified lists, a plain-text sequence in the agency's voice, and replies put on the partners' calendars.
 
-- That is the capacity behind the programs, not a meeting tally.
 
 References are available. Ask on the call and we will connect you with a current client. The full set, including newsletter work that is not appointment setting, is on work (https://www.beleaded.com/work/).
 
@@ -4823,7 +4822,7 @@ Replies are worked inside the thread and the call goes on your recruiter's calen
 
 ## Capacity and newsletter opens
 
-The strip shows sending capacity, delivery rate, the newsletter open rate, and a count of client programs.
+The strip shows the newsletter open rate.
 
 - 49 to 51% Average open rate on newsletters
 
@@ -5178,7 +5177,7 @@ A quarterly note for owners and referral partners who said not now, so the relat
 
 ## What the sending platform can carry
 
-These four figures describe capacity and delivery across programs. Your mandate gets its own read on the call.
+This figure shows the open rate for the newsletters we run. Your mandate gets its own read on the call.
 
 - 49 to 51% Average open rate on newsletters
 
@@ -5832,7 +5831,7 @@ Outbound infrastructure
 
 #### The brief
 
-Grow daily sending volume eightfold without losing the inbox.
+Grow daily sending volume without losing the inbox.
 
 #### What we built
 
@@ -13870,14 +13869,14 @@ Two shorter worksheets sit next to this list: a worksheet for choosing a cold em
 
 ## The monthly offer
 
-Be Leaded already prints these four numbers on its own pages. The open rate belongs to newsletters.
+Be Leaded already prints this figure on its own pages. The open rate belongs to newsletters.
 
 
 
 49 to 51% Average open rate on newsletters
 
 
-Treat the four figures above as Be Leaded's own published numbers, and leave them out when you line up another firm's price or term.
+Treat the figure above as Be Leaded's own published number, and leave it out when you line up another firm's price or term.
 
 ### Target up to 25,000 new contacts a month
 
@@ -14479,7 +14478,7 @@ Questions to ask any Callbox competitor
 
 Capacity behind a smaller program
 
-      The four figures below are infrastructure facts already published on this site. The open rate belongs to newsletters.
+      The figure below is already published on this site. The open rate belongs to newsletters.
 
         49 to 51% Newsletter opens, averaged
 
@@ -15602,7 +15601,7 @@ Sopro's pricing page says the data is yours to download and keep. Pull the file 
 
 ## The monthly offer
 
-Four figures this site already prints. Use the open rate for newsletters only.
+One figure this site already prints. Use the open rate for newsletters only.
 49 to 51%
 Average open rate on newsletters
 ### Target up to 25,000 new contacts a month
@@ -15836,7 +15835,7 @@ Some buyers do not want a done for you firm. Self serve software exists in three
 
 Capacity and the offer
 
-These four figures already appear elsewhere on this site. Open rate here means newsletters. Delivery here means the whole set of programs.
+This figure already appears elsewhere on this site. Open rate here means newsletters.
 
 49 to 51%
 
@@ -16076,7 +16075,7 @@ These are the same capacity figures we publish elsewhere on the site. The open r
 
 49 to 51%
 Average open rate on newsletters
-Those four figures describe capacity for the monthly program.
+The figure above shows how often the newsletters we run get opened.
 
 Target up to 25,000 new contacts a month
 
@@ -16250,7 +16249,7 @@ Capacity and the offer
 The capacity figures below are the ones published across this site. Newsletter opens are a separate stat from cold email.
 49 to 51%
 Average open rate on newsletters
-The four figures above describe capacity on the monthly program.
+The figure above reports newsletter opens only.
 Target up to 25,000 new contacts a month
 Email and LinkedIn. Calling is quoted separately.
 Programs start from $2,000 a month
@@ -17671,7 +17670,7 @@ Put these to any firm before you sign, the publisher included. They cover pipeli
 
 ## Numbers on our programs
 
-These four figures belong to Be Leaded. Read them next to our row only.
+This figure belongs to Be Leaded. Read it next to our row only.
 
 49 to 51%
 
