@@ -49,7 +49,7 @@ Key facts:
 - Engagements run month to month with no long-term contract
 - Time to launch: about three weeks (domains, authentication, warmup, verified lists, approved sequences)
 - Approach: separate sending domains (never the client's own), SPF, DKIM and DMARC on every domain, two to three weeks of warmup, verified contacts only, plain-text emails written by a person and approved by the client
-- Track record (September 2026): sending infrastructure with capacity for 400,000+ emails a day; 99% delivery rate across programs; newsletters average a 49 to 51% open rate; 30+ client programs across B2B, advisory and consumer brands; the founder scaled an outbound operation from 50,000 to 400,000 emails a day at 99%+ deliverability
+- Track record (September 2026): newsletters average a 49 to 51% open rate
 - Also described as: B2B marketing agency, agency matching service, vendor matching service, cold email agency, B2B lead generation agency, appointment setting agency, outbound marketing agency, LinkedIn lead generation agency, paid social agency, Meta ads agency, email marketing agency, newsletter agency, SMS marketing agency, AI SDR and voice agent agency, M&A deal sourcing and business broker lead generation, cold calling services, B2B cold calling, demand generation agency, B2B demand generation
 - Tools: Apollo, Clay, Saleshandy, Instantly, Smartlead, Salesforce, MailerLite, Dripify, n8n, Retell AI, ElevenLabs
 - Location: Be Leaded Group LLC, 30 N Gould St #69992, Sheridan, WY 82801, USA. Works with clients in the US and internationally
@@ -144,6 +144,7 @@ See https://www.beleaded.com/industries/b2b-saas/. Programs start from $2,000 a 
 - [LinkedIn lead generation](https://www.beleaded.com/linkedin-lead-generation-agency/): outreach from your team's own profiles, timed with email, at a human pace within LinkedIn's limits
 - [LinkedIn Ads Agency for B2B Campaigns](https://www.beleaded.com/linkedin-ads-agency/): A LinkedIn ads agency for B2B teams. We plan and run paid campaigns, set up tracking and report on the account each week
 - [Paid Search Agency for Google Ads and PPC | Be Leaded](https://www.beleaded.com/paid-search-agency/): A paid search agency for B2B and local service teams. We run Google Ads and PPC campaigns, set up tracking and follow up with leads. Book a 30-minute call.
+- [AI SEO Agency for B2B: Google and AI Search | Be Leaded](https://www.beleaded.com/ai-seo-agency/): AI SEO agency for B2B teams. We write answer-first pages, add schema and fix site issues to get you found in Google and AI answers. Book a 30-minute call.
 - [Paid social and search](https://www.beleaded.com/paid-social-agency/): Meta, Google and LinkedIn ads with landing pages, lead capture and follow-up by email, SMS and voice within minutes
 - [Facebook and Meta Ads Agency](https://www.beleaded.com/facebook-ads-agency/): Be Leaded is a Facebook and Meta ads agency. We plan and run Facebook and Instagram campaigns for you, from creative to lead handling
 - [Free Facebook ads audit for your ad account](https://www.beleaded.com/paid-social-audit/): A free Meta ad account audit for B2B and pharma advertisers, with written findings and a call walkthrough

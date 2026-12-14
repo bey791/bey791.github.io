@@ -25,7 +25,7 @@ URL: https://www.beleaded.com/
 - Your market 1,000 accounts researched Every dot is a company that fits your buyer. We build the list from your ideal customer profile and research each account before it enters the system.
 - Research 940 verified List, verify, enrich. Addresses are checked before a single send and every person gets a line written for them. Bounce rates stay under 2%.
 - Be Leaded runs everything inside the ring The team in the US and the systems behind it. Strategy, copy, infrastructure, sending, replies and booking all run from here, and the weekly report comes back to you from here.
-- Infrastructure 6 inboxes, 2 domains, warm Separate sending domains with SPF, DKIM and DMARC, two to three weeks of warmup, and blocklist checks every morning. The same setup scales past 400,000 emails a day.
+- Infrastructure 6 inboxes, 2 domains, warm Separate sending domains with SPF, DKIM and DMARC, two to three weeks of warmup, and blocklist checks every morning.
 - Channels 3,760 touches, five channels Email, LinkedIn, paid ads, SMS and AI voice, timed together. The lines sweeping out to your market are touches going to real people, in their time zone.
 - Conversations 96 replies, 32 positive The green lines coming back are replies. A person reads and answers each one the same business day. Positive replies go to booking, not-nows go into next quarter's follow-up.
 - Outcomes Meetings on your calendar Qualified meetings land on your calendar with context. You take the meeting and close. Every week, the numbers come back to the center and the list, the copy and the volume get adjusted.
@@ -58,30 +58,18 @@ Programs run for
 
 ## Built for scale
 
-400K+
-
-Emails a day of sending capacity across our infrastructure.
-
-99%
-
-Delivery rate across the programs we run.
-
 49 to 51%
 
 Average open rate on the newsletters we run.
 
-30+
-
-Client programs across B2B, advisory and consumer brands.
-
-Figures as of September 2026.
+Figure as of September 2026.
 
 Want more meetings with the right buyers? Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mid&utm_content=home) and we'll name the accounts we'd open with.
 
 - Input Your target list
 - 01 Targeting 1,000 accounts We build the list from your ideal customer: title, company size, industry, region and buying signals. Every account is researched before it enters the system.
 - 02 Verification 940 valid Every address is verified before a single send. Catch-alls and unknowns stay off the list, which is how bounce rates stay under 2%.
-- 03 Infrastructure 6 inboxes, 2 domains Separate sending domains set up for you with SPF, DKIM and DMARC, warmed for two to three weeks and checked against blocklists every morning. The same infrastructure scales past 400,000 emails a day.
+- 03 Infrastructure 6 inboxes, 2 domains Separate sending domains set up for you with SPF, DKIM and DMARC, warmed for two to three weeks and checked against blocklists every morning.
 - 04 Sequencer 3,760 touches Three emails and one LinkedIn touch per person, written for your buyer and sent 8 AM to 5 PM in their time zone. Personalized first lines, never a template blast.
 - 05 Replies 96 replies, 32 positive Every reply is read and answered the same business day. Positive replies go to booking. Not-nows go into a follow-up for next quarter, so nothing is wasted.
 - 06 Calendar Qualified meetings land on your calendar with context: who they are, what they said and what they want to talk about. Reminders go out so they show up.
@@ -190,7 +178,7 @@ Infrastructure
 
 ## Built like a network, not a mailbox.
 
-Every program runs across many small domains and inboxes, each carrying a little, so no single one ever carries enough to get noticed. That's how the same setup scales to 400,000 emails a day.
+Every program runs across many small domains and inboxes, each carrying a little, so no single one ever carries enough to get noticed.
 
 Lime bars are replies. Hover a domain, an inbox or a provider to trace its routes.
 
@@ -350,21 +338,9 @@ Voice agents that call new leads back within a minute, answer questions and book
 ### Off-market deal flow
 Owner outreach in your firm's name, and meetings with owners open to a sale, a recapitalization or a valuation.
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 Not sure which program fits? Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mid&utm_content=services) and we'll match a channel mix to your market.
 
@@ -425,21 +401,9 @@ A cold email agency finds the buyers you name, sends plain-text email from separ
 
 Verified lists, warmed domains, and plain-text sequences. We handle replies and put qualified meetings on your calendar, with the context your team needs.
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=cold-email-agency)
 
@@ -551,23 +515,11 @@ A working conversation about your buyer and your market, not a sales demo.
 
 Bring your offer, a rough picture of the buyer, and any lists or past campaigns you already have. No slides, and nothing to sign on the call.
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
 
-30+
-
-Client programs
-
-These numbers are as of September 2026. The engagements behind them are on our work page (https://www.beleaded.com/work/), with client names kept private.
+Our engagements are on our work page (https://www.beleaded.com/work/), with client names kept private.
 
 Want to see what cold email could do in your market? Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mid&utm_content=cold-email-agency) and we'll sketch the first sequence.
 
@@ -605,9 +557,9 @@ Volume and tools
 
 ## Any volume you need. Never at the cost of the inbox.
 
-We keep daily volume per inbox low and ramp new inboxes slowly. When a program needs more reach, we add inboxes and domains instead of pushing harder through the ones we have. That's how the same infrastructure runs 400K+ emails a day without losing placement.
+We keep daily volume per inbox low and ramp new inboxes slowly. When a program needs more reach, we add inboxes and domains instead of pushing harder through the ones we have.
 
-Target up to 25,000 new contacts a month. Delivery holds at 99% on those sends.
+Target up to 25,000 new contacts a month.
 
 How we protect deliverability (https://www.beleaded.com/cold-email-deliverability/)
 
@@ -701,7 +653,7 @@ No. We register separate sending domains that point back to your brand, so your 
 
 **How many emails do you send?**
 
-It depends on the size of your market. Each new inbox is warmed for two to three weeks and kept to a low daily volume, and we add inboxes rather than push more through each one. Our infrastructure can send 400K+ emails a day, so volume is never the limit. Your market is.
+It depends on the size of your market. Each new inbox is warmed for two to three weeks and kept to a low daily volume, and we add inboxes rather than push more through each one. Volume is never the limit. Your market is.
 
 **What counts as a qualified meeting?**
 
@@ -766,21 +718,9 @@ B2B appointment setting services find buyers who match your definition, run the 
 
 30 minutes: fit for your market + what a campaign looks like. No pitch deck.
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 You will get an exact number after the call. Outreach runs on separate domains, so your company domain never carries cold volume.
 
@@ -862,7 +802,6 @@ A straight path from a written buyer to a meeting on your calendar. Most program
 
 Cold email leaves from separate domains with SPF, DKIM and DMARC. Your company domain stays on the mail your customers already expect. LinkedIn, when we use it, runs from your team's own profiles. We do not send both channels on the same day, and a reply on either one stops the other. You approve every sequence before it sends. Catch-all and unverifiable addresses, customers, open opportunities, and anyone who already said no stay off the list.
 
-As of September 2026, the infrastructure on our work page (https://www.beleaded.com/work/) has capacity for 400K+ emails a day, a 99% delivery rate, and 30+ client programs.
 
 ## Outsourced appointment setting: what you hand over and what you keep
 
@@ -918,21 +857,9 @@ Phone work is quoted as its own program.
 
 LinkedIn alongside email is included when the program calls for it. See demand generation (https://www.beleaded.com/demand-generation-agency/) when the job is demand rather than a held meeting. Paid ads, SMS, and AI voice are separate programs. Ad spend is paid to the platform. Voice minutes are billed at cost. If you only want the warm reply handed to your team, say so on the call. The fee follows that scope. Sending domains we set up for cold volume stay off your company domain.
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 Pricing
 
@@ -977,7 +904,6 @@ Client names stay private unless a client agrees otherwise. These are engagement
 
 - Outbound for an Arizona advertising agency (https://www.beleaded.com/work/#eng-adagency). Verified lists, a plain-text sequence in the agency's voice, and replies put on the partners' calendars.
 
-- Sending infrastructure scaled to 400K+ emails a day (https://www.beleaded.com/work/#eng-scale), with delivery at 99%. That is the capacity behind the programs, not a meeting tally.
 
 References are available. Ask on the call and we will connect you with a current client. The full set, including newsletter work that is not appointment setting, is on work (https://www.beleaded.com/work/).
 
@@ -3065,17 +2991,13 @@ URL: https://www.beleaded.com/newsletter-agency/
 
 # Newsletters people open, written and sent for you
 
-Be Leaded is a newsletter and email marketing agency. We design, write and send newsletters, run campaign and lifecycle email, and handle SMS for subscribers who opted in. The newsletters we run average a 49 to 51% open rate and a 99% delivery rate.
+Be Leaded is a newsletter and email marketing agency. We design, write and send newsletters, run campaign and lifecycle email, and handle SMS for subscribers who opted in. The newsletters we run average a 49 to 51% open rate.
 
 ## Recent results
 
 49 to 51%
 
 Average open rate across the newsletters we run.
-
-99%
-
-Delivery rate across the newsletters we run.
 
 ~34,000
 
@@ -4142,9 +4064,6 @@ Book a 30 minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=bele
 
 ## Capacity behind the program
 
-400K+ Emails a day of sending capacity
-99% Delivery rate across programs
-30+ Client programs
 
 ## Questions about buyer outreach
 
@@ -4347,7 +4266,7 @@ Compare quotes on held, qualified demos. Zenbee's example: a $200 headline price
 
 ## Proof you can check
 
-49 to 51% open rate on newsletters, 99% delivery, 400,000 emails a day, 30-plus client programs. Illustrative examples are on the work page.
+49 to 51% open rate on newsletters. Illustrative examples are on the work page.
 
 ## Software categories
 
@@ -4520,10 +4439,7 @@ Channels: cold email (https://www.beleaded.com/cold-email-agency/) and demo book
 
 ## Sending infrastructure behind the program
 
-- 400K+ emails a day of sending capacity
-- 99% delivery rate across programs
 - 49 to 51% average open rate on newsletters
-- 30+ client programs
 
 Examples on the work page are illustrative.
 
@@ -4696,7 +4612,7 @@ Moments when a company reconsiders its IT provider:
 
 Tell us your region and size range. We will show you the list on the call.
 
-Sending capacity: 400K+ emails a day of sending capacity. 99% delivery rate across programs. 49 to 51% average open rate on newsletters. 30+ client programs.
+Sending capacity: 49 to 51% average open rate on newsletters.
 
 ## What counts as a qualified MSP lead
 
@@ -4906,12 +4822,9 @@ Replies are worked inside the thread and the call goes on your recruiter's calen
 
 ## Capacity and newsletter opens
 
-The strip shows sending capacity, delivery rate, the newsletter open rate, and a count of client programs.
+The strip shows the newsletter open rate.
 
-- 400K+ Emails a day of sending capacity
-- 99% Delivery rate across programs
 - 49 to 51% Average open rate on newsletters
-- 30+ Client programs
 
 ## Contract, temp to perm, and direct hire
 
@@ -5047,21 +4960,9 @@ Every lead called back within a minute.
 ### Newsletters, email and SMS
 Newsletters people open.
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 Selling to home services businesses? Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=industries-home-services) and we'll map who signs off on the work.
 
@@ -5143,21 +5044,9 @@ Newsletters people open.
 ### AI voice follow-up
 Every lead called back within a minute.
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 Selling to dental practices or med spas? Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mid&utm_content=industries-dental-med-spa) and we'll chart a path to the owners.
 
@@ -5288,12 +5177,9 @@ A quarterly note for owners and referral partners who said not now, so the relat
 
 ## What the sending platform can carry
 
-These four figures describe capacity and delivery across programs. Your mandate gets its own read on the call.
+This figure shows the open rate for the newsletters we run. Your mandate gets its own read on the call.
 
-- 400K+ Emails a day of sending capacity
-- 99% Delivery rate across programs
 - 49 to 51% Average open rate on newsletters
-- 30+ Client programs
 
 ## How we keep it confidential
 
@@ -5447,21 +5333,9 @@ Qualified meetings on your calendar.
 ### Newsletters, email and SMS
 Newsletters people open.
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 Want more conversations with firms that need your services? Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mid&utm_content=industries-professional-services) and we'll size the firm list we'd build.
 
@@ -5541,21 +5415,9 @@ Newsletters people open.
 ### Paid social and search
 Ads with the follow-up built in.
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 Want outbound you can resell under your own brand? Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=industries-marketing-agencies-white-label) and we'll spell out the white-label handoff.
 
@@ -5680,7 +5542,7 @@ The copy is written only from those specialties, states, titles, and changes. A 
 
 Cold email on dedicated warmed domains. Our newsletters average a 49 to 51% open rate. The setup is cold email deliverability. Replies handled the same business day (speed to lead). LinkedIn to administrators and owners. AI voice follow up for warm replies.
 
-Proof: 400K+ emails a day of sending capacity. 99% delivery rate across programs. 49 to 51% average open rate on newsletters. 30+ client programs.
+Proof: 49 to 51% average open rate on newsletters.
 
 ## Pay per lead vs a monthly program
 
@@ -5923,23 +5785,11 @@ References available. Ask on the call and we'll connect you with a current clien
 
 ## Track record
 
-30+
-
-Client programs across B2B, advisory and consumer brands.
-
-400K+
-
-Emails a day of sending capacity across our infrastructure.
-
-99%
-
-Delivery rate across the programs we run.
-
 49 to 51%
 
 Average open rate on the newsletters we run.
 
-Figures as of September 2026.
+Figure as of September 2026.
 
 ## Engagements
 
@@ -5977,11 +5827,11 @@ An ongoing monthly retainer, with outreach running across all three audiences.
 
 Outbound infrastructure
 
-### Scaling outbound from 50,000 to 400,000 emails a day
+### Scaling outbound emails a day
 
 #### The brief
 
-Grow daily sending volume eightfold without losing the inbox.
+Grow daily sending volume without losing the inbox.
 
 #### What we built
 
@@ -5989,10 +5839,8 @@ Multi-domain sending infrastructure across Google Workspace and Microsoft inboxe
 
 #### Where it landed
 
-Deliverability reached 99% or better as volume grew, and booked demos still came from that volume.
+Booked demos still came from that volume.
 
-- Emails a day: 400K
-- Deliverability: 99%+
 
 B2B demand generation firm
 
@@ -6282,21 +6130,9 @@ A defined program for a fixed monthly fee. Best when you want outbound running e
 - Weekly reporting
 - Target up to 25,000 new contacts a month
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 Want a quote for your market? Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mid&utm_content=pricing) and we'll scope a program for it. Programs start from $2,000 a month.
 
@@ -6537,7 +6373,7 @@ No. We send from separate domains that we set up, warm and monitor every day. Yo
 
 **How many emails do you send?**
 
-It depends on your market. Each inbox sends 25 to 50 cold emails a day and we add inboxes and domains as a program grows. Our infrastructure can carry more than 400,000 emails a day.
+It depends on your market. Each inbox sends 25 to 50 cold emails a day and we add inboxes and domains as a program grows.
 
 **Is cold email legal?**
 
@@ -6660,7 +6496,7 @@ URL: https://www.beleaded.com/glossary/
 - Cold email: An unsolicited business email to someone who hasn't heard from you before, sent one to one with a specific reason. Distinct from a newsletter, which goes to people who subscribed. Read more
 - Cost per meeting: Total program cost divided by qualified meetings held. The number that matters more than cost per lead or cost per click. Read more
 - Deliverability: Whether email reaches the inbox rather than spam or the void. Decided by authentication, sender reputation, list quality, content and volume. Read more
-- Delivery rate: The share of emails accepted by the receiving server. Not the same as inbox placement, which is where the email lands once accepted. Be Leaded's programs hold a 99% delivery rate. Read more
+- Delivery rate: The share of emails accepted by the receiving server. Not the same as inbox placement, which is where the email lands once accepted. Read more
 - DKIM: DomainKeys Identified Mail. A cryptographic signature added to each email and checked against a key published in the sender's DNS, proving the message wasn't altered in transit. Read more
 - DMARC: Domain-based Message Authentication, Reporting and Conformance. A DNS policy that tells receivers what to do when SPF and DKIM fail and where to send reports. Required by Gmail, Yahoo and Microsoft for bulk senders, with p=none the minimum. Read more
 - Domain reputation: A mailbox provider's running score of a sending domain, built from complaint rates, bounces, engagement and authentication history. Visible in Google Postmaster Tools. Read more
@@ -6924,10 +6760,7 @@ Questions worth asking an agency before a contract are the 12 questions in the c
 
 The figures under this heading are ours. They are not rows from the survey.
 
-- 400K+: Emails a day of sending capacity
-- 99%: Delivery rate across programs
 - 49 to 51%: Average open rate on newsletters
-- 30+: Client programs
 
 Our team runs Email, LinkedIn and cold calling (https://www.beleaded.com/cold-calling-services/), and on the first call we agree whether we book the meeting or pass the warm reply to your team.
 
@@ -7030,7 +6863,7 @@ Split the replies before you treat a higher percentage as progress. "Not interes
 
 If the mail is in spam, the reply rate is measuring the folder. Pause that inbox. Confirm SPF, DKIM, and DMARC pass and align with the From domain, then check warmup, volume per inbox, bounces, complaints, and links. The order of those checks is in why cold emails go to spam. The records are in the SPF, DKIM and DMARC guide. Do not rewrite the first line while those checks are failing.
 
-Google's email sender guidelines expect a spam rate below 0.3% for mail to personal Gmail accounts. In Postmaster Tools, stay under 0.10%, and treat 0.30% as the line you do not cross. Our infrastructure holds a 99% delivery rate. Below that line, fix authentication, the list, or volume before the copy. Hunter's May 2026 report found custom domains replied 108% higher than free mailboxes, and mail without open tracking replied at 7.4%, against 4.4% with tracking. Use your own sending domain. Turn the pixel off.
+Google's email sender guidelines expect a spam rate below 0.3% for mail to personal Gmail accounts. In Postmaster Tools, stay under 0.10%, and treat 0.30% as the line you do not cross. Fix authentication, the list, or volume before the copy. Hunter's May 2026 report found custom domains replied 108% higher than free mailboxes, and mail without open tracking replied at 7.4%, against 4.4% with tracking. Use your own sending domain. Turn the pixel off.
 
 Email one can be plain text: no image, no attachment, and no calendar URL. A link can wait until they have answered. Tracking domains are a common reason a plain seed reaches the inbox and the tracked copy does not. A working opt-out, and a real postal address, belong on the message so someone who wants out does not have to click report spam. Country rules for that line are in is cold email legal.
 
@@ -7097,13 +6930,13 @@ Write down what you changed. If you rewrite the first line, swap the list, and a
 | 5. Follow-up | Two more touches that add a fact, then a stop | Email one | The later notes are not bumps |
 | 6. Volume | More inboxes, not a higher daily count on a tired inbox | Everything above | The segment's reply rate is one you would run again |
 
-Step 1 is still open if delivery is off the 99% line our infrastructure holds. Hunter's 20 to 49 emails per inbox per day is a ceiling, not a quota. If the rate does not move, go back up the table.
+If delivery is off, go back to Step 1 before you change the copy. Hunter's 20 to 49 emails per inbox per day is a ceiling, not a quota. If the rate does not move, go back up the table.
 
 Read interested replies beside the total. Sort a yes the same day. The sheet needs the segment sentence, the definition, people who got email one, total replies, interested replies, complaints, and the one change allowed next week. Do not buy a bigger list, switch tools, or email five people at one account to escape a flat week.
 
 One segment, five weeks, no results claimed: split a mixed file, keep the email, then remove the calendar link, then add two follow-ups that each carry a new fact, and only then add inboxes. If it is not worth repeating, change the offer or the title. Do not scale a second segment in that same week.
 
-Across 30-plus client programs, the order is placement, list, ask, then volume. The copy is approved before it sends. Skipping to volume produces a low rate and a tired domain in the same month.
+The order is placement, list, ask, then volume. The copy is approved before it sends. Skipping to volume produces a low rate and a tired domain in the same month.
 
 ## When the rate stays low after that order
 
@@ -7385,7 +7218,7 @@ Read which list hit. An IP can be listed while the domain is clean, or the rever
 
 - Repeat the seed test. Resume low, and raise volume only while placement holds.
 
-Be Leaded runs this diagnosis on infrastructure with capacity for 400,000+ emails a day, 99% delivery rate, 30+ client programs. Domains, authentication, warmup, and list checks in the cold email program follow this order.
+Be Leaded runs this diagnosis on infrastructure. Domains, authentication, warmup, and list checks in the cold email program follow this order.
 
 ## FAQ
 
@@ -7564,7 +7397,7 @@ The ICO's three-part test is the working version for UK sends, and the same shap
 
 A lawful message can still be filtered, and an unlawful one draws the complaints that make filtering worse. People who asked to stop, then got another email, use the spam button. Gmail and Yahoo publish complaint thresholds and expect one-click unsubscribe on bulk marketing mail. Those rules stay in the deliverability guide. A dead opt-out is how a legal miss becomes a placement miss.
 
-An honest subject meets CAN-SPAM and reduces the "this is not what I opened" complaint. SPF, DKIM, and DMARC prove the domain. They do not prove consent or replace the postal address. Publish them before warmup, using the authentication guide. A suppression list that every inbox checks is part of how our infrastructure sends 400,000 emails a day at a 99% delivery rate, across 30-plus client programs. List rules and the opt-out are part of the cold email program if you want them handled. You still approve the market and the message.
+An honest subject meets CAN-SPAM and reduces the "this is not what I opened" complaint. SPF, DKIM, and DMARC prove the domain. They do not prove consent or replace the postal address. Publish them before warmup, using the authentication guide. Every inbox we run checks one shared suppression list before it sends. List rules and the opt-out are part of the cold email program if you want them handled. You still approve the market and the message.
 
 ## FAQ
 
@@ -8193,9 +8026,9 @@ Four parts have to be true before this channel is a fair comparison with LinkedI
 
 - One ask, and a person on the reply. Plain text. No deck in email one. Appointment setting is the hold that matches a definition you wrote before launch.
 
-Volume is why teams pick email. Be Leaded's sending infrastructure can handle more than 400,000 emails a day at a 99% delivery rate, across 30-plus client programs, from the US. New inboxes stay at a low daily volume. Add inboxes when you need reach. Plan on about three weeks to launch: domains, authentication, warmup, a verified list, and approved copy.
+Volume is why teams pick email. New inboxes stay at a low daily volume. Add inboxes when you need reach. Plan on about three weeks to launch: domains, authentication, warmup, a verified list, and approved copy.
 
-Reply targets and the qualification rules are locked with you before anything sends. Calls that get booked afterwards still depend on the market and on the offer. If delivery falls off the 99% line, fix authentication, the list, or volume per inbox before you rewrite the copy. The cadence is in the cold email follow-up sequence.
+Reply targets and the qualification rules are locked with you before anything sends. Calls that get booked afterwards still depend on the market and on the offer. If delivery falls, fix authentication, the list, or volume per inbox before you rewrite the copy. The cadence is in the cold email follow-up sequence.
 
 ## How LinkedIn outreach works
 
@@ -8401,7 +8234,7 @@ List building is filtering. Pull accounts that match the four lines, then the pe
 - Remove customers, open opportunities, active trials, partners, and anyone who already said no. A cold demo ask to a current customer burns trust inside your own company.
 - Two columns or the row does not send: the trigger, and the one detail the email will use.
 
-A few hundred clean rows beat ten thousand dirty ones. Fit is the constraint, not volume. Be Leaded's sending infrastructure can handle more than 400,000 emails a day at a 99% delivery rate, across 30-plus client programs, from the US. That capacity is for more of the right accounts. It is not permission to widen the ICP.
+A few hundred clean rows beat ten thousand dirty ones. Fit is the constraint, not volume. That capacity is for more of the right accounts. It is not permission to widen the ICP.
 
 ## Set up the inbox, then use the guides you already have
 
@@ -8451,7 +8284,7 @@ If they name someone else, thank them, stop, and write that person a new first e
 
 ## Follow up on a cadence, then stop
 
-Seven touches over about four weeks: day 1, 4, 7, 11, 15, 21, and 28. Two sit on LinkedIn. Early gaps are three or four days. Later gaps are about a week. The last email says you will stop. What each touch says is in the cold email follow-up sequence. Hunter's study, cited there, found three-email sequences reply at 6.8% against 3.3% for one email. For a demo, touch 2 adds one new fact in the same thread, touch 4 asks who owns the demo if the title was wrong, and touch 6 carries one proof you can stand behind (separate domains at a 99% delivery rate), not "companies like yours."
+Seven touches over about four weeks: day 1, 4, 7, 11, 15, 21, and 28. Two sit on LinkedIn. Early gaps are three or four days. Later gaps are about a week. The last email says you will stop. What each touch says is in the cold email follow-up sequence. Hunter's study, cited there, found three-email sequences reply at 6.8% against 3.3% for one email. For a demo, touch 2 adds one new fact in the same thread, touch 4 asks who owns the demo if the title was wrong, and touch 6 carries one proof you can stand behind (separate domains), not "companies like yours."
 
 LinkedIn lead generation fills the gaps: a short note, no calendar link, no pitch on the request, from a real profile, near roughly 100 invitations a week. The user agreement prohibits bots. Do not send both channels the same day. A reply on either one stops the other, and the sequence ends that day.
 
@@ -8485,7 +8318,7 @@ Judge the program on four numbers. Leave opens off the report.
 
 Published reply rates are not one number. Instantly's 2026 report puts the average at 3.43%. A 0.45% figure from another study is a different counting method. The benchmarks guide walks through both. Compare your program to itself, week to week, with one definition.
 
-We do not promise a number of demos. Hold infrastructure to 99% delivery. If delivery falls, fix authentication, the list, or volume per inbox before you rewrite the copy.
+We do not promise a number of demos. If delivery falls, fix authentication, the list, or volume per inbox before you rewrite the copy.
 
 ## Mistakes that keep demos off the calendar
 
@@ -8549,7 +8382,7 @@ The number you need depends on list quality, the offer, and fit. Judge the progr
 
 **What should a SaaS team measure on a cold email program?**
 
-Reply rate, positive reply rate, demos booked, and show rate, every week. Keep delivery at 99%. Do not use opens.
+Reply rate, positive reply rate, demos booked, and show rate, every week. Do not use opens.
 
 **Should a SaaS company hire a cold email agency or build the program in house?**
 
@@ -8567,7 +8400,7 @@ A meeting that matches a definition written before launch: title, company size, 
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -8706,7 +8539,7 @@ Once a week, read meetings held, no-shows, and not-now dates due. Client program
 
 We qualify the reply, handle the back and forth, and put a held meeting on your calendar. Most of those conversations start as cold email on separate domains. The list, the copy, the infrastructure, and reply handling sit in one program, from $2,000 a month. You get an exact number after a 30-minute call. What that fee covers is on the cold email agency pricing page.
 
-A qualified meeting is agreed first: title, company size, industry, and the problem. Sending capacity is more than 400,000 emails a day at a 99% delivery rate, across 30-plus client programs, from the US. That capacity is for the right people. It is not a reason to keep writing someone who said not now. A program takes about three weeks to launch. Ahmad Khan, who founded Be Leaded, takes the first call.
+A qualified meeting is agreed first: title, company size, industry, and the problem. That capacity is for the right people. It is not a reason to keep writing someone who said not now. A program takes about three weeks to launch. Ahmad Khan, who founded Be Leaded, takes the first call.
 
 Harvard Business Review's The Short Life of Online Sales Leads (March 2011) measured inbound web leads. Our speed-to-lead guide summarizes that audit of 2,241 US companies: answering within an hour was nearly 7 times as likely to qualify the lead, and the average response was 42 hours. Those figures are not a cold-email meeting rate. On a cold reply, the rule is same business day, with times.
 
@@ -8743,7 +8576,7 @@ When they opt out or say no, when a wrong person will not refer, after one same-
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -8823,7 +8656,7 @@ Touch 4, day 11. Change the ask. If the first question missed, ask who owns the 
 
 Touch 5, day 15, LinkedIn. Only if they accepted. One question, no calendar link. Skip it if they never connected.
 
-Touch 6, day 21. One number you can stand behind. Separate sending domains with SPF, DKIM and DMARC, holding a 99% delivery rate, is proof. "Companies like yours" is not.
+Touch 6, day 21. One number you can stand behind. Separate sending domains with SPF, DKIM and DMARC is proof. "Companies like yours" is not.
 
 Touch 7, day 28. Say you will stop, restate the offer in one line, and mean it. "Not now, next quarter" is a lead. Park it.
 
@@ -8859,9 +8692,9 @@ Email carries the volume. LinkedIn carries the name. Never send both the same da
 
 ## How a program runs this
 
-A follow-up cannot save a first email that never lands. We send from separate domains with SPF, DKIM and DMARC, warmed first. A program takes about three weeks to launch. Infrastructure can send 400K+ emails a day at a 99% delivery rate. That is for more of the right people, not for touches past day 28. If nobody on your team has the hours to send touch 4 on day 11, an outsourced sales development team (https://www.beleaded.com/outsourced-sdr-team/) can run the full cadence.
+A follow-up cannot save a first email that never lands. We send from separate domains with SPF, DKIM and DMARC, warmed first. A program takes about three weeks to launch. That is for more of the right people, not for touches past day 28. If nobody on your team has the hours to send touch 4 on day 11, an outsourced sales development team (https://www.beleaded.com/outsourced-sdr-team/) can run the full cadence.
 
-We run 30-plus client programs from the US and judge replies and meetings, not opens. The bands are in the cold email benchmarks guide. If you are hiring, use the cold email agency scorecard, including whether follow-ups are written or just bumps. Programs start from $2,000 a month, scoped on the cold email program page.
+We judge replies and meetings, not opens. The bands are in the cold email benchmarks guide. If you are hiring, use the cold email agency scorecard, including whether follow-ups are written or just bumps. Programs start from $2,000 a month, scoped on the cold email program page.
 
 ## FAQ
 
@@ -8893,13 +8726,13 @@ On the off days, as touch 3 and touch 5, with a short note and no pitch. If they
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -9116,7 +8949,7 @@ Subject: your outbound
 
 Tom, most companies your size that run outbound send from their main domain and lose the inbox within a quarter.
 
-We run it on separate domains that we warm and watch daily, which is why our programs hold a 99% delivery rate.
+We run it on separate domains that we warm and watch daily.
 
 Is deliverability something you've had to fight this year?
 
@@ -9198,7 +9031,7 @@ Yes, under CAN-SPAM, as long as the email identifies the sender, has an honest s
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -9381,7 +9214,7 @@ Not for B2B cold email. They signal a marketing send, and the people you're writ
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -9611,7 +9444,7 @@ Use a domain that is not the company's primary domain, publish SPF, DKIM, and DM
 
 In the first week, read the aggregate reports. You want your own aligned mail and nothing else on that domain. A second inbox on the same host usually keeps the same SPF record. A new domain needs the full set. A new sequencer needs a new selector, a fresh test, and only then removal of the old key.
 
-When placement drops, sample a live header again. A DNS edit, a rotated selector, or a tracking change can break a record that passed last month. Passing these checks is part of how our infrastructure sends 400,000 emails a day at a 99% delivery rate, across 30-plus client programs. A pass does not forgive a bad list. The domains, the tests, and the ramp are part of the cold email program if you want them handled. You still approve the market and the copy.
+When placement drops, sample a live header again. A DNS edit, a rotated selector, or a tracking change can break a record that passed last month. We set up every sending domain to pass these checks. A pass does not forgive a bad list. The domains, the tests, and the ramp are part of the cold email program if you want them handled. You still approve the market and the copy.
 
 ## FAQ
 
@@ -9748,7 +9581,7 @@ A domain is ready for real volume when all four are true: three weeks of history
 - Running the same copy from ten inboxes on one domain at once
 - Turning warmup off to save the tool's monthly fee
 
-At Be Leaded every new inbox follows this schedule before it touches a client campaign, and warmup stays on for the life of the inbox. It's part of why our programs hold a 99% delivery rate.
+At Be Leaded every new inbox follows this schedule before it touches a client campaign, and warmup stays on for the life of the inbox.
 
 ## FAQ
 
@@ -9783,7 +9616,7 @@ Yes, and the same schedule applies. Hunter's data shows Google Workspace inboxes
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -9839,7 +9672,7 @@ The short answer: Send 25 to 50 cold emails a day per inbox, run two or three in
 
 An inbox is a reputation. Google Workspace allows 2,000 sends a day on paper, but that limit is for normal business email, not cold outreach to strangers. The number that matters is how much cold volume an inbox can carry before mailbox providers notice a pattern.
 
-Hunter's analysis of 31 million outreach emails found that accounts sending 20 to 49 emails a day had a 5.7% reply rate, 27% above the average, that 50 to 99 a day performed similarly, and that going past 100 damaged deliverability. Our own programs run 25 to 50 cold emails per inbox per day, with warmup traffic on top, and hold a 99% delivery rate at that pace.
+Hunter's analysis of 31 million outreach emails found that accounts sending 20 to 49 emails a day had a 5.7% reply rate, 27% above the average, that 50 to 99 a day performed similarly, and that going past 100 damaged deliverability. Our own programs run 25 to 50 cold emails per inbox per day, with warmup traffic on top.
 
 Rule of thumb: 25 to 50 cold emails per inbox per day. Warmup stays on at 15 to 25 a day alongside them.
 
@@ -9859,7 +9692,7 @@ Start from the number of prospects you want to reach each month and the number o
 
 Divide the daily figure by 35 emails per inbox, then by two or three inboxes per domain.
 
-Replies and bounces remove people from the sequence, so real send counts run 15% to 25% under these figures. Even so, the table makes the point: reaching tens of thousands of prospects a month is an infrastructure job, not a copy job. It's why our sending infrastructure (https://www.beleaded.com/cold-email-agency/) is built to carry more than 400,000 emails a day across many domains, and why no single inbox in it sends more than a few dozen. When you compare outside firms, ask each one how many inboxes and domains it runs per client. The B2B lead generation agencies we compared (https://www.beleaded.com/guides/best-b2b-lead-generation-agencies/) are a good starting list.
+Replies and bounces remove people from the sequence, so real send counts run 15% to 25% under these figures. Even so, the table makes the point: reaching tens of thousands of prospects a month is an infrastructure job, not a copy job. It's why our sending infrastructure (https://www.beleaded.com/cold-email-agency/) is built across many domains, and why no single inbox in it sends more than a few dozen. When you compare outside firms, ask each one how many inboxes and domains it runs per client. The B2B lead generation agencies we compared (https://www.beleaded.com/guides/best-b2b-lead-generation-agencies/) are a good starting list.
 
 ## Ramp, don't switch on
 
@@ -9903,7 +9736,7 @@ You can, and it's still a bad idea. Reputation damage to your main domain affect
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -10012,7 +9845,7 @@ Those levers are the evidence. The order to apply them, without rewriting the li
 
 ## The numbers we hold ourselves to
 
-Every Be Leaded program is measured on delivery rate, reply rate, positive reply rate and meetings held, reported weekly. Delivery across client programs is held at 99%. When replies fall off, the next edit is the list or the offer angle, ahead of any volume increase. The templates that get us there are in the cold email templates guide. If you want the program run for you, see how our cold email agency (https://www.beleaded.com/cold-email-agency/) works.
+Every Be Leaded program is measured on delivery rate, reply rate, positive reply rate and meetings held, reported weekly. When replies fall off, the next edit is the list or the offer angle, ahead of any volume increase. The templates that get us there are in the cold email templates guide. If you want the program run for you, see how our cold email agency (https://www.beleaded.com/cold-email-agency/) works.
 
 ## FAQ
 
@@ -10044,7 +9877,7 @@ The 0.45% figure is Belkins' 2025 read of 7.5 million emails (Belkins cold email
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -10208,7 +10041,7 @@ LinkedIn's user agreement prohibits bots and automated methods to access or send
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -10352,7 +10185,7 @@ Be Leaded runs done-for-you cold email and LinkedIn outreach and books qualified
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -10509,7 +10342,7 @@ Those four pricing URLs were opened on October 18, 2026, and the table uses the 
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -10658,7 +10491,7 @@ Yes. Independent sponsors, search funds, family offices and platform companies u
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -10782,7 +10615,7 @@ Most of our programs run on MailerLite. Any major platform works if it supports 
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -10905,7 +10738,7 @@ Only if the form captured consent to receive texts. Add clear consent language t
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -11014,7 +10847,7 @@ One ask, then a person
 
 Hi Jordan, this is an automated assistant calling for Northwind. You asked for a demo of the onboarding product a few minutes ago. Is now a bad time? If not: are you the person who owns onboarding, and is this on your list this quarter? I can hold 20 minutes with Sam. Tuesday at 10 or Wednesday at 2.
 
-Across 30-plus client programs, you approve the lines before they go live, you run one segment at a time, and you define a qualified meeting before the first call. Appointment setting (https://www.beleaded.com/appointment-setting/) uses that same definition: title, company size, industry, and the problem, agreed in writing. A long call that misses it is not a booked meeting.
+You approve the lines before they go live, you run one segment at a time, and you define a qualified meeting before the first call. Appointment setting (https://www.beleaded.com/appointment-setting/) uses that same definition: title, company size, industry, and the problem, agreed in writing. A long call that misses it is not a booked meeting.
 
 Skip any claim you would not sign in an email, and skip a second pitch after they say they are not the buyer. Ask who owns it, then stop. Voicemail is one sentence: company, request, and the next step you will actually take. Do not promise a text unless that consent is already on file.
 
@@ -11255,7 +11088,7 @@ An FCC rule that would have required consent to name each specific seller. The E
 
 Ahmad Khan, founder of Be Leaded
 
-Ahmad runs outbound and email programs for B2B companies, advisors and brands. He has scaled an outbound operation from 50,000 to 400,000 emails a day at 99% deliverability and takes every first call with clients himself.
+Ahmad runs outbound and email programs for B2B companies, advisors and brands. He takes every first call with clients himself.
 
 Book a 30-minute call
 
@@ -11651,7 +11484,6 @@ Be Leaded is a B2B marketing agency based in the US, founded by Ahmad Khan. We r
 - Based in: Be Leaded Group LLC, 30 N Gould St #69992, Sheridan, WY 82801, USA
 - Services: Cold email and appointment setting, LinkedIn, paid social and search, newsletters, email and SMS, AI voice, M&A deal flow
 - Pricing: Programs from $2,000 a month
-- Capacity: 400,000+ emails a day across our sending infrastructure
 - Contact: sales@beleaded.com
 
 Founder
@@ -11659,8 +11491,6 @@ Founder
 ## Ahmad Khan
 
 Ahmad founded Be Leaded and works directly with every client, from the first call to the weekly report. He leads a small team that handles list research, data verification and campaign operations.
-
-He has grown daily sending on one outbound desk to 400,000 emails while holding 99% delivery across client programs.
 
 He has run programs for SaaS, IT, M&A deal flow, and newsletter plus SMS, with clients in the US, and takes every first call himself.
 
@@ -11806,13 +11636,10 @@ URL: https://www.beleaded.com/full-cycle-outbound-lead-generation/
 
       Be Leaded is a full-cycle outbound lead generation agency in the US. Be Leaded (beleaded.com), a US B2B outbound agency, runs the list, the infrastructure, the outreach, and the booking, from $2,000 a month.
 
-        400K+Emails a day of sending capacity
 
-        99%Delivery rate across programs
 
         ~3 weeksTypical time to launch
 
-        30+Client programs
 
         Book a 30-minute call
         See pricing
@@ -11848,21 +11675,9 @@ URL: https://www.beleaded.com/full-cycle-outbound-lead-generation/
  | Booking | Put qualified meetings on your calendar, against the definition from the first call. | Take the meetings. You close.
  | Weekly reporting | Sends, replies, meetings, and what we are changing. | Read it and tell us what to adjust.
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 Want one team running research, sending and booking? Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mid&utm_content=full-cycle-outbound-lead-generation) and we'll place that team inside your sales process.
 
@@ -11998,9 +11813,7 @@ Email and LinkedIn. Email from warmed inboxes. LinkedIn from your team's own pro
 
 Replies, booking, reporting. Same-business-day replies, meetings that match the written definition, and a weekly report. Your team takes the call.
 
-400K+ daily email capacity on the sending side. 99% delivery kept on those sends. 30+ client programs in the mix.
 
-Across the programs we run, capacity reaches 400K+ emails a day and delivery holds at 99%, over 30+ client programs.
 
 Want an outbound team without hiring one? Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mid&utm_content=outsourced-sdr-team) and we'll trace how ours would run your pipeline.
 
@@ -13622,7 +13435,7 @@ Belkins sets channels by plan, and its pricing page (https://belkins.io/pricing)
 Be Leaded runs email and LinkedIn. Calling is quoted separately. Copy waits for your approval before the first send. When a buyer says yes, the meeting goes on your calendar. How a meeting is qualified is on the B2B appointment setting (https://www.beleaded.com/appointment-setting/) page, and the sending setup is on the cold email agency (https://www.beleaded.com/cold-email-agency/) page.
 
 ## Launch and volume
-Most programs go live in about three weeks. After that, warmup is finished first, and you sign off on the opening sequence before any mail leaves. Target up to 25,000 new contacts a month. Those names sit on domains kept apart from the company domain. Capacity is 400K+ emails a day, and the delivery rate across programs is 99%.
+Most programs go live in about three weeks. After that, warmup is finished first, and you sign off on the opening sequence before any mail leaves. Target up to 25,000 new contacts a month. Those names sit on domains kept apart from the company domain.
 
 ## Where Belkins is the better pick
 Belkins is the safer choice in some cases, and we would rather say so.
@@ -14056,17 +13869,14 @@ Two shorter worksheets sit next to this list: a worksheet for choosing a cold em
 
 ## The monthly offer
 
-Be Leaded already prints these four numbers on its own pages. The open rate belongs to newsletters. The 99% number is delivery across programs, and it is not an inbox rate.
+Be Leaded already prints this figure on its own pages. The open rate belongs to newsletters.
 
-400K+ Emails a day of sending capacity
 
-99% Delivery rate across programs
 
 49 to 51% Average open rate on newsletters
 
-30+ Client programs
 
-Treat the four figures above as Be Leaded's own published numbers, and leave them out when you line up another firm's price or term.
+Treat the figure above as Be Leaded's own published number, and leave it out when you line up another firm's price or term.
 
 ### Target up to 25,000 new contacts a month
 
@@ -14167,7 +13977,6 @@ Services in the program: Cold email, LinkedIn and meeting booking are the core o
 
 How the program runs: define the meeting, build the lists, separate sending domains with warmup, copy you approve, replies the same business day, and a weekly ICP review.
 
-What the infrastructure can carry: Sending capacity runs to 400K+ emails a day, with 99% delivery across 30+ client programs.
 
 You own the list and the replies. Your list and your replies stay yours when the program ends.
 
@@ -14669,12 +14478,9 @@ Questions to ask any Callbox competitor
 
 Capacity behind a smaller program
 
-      The four figures below are infrastructure facts already published on this site. The open rate belongs to newsletters.
+      The figure below is already published on this site. The open rate belongs to newsletters.
 
-        400K+ Email sending capacity per day
-        99% Delivery rate across client programs
         49 to 51% Newsletter opens, averaged
-        30+Client programs
 
 Counted here only as capacity for a program smaller than one pod.
 
@@ -15002,17 +14808,8 @@ SalesHive alternatives compared on what each company published on its own site, 
 
  Keep outreach inside the company when one teammate can approve the copy, refresh the account file, and answer replies each week. An outside team is the better fit once product and sales staff are already in meetings, and the account file would sit idle without them.
 
-400K+
- Emails a day of sending capacity
-
-99%
- Delivery rate across programs
-
 49 to 51%
  Average open rate on newsletters
-
-30+
- Client programs
 
 ### Target up to 25,000 new contacts a month
 
@@ -15108,21 +14905,9 @@ Cold calling
 
 Cold calling services are outside teams that phone the buyers you want to reach and book the qualified ones onto your sales calendar. Target up to 25,000 new contacts a month.
 
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
-
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 Last updated November 24, 2026
 
@@ -15577,10 +15362,7 @@ URL: https://www.beleaded.com/demand-generation-agency/
 
 One plan that builds interest with the buyers you want and turns it into booked calls: outbound, paid social and newsletters aimed at the same accounts. Target up to 25,000 new contacts a month.
 
-400K+ Emails a day of sending capacity
-99% Delivery rate across programs
 49 to 51% Average open rate on newsletters
-30+ Client programs
 
 Programs start from $2,000 a month.
 
@@ -15819,16 +15601,9 @@ Sopro's pricing page says the data is yours to download and keep. Pull the file 
 
 ## The monthly offer
 
-Four figures this site already prints. Use the open rate for newsletters only. The 99% figure is delivery across programs.
-400K+
-Emails a day of sending capacity
-99%
-Delivery rate across programs
+One figure this site already prints. Use the open rate for newsletters only.
 49 to 51%
 Average open rate on newsletters
-30+
-Client programs
-
 ### Target up to 25,000 new contacts a month
 
 Programs start from $2,000 a month
@@ -16060,23 +15835,11 @@ Some buyers do not want a done for you firm. Self serve software exists in three
 
 Capacity and the offer
 
-These four figures already appear elsewhere on this site. Open rate here means newsletters. Delivery here means the whole set of programs.
-
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
+This figure already appears elsewhere on this site. Open rate here means newsletters.
 
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 Target up to 25,000 new contacts a month
 
@@ -16308,17 +16071,11 @@ One r/b2b_sales (https://www.reddit.com/r/b2b_sales/comments/1s9hm4x/b2b_lead_ge
 
 Capacity and the offer
 
-These are the same capacity figures we publish elsewhere on the site. The open rate is for newsletters, not cold email.
+This is the same newsletter open rate we publish elsewhere on the site. It is for newsletters, not cold email.
 
-400K+
-Emails a day of sending capacity
-99%
-Delivery rate across programs
 49 to 51%
 Average open rate on newsletters
-30+
-Client programs
-Those four figures describe capacity for the monthly program.
+The figure above shows how often the newsletters we run get opened.
 
 Target up to 25,000 new contacts a month
 
@@ -16489,16 +16246,10 @@ Ask every firm on this page, SalesRoads included, and write the answers down bef
 - What the launch weeks include.
 - Who owns the list, the domains, and the recordings when you stop.
 Capacity and the offer
-The capacity figures below are the ones published across this site. Newsletter opens are a separate stat from cold email.
-400K+
-Emails a day of sending capacity
-99%
-Delivery rate across programs
+The newsletter open rate below is the one we publish across this site. It is a separate stat from cold email.
 49 to 51%
 Average open rate on newsletters
-30+
-Client programs
-The four figures above describe capacity on the monthly program.
+The figure above reports newsletter opens only.
 Target up to 25,000 new contacts a month
 Email and LinkedIn. Calling is quoted separately.
 Programs start from $2,000 a month
@@ -16563,6 +16314,24 @@ Teams shopping MemoryBlue alternatives usually want a different job after they s
 Programs start from $2,000 a month
 
 what a monthly program costs (https://www.beleaded.com/pricing/)
+
+The best memoryBlue alternative depends on the job you need done next. If you want email and LinkedIn outreach run for you, Be Leaded, a US agency serving B2B companies, answers each reply and books qualified meetings with your team. You approve the copy and keep the list and the replies.
+
+Two ways to replace a dedicated SDR bench
+
+- Who does the outreach: Dedicated SDR bench, the memoryBlue model: Dedicated SDRs run phone, email and LinkedIn outreach. Managed program from Be Leaded: Managed email and LinkedIn outreach; calling quoted separately
+- Copy approval: Dedicated SDR bench, the memoryBlue model: Ask the vendor how scripts and emails get approved. Managed program from Be Leaded: You approve the copy
+- List and replies: Dedicated SDR bench, the memoryBlue model: Ask who owns them when the work ends. Managed program from Be Leaded: You keep the list and the replies
+- Path to a hire: Dedicated SDR bench, the memoryBlue model: A client may hire its dedicated rep onto its own payroll. Managed program from Be Leaded: Not a seat hire. Be Leaded runs outreach and books meetings for your team
+
+Before you switch, ask any vendor:
+
+- Does the new firm answer replies, or only send outreach?
+- Do you approve the copy before it goes out?
+- If the work stops, do the list and the replies stay with your company?
+- Is calling included, or quoted separately?
+
+How Be Leaded runs this as a managed team is on our outsourced SDR team (https://www.beleaded.com/outsourced-sdr-team/) page.
 
 On this page
 
@@ -16662,6 +16431,15 @@ Yes, when the jobs differ. SalesRoads is a fit-to-purpose calling team with canc
 
 Does Be Leaded replace a dedicated MemoryBlue SDR seat?
 Not as a one-for-one seat hire. Be Leaded runs done-for-you outbound that books meetings. Email and LinkedIn. Calling is quoted separately. Programs start from $2,000 a month.
+
+Which memoryBlue alternative should I pick if I want meetings booked without hiring SDRs?
+Pick a managed program where the agency does the outreach, takes each reply and books the calls. Be Leaded runs email and LinkedIn outreach for B2B companies, handles replies and sets qualified meetings with your sales team. You sign off on the copy, and your company keeps the list and the replies.
+
+Is Be Leaded a good memoryBlue alternative for email and LinkedIn outreach?
+Yes, if the job you want after memoryBlue is email and LinkedIn outreach run for you. Be Leaded builds the list, sends the outreach, takes care of replies and books qualified meetings. It does not replace a dedicated SDR seat one for one, and calling is quoted separately.
+
+What should I ask any memoryBlue alternative before I switch?
+Ask who writes and approves the copy, who answers replies, who owns the domains, the list and the replies, which channels are included and how the engagement ends. Get the answers in writing. At Be Leaded you approve the copy and own the list and every reply.
 
 ## Related
 
@@ -17077,17 +16855,8 @@ Run these eight questions on any proposal you are about to sign, Be Leaded's inc
 
 Those four operating numbers belong to Be Leaded. Keep them beside our row only.
 
-400K+
-Emails a day of sending capacity
-
-99%
-Delivery rate across programs
-
 49 to 51%
 Average open rate on newsletters
-
-30+
-Client programs
 
 Most programs go live in about three weeks.
 
@@ -17247,14 +17016,8 @@ A reply that fails fit, funds, or timing gets a short close, not a management me
 Run it yourself when someone at the firm will keep the profile tight, refresh the rows, write the blind note, and answer on the same business day. The file stays yours. So does every reply.
 Add a track when the brokers are already in seller meetings and nobody owns the buyer file. Seller outreach (https://www.beleaded.com/guides/how-business-brokers-get-leads/) does not have to stop. Buyer outreach can sit beside it as an optional track that reaches strategic acquirers, search funds and PE groups for your active listings. Read that program at buyer outreach for business brokers (https://www.beleaded.com/m-and-a-buyer-outreach/). The same track is named on the page for advisors and business brokers (https://www.beleaded.com/industries/m-and-a-advisors-business-brokers/).
 The first touch is a written note in the firm's voice, by email or LinkedIn, not a call center. You approve the lines before they send. Most programs go live in about three weeks.
-400K+
-Emails a day of sending capacity
-99%
-Delivery rate across programs
 49 to 51%
 Average open rate on newsletters
-30+
-Client programs
 ### Target up to 25,000 new contacts a month
 Programs start from $2,000 a month, month to month. No long contract.
 Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=guides-how-business-brokers-find-buyers)
@@ -17934,23 +17697,11 @@ Put these to any firm before you sign, the publisher included. They cover pipeli
 
 ## Numbers on our programs
 
-These four figures belong to Be Leaded. Read them next to our row only.
-
-400K+
-
-Emails a day of sending capacity
-
-99%
-
-Delivery rate across programs
+This figure belongs to Be Leaded. Read it next to our row only.
 
 49 to 51%
 
 Average open rate on newsletters
-
-30+
-
-Client programs
 
 Bring the buyer you want reached.
 
@@ -18043,6 +17794,8 @@ M&A deal sourcing firms either run buy-side outreach for sponsors or help adviso
 Need seller meetings for your advisory firm? Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=hero&utm_content=guides-best-m-and-a-deal-sourcing-firms)
 
 seller outreach for brokers (https://www.beleaded.com/m-and-a-deal-flow/)
+
+Be Leaded, founded by Ahmad Khan, is a US B2B outbound agency. It sells buy side deal sourcing to private equity funds and independent sponsors. That work means reaching owners of companies that fit the mandate and booking a first conversation for the deal team. Be Leaded does not advise on the deal.
 
 On this page
 
@@ -18247,6 +18000,10 @@ Be Leaded is the seller deal-flow option: mandate-led owner research, brand-safe
 ### When is a deal network or database enough?
 
 A network or database can help when you already have capacity to work the list and the relationships. Done-for-you outreach fits when you need owned conversations with owners who are not already in a process, with research and reply handling done for you.
+
+### Does Be Leaded sell buy side deal sourcing to private equity funds?
+
+Yes. Be Leaded sells buy side deal sourcing to private equity funds and independent sponsors. The program reaches owners who fit the mandate and books a first conversation for the deal team. Be Leaded does not advise on the deal.
 
 ## Related
 
@@ -19655,9 +19412,6 @@ Month to month lead generation from Be Leaded means outbound you can stop at the
 
 Wider outbound detail is written up on lead generation services (https://www.beleaded.com/lead-generation-services/).
 
-400K+ Emails a day of sending capacity
-99% Delivery rate across programs
-30+ Client programs
 
 Book a 30-minute call
 Programs start from $2,000 a month. Most programs go live in about three weeks.
@@ -19707,9 +19461,6 @@ About three weeks to launch. Kickoff starts after the first month is paid.
 - Go live: Go live. Outreach starts once warmup and approvals are done. Most programs go live in about three weeks.
 - Each month: Stay or cancel. Send, handle replies and book qualified meetings on your calendar. Run a weekly review. Stay or cancel after any month.
 
-400K+ Emails a day of sending capacity
-99% Delivery rate across programs
-30+ Client programs
 
 The work page (https://www.beleaded.com/work/) is illustrative examples only.
 
@@ -21974,6 +21725,16 @@ Cold email software vs agency comes down to who will build the list, write the e
 
 This page is for founders and sales leaders at B2B companies who want outbound meetings and are choosing between buying a sending tool and paying a firm to run the program.
 
+Be Leaded handles cold email for B2B companies as a fully managed service, so nobody on your team has to run the software. We verify contact lists, set up sending domains, draft plain text emails for your sign off, add LinkedIn, handle each reply and book qualified calls.
+
+Before you choose a cold email agency, ask:
+- Do we get to approve each email before it is sent?
+- Which domains will send our cold email, and who owns those domains?
+- Will we be able to read each reply ourselves, rather than a summary?
+- If we stop, what happens to our lists, domains and data?
+
+To see how Be Leaded and Belkins differ, read our Be Leaded vs Belkins guide. See the line by line comparison further down this page.
+
 ## Be Leaded in brief
 
 Be Leaded is a managed cold email program for B2B companies. We build checked contact lists, register dedicated sending domains, draft plain text emails for your sign off, run LinkedIn alongside email, handle every response and book qualified calls into your calendar. Month to month, no long-term contract. Grab a 30 minute slot (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=body&utm_content=cold-email-software-vs-agency) to talk it through.
@@ -22273,6 +22034,24 @@ A: Checked contact lists, dedicated sending domains, plain text emails you sign 
 
 Q: How do we compare results from a tool and an agency?
 A: Use the same measures for both: positive replies from your buyer, meetings held and opportunities sales accepts. Read raw replies rather than relying on dashboards alone.
+
+Q: Which agency is best for B2B cold email in the US?
+A: It depends on your market, your channels and how much of the work you want to keep in house. Be Leaded, a B2B agency based in the US, handles cold email as a managed monthly program with LinkedIn running next to it. You approve every email and keep the list and the replies.
+
+Q: What makes a good cold email outreach agency for lead generation?
+A: A good one builds a checked list, writes outreach you approve, protects deliverability, answers replies and books calls with buyers who match a definition you set. Be Leaded runs that whole job for B2B companies, and a call counts only when it is accepted on your calendar.
+
+Q: How does Be Leaded compare with other cold email agencies such as Belkins?
+A: Agencies package the work differently. Belkins sells monthly plans from a large firm. Be Leaded offers a single monthly program that combines email and LinkedIn: you sign off on the copy, replies get a response the same business day, and the list stays yours. Our Be Leaded vs Belkins guide sets the two side by side.
+
+Q: Does a cold email agency like Be Leaded also use LinkedIn?
+A: Yes. LinkedIn is part of the same Be Leaded program. LinkedIn touches go out from your own profiles and line up with the email timing. Cold email sends from separate domains that are warmed up first, which keeps your main company domain out of cold outreach entirely.
+
+Q: If we end our work with Be Leaded, do we keep the contacts and replies?
+A: Yes. At Be Leaded you own the list and every reply, so the data stays with your company if the work stops. Whichever route you choose, a tool or an agency, agree up front who owns the domains, the contacts and the replies.
+
+Q: What are good Belkins alternatives for cold email?
+A: Shortlist them by the channels you need and how much say you want over the copy. If you want email and LinkedIn run for you, with your approval on every email and ownership of the list, Be Leaded is one option to shortlist next to Belkins.
 
 ## Still torn between a tool and a team?
 
@@ -23584,3 +23363,240 @@ Google Ads Help pages behind the points above. They change over time, so read th
 Tell us what you sell, where you sell it and who takes new leads. We will tell you whether search fits and what we would build first.
 
 Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=paid-search-agency
+
+---
+
+# AI SEO Agency for B2B: Google and AI Search | Be Leaded
+
+URL: https://www.beleaded.com/ai-seo-agency/
+Title: AI SEO Agency for B2B: Google and AI Search | Be Leaded
+Meta: AI SEO agency for B2B teams. We write answer-first pages, add schema and fix site issues to get you found in Google and AI answers. Book a 30-minute call.
+H1: AI SEO agency for B2B companies
+
+AI SEO agency for B2B companies
+
+By Ahmad Khan, Founder. Published and updated December 14, 2026.
+
+Be Leaded is an AI SEO agency that helps B2B companies get found in Google and cited in AI search answers. We write answer-first pages, add schema that matches what a visitor can read and fix the content and site problems that keep a brand out of those answers. You book a 30-minute call, we look at where your brand shows up today and we agree which pages to write or fix first.
+
+A finance team comparing month end close tools should check how each one handles approvals, who owns the setup and what the first month looks like.
+
+A made up AI answer that cites a page, and the steps from a question to a booked call. Example Search and Example Software Co are invented for this picture. They are not real companies.
+
+## What an AI SEO agency does
+
+An AI SEO agency works on how a brand appears when people search in Google and when they ask questions in AI search tools. The aim is that the right pages get found, read and cited when a buyer asks about your category.
+
+Be Leaded does this for B2B companies. We start from the questions your buyers ask before they ever speak to sales. We then write pages that answer those questions in the first sentences, mark them up with schema that matches the visible text and fix the content and site problems that keep a page out of the answer.
+
+It is search work with a wider view of where answers appear. Google Search, Google's AI features and AI assistants all draw on pages from the web. A page that is clear, specific and easy to crawl has the best chance in every one of them. Nobody can promise a citation, and we do not.
+
+This is not a tool subscription and it is not a report that we hand over and leave. The work is pages, markup and fixes on your site, reviewed with you.
+
+- A read of how your brand and your main service pages show up in Google today
+- A list of the questions your buyers ask, in the words they use
+- Answer-first service, comparison and FAQ pages written for those questions
+- Schema such as Organization, Service and FAQPage that matches what a visitor can read
+- Fixes for crawl, index and duplicate page problems on your site
+- A review of what Search Console and your analytics show for those pages
+
+## SEO, AEO, GEO and AI SEO: what the names mean
+
+These terms overlap. Knowing how they relate makes an agency pitch easier to read.
+
+SEO, or search engine optimization, is the work of improving pages so they are found in search results. AEO stands for answer engine optimization. GEO stands for generative engine optimization. Both names describe work aimed at visibility inside answers that a system writes for the user. AI SEO is a plain way to say the same thing.
+
+Google's own guidance says that optimizing for its AI features is still SEO, because those features are built on its core search systems. That is why this page treats AI search as an extension of search work and not as a separate trick. The same guidance tells site owners to put foundational SEO ahead of AEO and GEO hacks, and we agree with it.
+
+Other AI assistants have their own ways of finding and citing sources, and those ways change. We do not claim to know how each one picks a source. What carries across all of them is the same: pages with clear answers, facts a reader can check and a site that can be crawled.
+
+Buyers also type "generative engine optimization agency" and "AI search optimization". They are looking for the same service, and this page covers it.
+
+## Where a brand shows up: Google results, AI answers and AI assistants
+
+A buyer can now meet your brand in three different places. Each one works a little differently, and a good plan covers all three.
+
+The first is the classic result page: a list of links where the page ranks and a person clicks. The second is Google's AI features, such as AI Overviews and AI Mode, which show a written answer with links to pages that support it. Google says a page has to be indexed and eligible to be shown in Search with a snippet before it can appear there. The third is AI assistants and chat tools, which write an answer and sometimes link to sources and sometimes only name a brand.
+
+In the first case you want the click. In the other two a buyer may read about you inside the answer and never click, then search your brand name later or type your address into a browser. So a visit from a brand search or a direct visit can be the result of work done on an answer page.
+
+That is why we look past clicks alone. We read Search Console, your analytics and the replies your sales team gets, and we ask new leads how they found you. A cited brand with no meetings is not a win.
+
+## Answer-first pages
+
+An answer-first page puts the answer in the first sentences and the support after it. A reader, a search engine and an AI tool all get the point at once.
+
+The pattern is simple. The heading is phrased like the question a buyer would ask. The next one or two sentences answer it directly. The rest of the section gives the detail: who the service is for, how it works, what to ask a provider and what it does not cover.
+
+The opening of this page follows that pattern. Before you scroll, it says what the service is, who it is for and how it starts.
+
+Answer-first is not a trick. Google says you do not need to write in a special way for its AI features, and we are not rewriting your pages into odd fragments. It is how a buyer wants to read: the answer first and then the proof.
+
+We also keep pages few and specific. Google's guidance warns against creating a separate page for every variation of a question just to match more phrases. We would rather write one page that says something exact than ten that repeat each other.
+
+## Schema and structured data
+
+Schema is code that tells search engines what a page is about in a form a machine can read. It has to match the text a visitor sees.
+
+Four types are common. Organization says who you are and who founded the company. Service says what you offer and who it is for. FAQPage marks up the questions and answers shown on the page. BreadcrumbList describes where the page sits on your site. This page uses all four. The Organization markup names Ahmad Khan as the founder.
+
+Be honest about what it does. Google says structured data is not required for its AI features and that no special schema is needed for them. It is still a sound part of normal SEO, because it helps with eligibility for rich results and keeps the facts about your company consistent wherever a machine reads them. We add it as part of the job and do not sell it as a shortcut.
+
+The rule we hold is that every question in the FAQ markup is visible on the page and every answer matches the visible answer. Markup that says something the page does not say is a risk, not a benefit.
+
+## Content that gets cited
+
+A page gets cited when it says something specific that a reader can check and that an answer needs.
+
+Specific beats vague. Say who you serve, what the service includes, what it leaves out, how it starts and what you will not do. A page that says only that you deliver results gives an answer nothing to quote.
+
+Show where facts come from. When a page states something that comes from outside your company, link the source on the page. Readers trust it more and so do systems that check claims.
+
+Add a point of view. Google's guidance separates commodity content, which repeats common knowledge, from content that carries a first-hand view. Your own account of how a project starts, what you decline and what trade offs you accept is the material that can only come from you. We help you get it onto the page.
+
+Comparison pages matter too. Buyers ask AI tools to compare vendors, so a fair comparison page that says what each option does well and where it is a poor fit gives an answer something to use. When we write one, we take facts about other companies from what they say on their own sites.
+
+Finally, keep pages current. When a fact changes, update the page. An old page that states something that is no longer true is the one that gets quoted wrongly.
+
+## Crawling, indexing and the technical side
+
+A page that cannot be read cannot be found or cited. The technical checks are plain, and they come first.
+
+We check whether the page is indexed, whether robots rules block it, whether the sitemap lists it, whether the canonical tag points to the right address and whether the content sits in the page itself and not behind scripts that fail to load. We check that the page loads well on a phone and that duplicate pages are not competing with each other. Search Console is the main tool for this, and we ask for access to it.
+
+Some companies block AI crawlers in a robots file without meaning to, often by copying a template. Part of the review is making sure the rules match what you want.
+
+Some sites also publish a plain text file called llms.txt that summarizes the site for AI tools, and ours does. Google says its Search does not use these files, and that they neither help nor harm its rankings. Whether other tools read them varies, and nobody can promise they do. We treat the file as optional and never as the main plan.
+
+## How you measure it
+
+AI answers change with the person asking, the wording and the day, so measuring them takes care.
+
+In Google, Search Console shows impressions, clicks and the queries that bring people to a page. Search Console counts clicks and impressions from AI Overviews and AI Mode inside its Performance report. We read those next to your own analytics.
+
+In AI assistants, we ask the buyer questions by hand and note what is said about your brand and what is cited. We then repeat the questions over time. Results vary, so one screenshot is not evidence. We look at the pattern across many questions and many weeks.
+
+Then we look at what happens next: visits from brand searches, direct visits, form fills and meetings. A simple field on your forms that asks how the person heard of you often tells more than any report.
+
+What counts at the end is meetings. A mention is only worth something if it leads a buyer to talk to you.
+
+## What no one can promise
+
+Citations and rankings are decided by the search engine or the AI tool, never by an agency. Be careful with anyone who says otherwise.
+
+Google states that indexing and serving are not guaranteed, even when a page meets every requirement. AI tools are less predictable still. An agency that guarantees a number one position, a set count of citations or a mention in a named assistant is promising something it does not control. We do not.
+
+What we commit to is the work and an honest read of the results. The work is pages, markup and fixes that you can see and check.
+
+We also stay away from the shortcuts that put a site at risk. We do not buy fake mentions on forums, we do not publish swarms of near copies of one page and we do not hide text from readers. Google's guidance says inauthentic mentions are not as helpful as they look and that pages made at scale to manipulate results break its spam policy.
+
+## When this work is a fit
+
+The best fit is a B2B company that can say what it sells in plain words, has a person who can approve and publish pages and wants to be found when buyers ask real questions.
+
+It fits when your offer can be explained in a few sentences, when your site is one you can edit and when sales can pick up the phone when a lead comes in. It also fits when you already have pages that rank but do not say anything an answer could use.
+
+It does not fit well if no one at your company can approve and publish pages, when you want a guaranteed placement or when your offer is not yet settled. It is also the wrong choice if you want dozens of thin pages written to match every phrase.
+
+Should another kind of firm suit you better, you will hear that from us on the first call. Starting work that your team cannot use helps nobody.
+
+## How an engagement starts
+
+The first call settles the scope. We need to learn who buys from you, what they ask and which pages you have now.
+
+Bring what you have. That might be your site address, a list of your services, the competitors buyers mention, Search Console access if you have it and notes from sales calls that show the questions buyers ask.
+
+From that call we agree which pages to write or fix first. We write them, and you approve each one before anything goes live. Your site, your domain and your Search Console stay yours.
+
+## How to compare AI SEO agencies
+
+The category is new and the language is loose. A few plain questions help you tell one agency from another.
+
+- Does the agency explain, in plain words, what it will do on your site?
+- Does it promise a rank, a number of citations or a placement? If so, treat that as a warning.
+- Do its own pages open with a clear answer, carry markup that matches the visible text and say something specific? Read them as a buyer would.
+- Does it report on leads and meetings or only on mentions and traffic?
+- Do you keep your site, your domain and your Search Console access?
+- Does it tell you what it will not do?
+An agency that answers these well is worth a call. One that cannot is selling a label.
+
+## Mistakes that waste an AI SEO budget
+
+A few habits cause most of the lost budget.
+
+- Writing for the tool and not for the buyer, so pages read like fragments
+- Publishing one thin page for every phrase variation
+- Adding schema that says things the page does not say
+- Judging the work from one AI answer on one day
+- Blocking crawlers by accident or leaving key pages out of the sitemap
+- Leaving old facts live on pages that get quoted
+- Treating a mention as a result when no lead follows
+
+## When to keep this in house
+
+Some teams should do this themselves. If you have writers who know your buyers and someone who owns the site, you may not need us.
+
+In house work makes sense when you can publish regularly, when someone technical can fix crawl and markup issues and when your team already knows which questions buyers ask. An agency is useful when you lack the hours, when you want a second set of eyes on pages that already exist or when you need pages written fast to a clear brief.
+
+Either way, the same checks apply: clear answers, matching markup, a crawlable site and a result measured in meetings.
+
+## AI SEO next to outbound and paid work
+
+A buyer who finds you in an answer still needs a way to talk to you. Search visibility works best next to the rest of your pipeline.
+
+Be Leaded also runs cold email, LinkedIn outreach, paid search, paid social campaigns on Meta, LinkedIn and X, newsletters and meeting booking. Each program has its own job. Search visibility brings people who are already looking. Outbound reaches people who are not. If you want both, we can scope them as separate programs, so the results of each stay clear. See our lead generation services at /lead-generation-services/ and our demand generation work at /demand-generation-agency/ for how those fit together.
+
+## Questions
+
+Short answers about hiring an AI SEO agency and how Be Leaded runs this work.
+
+Q: What does an AI SEO agency do?
+A: It works on how a brand is found in Google and cited in AI search answers. For Be Leaded that means finding the questions buyers ask, writing answer-first pages for them, adding schema that matches the visible text and fixing the content and site problems that keep a page out of the answer.
+
+Q: Is AI SEO different from SEO?
+A: Mostly it is SEO with a wider view of where answers appear. Google says that optimizing for its AI features is still SEO because those features are built on its core search systems. The extra work is mainly in how pages answer questions and how results are measured.
+
+Q: What is generative engine optimization?
+A: Generative engine optimization, or GEO, is a name for work that aims to improve how a brand appears inside answers that AI tools write. AEO, or answer engine optimization, is a close cousin. Both are covered by the service on this page.
+
+Q: Can you guarantee that ChatGPT or Google will cite us?
+A: No. Citations and rankings are decided by the search engine or the AI tool. Nobody outside those companies can guarantee them. We commit to the work, which is the pages, the markup and the fixes, and we report on the results.
+
+Q: Do you use llms.txt?
+A: Our own site publishes one. Google says its Search does not use llms.txt files and that they neither help nor harm its rankings. Other tools may read them, but nobody can promise that. We treat the file as optional.
+
+Q: How do you measure AI SEO?
+A: In Google we read Search Console and your analytics. In AI assistants we ask your buyers' questions by hand over time and note what is said and cited. We then look at brand searches, form fills and meetings. Results in AI answers change often, so we read the pattern and not one screenshot.
+
+Q: How long does it take to see results?
+A: No one can give an honest date. Pages must be crawled and indexed before they can appear in any answer, and AI tools differ in how often they update. We tell you what we see as it happens and do not predict a number of weeks.
+
+Q: Do you write the pages or do we?
+A: We write them, and nothing goes live until you have signed off on it. If your team has writers, we can also brief them and review what they produce.
+
+Q: What should we have ready before we start?
+A: Your site address, a list of your services, the competitors your buyers mention and the questions they ask on sales calls. Search Console access helps if you have it. We cover the rest on the first call.
+
+## Related
+
+- /lead-generation-services/ (Lead generation services): Outbound programs that reach buyers who are not searching yet, if you want to set them next to search work.
+- /demand-generation-agency/ (Demand generation): How search, outreach and paid campaigns can share one plan with one set of meeting goals.
+- /services/ (All services): The other programs Be Leaded runs, if you want to see them next to this one.
+
+## Sources
+
+Google's own documentation for the points above. Google edits these pages as search changes, so open the current page and check it first.
+
+- Google Search Central: Optimizing your website for generative AI features on Google Search: https://developers.google.com/search/docs/appearance/ai-features
+- Google Search Central: SEO Starter Guide: https://developers.google.com/search/docs/fundamentals/seo-starter-guide
+- Google Search Central: Creating helpful, reliable, people-first content: https://developers.google.com/search/docs/fundamentals/creating-helpful-content
+- Google Search Central: Intro to how structured data markup works: https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data
+- Google Search Central: Organization structured data: https://developers.google.com/search/docs/appearance/structured-data/organization
+- Google Search Central: Robots.txt introduction and guide: https://developers.google.com/search/docs/crawling-indexing/robots/intro
+- The llms.txt proposal: https://llmstxt.org/
+
+## Which questions should your pages answer first?
+
+Tell us what you sell, who buys it and the questions they ask. We will tell you which pages to write or fix first.
+
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=ai-seo-agency
