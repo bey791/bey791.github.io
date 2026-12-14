@@ -1100,9 +1100,9 @@
       var yawSign = 1;
       var DEF = [
         { n: 1000, text: function (n) { return fmt(n) + " accounts"; }, log: "01 targeting: 1,000 accounts researched" },
-        { n: 940, text: function (n) { return fmt(n) + " valid"; }, log: "02 verification: 940 valid, 60 removed" },
-        { n: 6, text: function (n) { return n + " inboxes, 2 domains"; }, log: "03 infrastructure: 2 domains, 6 inboxes, warm" },
-        { n: 3760, text: function (n) { return fmt(n) + " touches"; }, log: "04 sequencer: 3,760 touches over 21 days" },
+        { n: 0, text: function () { return ""; }, log: "02 verification" },
+        { n: 0, text: function () { return ""; }, log: "03 infrastructure" },
+        { n: 0, text: function () { return ""; }, log: "04 sequencer" },
         { n: 96, text: function (n) { return fmt(n) + " replies, 32 positive"; }, log: "05 replies: 96 in, 32 positive" },
         { n: 0, text: function () { return ""; }, log: "06 calendar: meetings on your calendar" },
         { n: 0, text: function () { return "Yours to close"; }, log: "07 handoff: your calendar" }
@@ -1499,7 +1499,7 @@
       function bootModule(i) {
         var m = mods[i]; if (m.on) return;
         m.on = true; m.cT = 0; if (holdMotion()) { m.boot = 1; m.count = DEF[i].n; }
-        m.lab.classList.add("on"); if (!DEF[i].n) m.lab.querySelector("[data-sm-stat]").textContent = DEF[i].text(0);
+        m.lab.classList.add("on"); if (!DEF[i].n && m.lab.querySelector("[data-sm-stat]")) m.lab.querySelector("[data-sm-stat]").textContent = DEF[i].text(0);
         log(DEF[i].log);
         if (i === 6 && !finished) { finished = true; setTimeout(function () { log("cycle complete. awaiting your list_", "sys-done"); setState("running"); }, holdMotion() ? 0 : 1400); }
       }
@@ -1524,7 +1524,7 @@
           var m = mods[i];
           if (m.on && m.boot < 1) m.boot = Math.min(1, m.boot + dt / 0.8);
           if (m.hot > 0) m.hot = Math.max(0, m.hot - dt * 2.2);
-          if (m.on && m.cT >= 0 && m.cT < 1.6) { m.cT += dt; var u = ease(clamp(m.cT / 1.4, 0, 1)); var n = Math.round(DEF[i].n * u); if (n !== m.count) { m.count = n; m.lab.querySelector("[data-sm-stat]").textContent = DEF[i].text(n); } }
+          if (m.on && m.cT >= 0 && m.cT < 1.6) { m.cT += dt; var u = ease(clamp(m.cT / 1.4, 0, 1)); var n = Math.round(DEF[i].n * u); if (n !== m.count) { m.count = n; if (m.lab.querySelector("[data-sm-stat]")) m.lab.querySelector("[data-sm-stat]").textContent = DEF[i].text(n); } }
         }
         if (holdMotion() || !running || sceneT < 0.9) return;
         emitAcc += dt * (quality > 1 ? 12 : 7);
@@ -1689,7 +1689,7 @@
       });
       window.addEventListener("resize", function () { if (W) { size(); once(); } });
       function runReduced() {
-        if (!running) { running = true; sceneT = 2; for (var i = 0; i < 7; i++) { bootModule(i); mods[i].boot = 1; mods[i].count = DEF[i].n; mods[i].lab.querySelector("[data-sm-stat]").textContent = DEF[i].text(DEF[i].n); } termOut.classList.add("on"); }
+        if (!running) { running = true; sceneT = 2; for (var i = 0; i < 7; i++) { bootModule(i); mods[i].boot = 1; mods[i].count = DEF[i].n; if (mods[i].lab.querySelector("[data-sm-stat]")) mods[i].lab.querySelector("[data-sm-stat]").textContent = DEF[i].text(DEF[i].n); } termOut.classList.add("on"); }
         render(0);
       }
       log("system online: 7 modules, 1 output", "sys-sys");
