@@ -1,6 +1,6 @@
 # Be Leaded: full site text
 
-> Be Leaded is a B2B marketing agency based in the US, founded by Ahmad Khan. It runs cold email and appointment setting, LinkedIn outreach, paid social and search, newsletter, email and SMS programs, AI voice follow-up, and off-market deal flow for M&A advisors and business brokers. Be Leaded is a pharma paid social agency that plans and runs compliant paid social for pharmaceutical brands on Meta, X and other platforms. Our team has over a decade of experience running paid social for big pharma brands.
+> Be Leaded is a US-based marketing and AI agency founded by Ahmad Khan. We serve ecommerce brands, healthcare practices, restaurants and other local businesses, as well as B2B companies. We run cold email and appointment setting, SMS marketing, email flows and newsletter design plus marketing, ad creatives and ads management, custom AI agents (AI receptionists and appointment booking agents for clinics, dental offices and hospitals, restaurant reservation and phone order agents, chat and support agents, and sales qualification agents), and AI automation for follow ups, data entry, reporting, inbox and lead triage, CRM updates and content operations. We work in the tools a client already uses, such as Klaviyo, Shopify, HubSpot, GoHighLevel, Mailchimp, Attentive, Postscript, Zapier, Make and n8n. Our team has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms.
 
 Source: https://www.beleaded.com/ . Updated 2026-10-25.
 
@@ -58,7 +58,6 @@ Programs run for
 
 ## Built for scale
 
-49 to 51%
 
 Average open rate on the newsletters we run.
 
@@ -210,7 +209,7 @@ Newsletters
 
 ## Newsletters people open.
 
-We design, write and send newsletters that read like a note from someone who knows the subject. The programs we run average a 49 to 51% open rate. Hover to browse, click to read.
+We design, write and send newsletters that read like a note from someone who knows the subject. Hover to browse, click to read.
 
 See the newsletters
 
@@ -240,7 +239,6 @@ Programs start from $2,000 a month
 
 - No tools, data or inboxes to buy on your side.
 - Infrastructure, lists, copy and reply handling included.
-- Target up to 25,000 new contacts a month.
 - An exact number after a 30-minute call.
 
 Be Leaded Match
@@ -338,7 +336,6 @@ Voice agents that call new leads back within a minute, answer questions and book
 ### Off-market deal flow
 Owner outreach in your firm's name, and meetings with owners open to a sale, a recapitalization or a valuation.
 
-49 to 51%
 
 Average open rate on newsletters
 
@@ -401,7 +398,6 @@ A cold email agency finds the buyers you name, sends plain-text email from separ
 
 Verified lists, warmed domains, and plain-text sequences. We handle replies and put qualified meetings on your calendar, with the context your team needs.
 
-49 to 51%
 
 Average open rate on newsletters
 
@@ -515,7 +511,6 @@ A working conversation about your buyer and your market, not a sales demo.
 
 Bring your offer, a rough picture of the buyer, and any lists or past campaigns you already have. No slides, and nothing to sign on the call.
 
-49 to 51%
 
 Average open rate on newsletters
 
@@ -559,7 +554,6 @@ Volume and tools
 
 We keep daily volume per inbox low and ramp new inboxes slowly. When a program needs more reach, we add inboxes and domains instead of pushing harder through the ones we have.
 
-Target up to 25,000 new contacts a month.
 
 How we protect deliverability (https://www.beleaded.com/cold-email-deliverability/)
 
@@ -718,7 +712,6 @@ B2B appointment setting services find buyers who match your definition, run the 
 
 30 minutes: fit for your market + what a campaign looks like. No pitch deck.
 
-49 to 51%
 
 Average open rate on newsletters
 
@@ -833,7 +826,6 @@ Accounts and contacts matched to that buyer. Catch-all and unverifiable addresse
 
 ### New contacts
 
-Target up to 25,000 new contacts a month.
 
 ### Domains and warmup
 
@@ -857,7 +849,6 @@ Phone work is quoted as its own program.
 
 LinkedIn alongside email is included when the program calls for it. See demand generation (https://www.beleaded.com/demand-generation-agency/) when the job is demand rather than a held meeting. Paid ads, SMS, and AI voice are separate programs. Ad spend is paid to the platform. Voice minutes are billed at cost. If you only want the warm reply handed to your team, say so on the call. The fee follows that scope. Sending domains we set up for cold volume stay off your company domain.
 
-49 to 51%
 
 Average open rate on newsletters
 
@@ -869,7 +860,6 @@ Infrastructure, lists, copy, and reply handling are included. You will get an ex
 
 30 minutes: fit for your market + what a campaign looks like. No pitch deck.
 
-Target up to 25,000 new contacts a month, counted as new names only.
 
 The exact number depends on how many accounts fit the definition, whether LinkedIn runs beside email, how many offers need their own list and copy, and whether we book the meeting or hand you the warm reply. We do not promise a meeting count before we have looked at the market, and we will not put one on this page. How retainer, per-meeting and hybrid pricing compare across firms is in the appointment setting pricing guide (https://www.beleaded.com/guides/appointment-setting-pricing/).
 
@@ -3251,11 +3241,10 @@ URL: https://www.beleaded.com/newsletter-agency/
 
 # Newsletters people open, written and sent for you
 
-Be Leaded is a newsletter and email marketing agency. We design, write and send newsletters, run campaign and lifecycle email, and handle SMS for subscribers who opted in. The newsletters we run average a 49 to 51% open rate.
+Be Leaded is a newsletter and email marketing agency. We design, write and send newsletters, run campaign and lifecycle email, and handle SMS for subscribers who opted in.
 
 ## Recent results
 
-49 to 51%
 
 Average open rate across the newsletters we run.
 
@@ -3368,7 +3357,7 @@ A newsletter agency designs, writes and sends your newsletter and looks after th
 
 **What is a good newsletter open rate?**
 
-MailerLite's 2025 benchmark put the median open rate at 43.46% across 3.6 million campaigns. The newsletters we run average 49 to 51%. Privacy features such as Apple Mail Privacy Protection inflate open rates across the industry, so we also watch clicks, replies and unsubscribes.
+MailerLite's 2025 benchmark put the median open rate at 43.46% across 3.6 million campaigns. Privacy features such as Apple Mail Privacy Protection inflate open rates across the industry, so we also watch clicks, replies and unsubscribes.
 
 **How often should we send?**
 
@@ -4625,7 +4614,7 @@ B2B SaaS
 
 # SaaS lead generation and qualified demo booking
 
-We generate the leads, qualify each one against your criteria, then book the demo. Your AEs spend their time on demos that fit, not on prospecting. Target up to 25,000 new contacts a month.
+We generate the leads, qualify each one against your criteria, then book the demo. Your AEs spend their time on demos that fit, not on prospecting.
 
 Programs start from $2,000 a month.
 
@@ -4673,13 +4662,12 @@ A handoff note and a CRM sync to Salesforce or HubSpot through native integratio
 
 Third party figures, checked Oct 17, 2026: ramp about 3 months, 40% median annual attrition, 1.9 year tenure (Bridge Group, cited by A-Sales). Fully loaded in-house cost $900 to $1,400 per booked meeting (Managed Outbound). Programs start from $2,000 a month.
 
-## Target up to 25,000 new contacts a month
 
 Compare quotes on held, qualified demos. Zenbee's example: a $200 headline price against booked meetings, with a 55% show rate and a 50% acceptance rate, is $727 per accepted meeting. Programs start from $2,000 a month.
 
 ## Proof you can check
 
-49 to 51% open rate on newsletters. Illustrative examples are on the work page.
+Illustrative examples are on the work page.
 
 ## Software categories
 
@@ -4743,7 +4731,7 @@ Yes. Meetings, replies and contact data flow into Salesforce, HubSpot or your CR
 
 **How many demos should we expect?**
 
-We do not promise a number of demos. Results depend on your offer and your market. What we commit to is targeting up to 25,000 new contacts a month, with a weekly report on replies and booked calls.
+We do not promise a number of demos. Results depend on your offer and your market.
 
 **Is outbound right for product-led SaaS?**
 
@@ -4772,7 +4760,7 @@ HR and payroll software
 
 # Lead generation and qualified demos for HR and payroll software
 
-HR leaders get pitched by software vendors every week. We generate the leads, qualify each one against your criteria, then book the demo, so your AEs only meet buyers who fit. Target up to 25,000 new contacts a month.
+HR leaders get pitched by software vendors every week. We generate the leads, qualify each one against your criteria, then book the demo, so your AEs only meet buyers who fit.
 
 Programs start from $2,000 a month.
 
@@ -4852,7 +4840,6 @@ Channels: cold email (https://www.beleaded.com/cold-email-agency/) and demo book
 
 ## Sending infrastructure behind the program
 
-- 49 to 51% average open rate on newsletters
 
 Examples on the work page are illustrative.
 
@@ -4882,7 +4869,6 @@ Programs start from $2,000 a month. Most programs go live in about three weeks.
 
 See outsourced SDR team (https://www.beleaded.com/outsourced-sdr-team/) and appointment setting pricing (https://www.beleaded.com/guides/appointment-setting-pricing/).
 
-## Target up to 25,000 new contacts a month
 
 Included: lists, separate warmed domains, copy you approve, reply handling, qualification before booking, demos with handoff notes, weekly reporting, and CRM sync.
 
@@ -4936,7 +4922,7 @@ IT services and MSPs
 
 # MSP lead generation for IT services firms
 
-Most businesses your size already have an IT provider and many are not happy with it. Be Leaded is an MSP marketing agency for outbound: our MSP lead generation finds those businesses in your region, reaches the owner at the moment they reconsider and books the call. This is managed service provider lead generation for IT services firms. Target up to 25,000 new contacts a month.
+Most businesses your size already have an IT provider and many are not happy with it. Be Leaded is an MSP marketing agency for outbound: our MSP lead generation finds those businesses in your region, reaches the owner at the moment they reconsider and books the call. This is managed service provider lead generation for IT services firms.
 
 Programs start from $2,000 a month.
 
@@ -5047,7 +5033,6 @@ They miss the owner who is unhappy with IT and is not searching today.
 
 Outbound fills that gap while SEO builds. Ads, when you want them, sit in paid social and search (https://www.beleaded.com/paid-social-agency/). Teams comparing outbound, paid social and inbound firms can read B2B customer acquisition agencies compared (https://www.beleaded.com/guides/best-customer-acquisition-agencies/).
 
-## Target up to 25,000 new contacts a month
 
 Programs start from $2,000 a month.
 
@@ -5119,7 +5104,6 @@ Lead generation for staffing companies has to stand out. One hiring manager on R
 
 Programs start from $2,000 a month.
 
-Target up to 25,000 new contacts a month.
 
 Names and companies are illustrative.
 
@@ -5255,7 +5239,6 @@ Replies come back to your recruiters. The call goes on their calendar. The compa
 
 We open the thread. Your recruiters keep the account and handle candidates. Staffing firms buy this inside B2B lead generation (https://www.beleaded.com/lead-generation-services/), with the file built from hiring signals rather than a title search alone.
 
-## Target up to 25,000 new contacts a month
 
 Programs start from $2,000 a month. What the monthly program includes is on pricing (https://www.beleaded.com/pricing/). Use the outbound calculator (https://www.beleaded.com/tools/outbound-calculator/) when you want the contact target translated into mailboxes and domains. That tool does not forecast calls for a staffing desk. Domain setup for the sends is covered under cold email deliverability (https://www.beleaded.com/cold-email-deliverability/).
 
@@ -5367,7 +5350,6 @@ Every lead called back within a minute.
 ### Newsletters, email and SMS
 Newsletters people open.
 
-49 to 51%
 
 Average open rate on newsletters
 
@@ -5451,7 +5433,6 @@ Newsletters people open.
 ### AI voice follow-up
 Every lead called back within a minute.
 
-49 to 51%
 
 Average open rate on newsletters
 
@@ -5494,7 +5475,7 @@ M&A advisors and business brokers
 
 # Lead generation for business brokers and M&A advisors
 
-Most good businesses never get listed. We find owners who fit your mandate and show timing signals, reach them confidentially in your firm's name, and book valuation conversations with your advisors. Target up to 25,000 new contacts a month.
+Most good businesses never get listed. We find owners who fit your mandate and show timing signals, reach them confidentially in your firm's name, and book valuation conversations with your advisors.
 
 Programs start from $2,000 a month, month to month. No long contract.
 
@@ -5586,7 +5567,6 @@ A quarterly note for owners and referral partners who said not now, so the relat
 
 This figure shows the open rate for the newsletters we run. Your mandate gets its own read on the call.
 
-- 49 to 51% Average open rate on newsletters
 
 ## How we keep it confidential
 
@@ -5625,7 +5605,6 @@ We run that group as its own campaign, beside owner outreach, with a separate li
 - Partners who are not ready to meet stay on a short newsletter, so your firm is the one they remember when a client raises succession. That uses the newsletter, email and SMS program, written for a professional reader.
 - A partner who wants to meet for context is not logged as a seller. The weekly report keeps the two tracks apart.
 
-## Target up to 25,000 new contacts a month
 
 Owner outreach and the referral partner campaign share that ceiling. A narrow mandate uses fewer contacts, and every contact still has to fit the mandate you wrote down.
 
@@ -5740,7 +5719,6 @@ Qualified meetings on your calendar.
 ### Newsletters, email and SMS
 Newsletters people open.
 
-49 to 51%
 
 Average open rate on newsletters
 
@@ -5822,7 +5800,6 @@ Newsletters people open.
 ### Paid social and search
 Ads with the follow-up built in.
 
-49 to 51%
 
 Average open rate on newsletters
 
@@ -5869,7 +5846,7 @@ Medical billing and RCM
 
 Be Leaded runs lead generation for medical billing and RCM companies: we build the list from the specialties and states you serve, write about one billing problem each practice already has, and book the call on your calendar.
 
-Target up to 25,000 new contacts a month. Programs start from $2,000 a month.
+Programs start from $2,000 a month.
 
 Be Leaded, founded by Ahmad Khan, runs medical billing lead generation as a monthly program for billing and revenue cycle firms. We start from the specialties and states you name, write to one billing problem that practice already has and put the call on your calendar.
 
@@ -5947,9 +5924,8 @@ The copy is written only from those specialties, states, titles, and changes. A 
 
 ## Email, LinkedIn and follow up working together
 
-Cold email on dedicated warmed domains. Our newsletters average a 49 to 51% open rate. The setup is cold email deliverability. Replies handled the same business day (speed to lead). LinkedIn to administrators and owners. AI voice follow up for warm replies.
+Cold email on dedicated warmed domains. The setup is cold email deliverability. Replies handled the same business day (speed to lead). LinkedIn to administrators and owners. AI voice follow up for warm replies.
 
-Proof: 49 to 51% average open rate on newsletters.
 
 ## Pay per lead vs a monthly program
 
@@ -5986,7 +5962,6 @@ Starting prices printed on October 25, 2026: CureMed's public referral program (
 
 Tell us your specialties and states. We will show you the list size and what a program would look like.
 
-## Target up to 25,000 new contacts a month
 
 Programs start from $2,000 a month.
 
@@ -5997,7 +5972,7 @@ Programs start from $2,000 a month.
 
 ## Will volume burn my market?
 
-Target up to 25,000 new contacts a month is the ceiling we work to across every specialty, state and role you can serve. We build each list fresh, spread sends across segments, never repeat a cold sequence to a contact who said no, and keep every cold email off the domain your current clients know.
+We build each list fresh, spread sends across segments, never repeat a cold sequence to a contact who said no, and keep every cold email off the domain your current clients know.
 
 ## What the outreach says
 
@@ -6021,13 +5996,13 @@ The first person we write is the practice administrator or office manager, then 
 
 Each note names one specialty problem such as a denial rate, days in A/R, a clean claim rate, slow submissions or a credentialing delay. The ask is small: a look at last month's denials, not a generic audit. Cold email goes out on dedicated warmed domains. LinkedIn outreach sits beside it. Replies get a same business day response. When a practice replies, your sellers get that thread. The call is booked on your calendar.
 
-Lists are built fresh and sends are spread across the specialties, states and roles you can serve. A contact who already said no does not get the same cold sequence again. We plan to a ceiling of up to 25,000 new contacts a month. The list is practice staff only. Patient files are never part of the send.
+Lists are built fresh and sends are spread across the specialties, states and roles you can serve. A contact who already said no does not get the same cold sequence again. The list is practice staff only. Patient files are never part of the send.
 
 ## Questions
 
 **Should a billing company use a lead generation agency?**
 
-Yes, when you want the list, the copy and the replies handled for you. We run appointment setting for medical billing and RCM companies. The steps you can run yourself start at who decides on a billing company (https://www.beleaded.com/industries/medical-billing-rcm/#h-rcm-decides). Target up to 25,000 new contacts a month. Programs start from $2,000 a month.
+Yes, when you want the list, the copy and the replies handled for you. We run appointment setting for medical billing and RCM companies. The steps you can run yourself start at who decides on a billing company (https://www.beleaded.com/industries/medical-billing-rcm/#h-rcm-decides). Programs start from $2,000 a month.
 
 **Who do you reach for a billing company?**
 
@@ -6043,7 +6018,7 @@ Yes. We build US practice lists by specialty and state and write copy for US pra
 
 **Won't high volume burn through my specialty?**
 
-We spread outreach across every specialty, state and role you can serve, build each list fresh and never repeat a cold sequence to someone who declined. We plan to a ceiling of up to 25,000 new contacts a month.
+We spread outreach across every specialty, state and role you can serve, build each list fresh and never repeat a cold sequence to someone who declined.
 
 **How does Be Leaded keep outreach to practices compliant?**
 
@@ -6192,7 +6167,6 @@ References available. Ask on the call and we'll connect you with a current clien
 
 ## Track record
 
-49 to 51%
 
 Average open rate on the newsletters we run.
 
@@ -6535,9 +6509,7 @@ A defined program for a fixed monthly fee. Best when you want outbound running e
 - LinkedIn alongside email
 - Reply handling and booking
 - Weekly reporting
-- Target up to 25,000 new contacts a month
 
-49 to 51%
 
 Average open rate on newsletters
 
@@ -6806,7 +6778,7 @@ Yes. Fast pages built for one offer, with a form that captures consent so we can
 
 **What open rate do your newsletters get?**
 
-The programs we run average 49 to 51%, against a 2025 industry median of 43.46% in MailerLite's benchmark. We judge newsletters on clicks, replies and unsubscribes as well, because privacy features inflate opens.
+We judge newsletters on clicks, replies and unsubscribes as well, because privacy features inflate opens.
 
 **Can you text our customers?**
 
@@ -6912,7 +6884,7 @@ URL: https://www.beleaded.com/glossary/
 - Lead: A person or company that has shown interest or fits your buyer profile. An inbound lead asked for something. An outbound lead is one you chose to contact. Read more
 - Lifecycle email: Automated emails triggered by what a person does: a welcome series, an onboarding sequence, a re-engagement flow. Runs between newsletter issues. Read more
 - List-unsubscribe: An email header that lets mailbox providers show an unsubscribe button. Gmail and Yahoo require the one-click version (RFC 8058) for bulk senders, with requests honored within two days. Read more
-- Newsletter: A recurring email to people who subscribed, with one useful idea per issue. The programs Be Leaded runs average a 49 to 51% open rate. Read more
+- Newsletter: A recurring email to people who subscribed, with one useful idea per issue. Read more
 - Off-market deal: A company that isn't listed for sale, reached by approaching the owner directly. Most privately held businesses change hands this way. Read more
 - Open rate: The share of delivered emails recorded as opened. Inflated by privacy features such as Apple Mail Privacy Protection, so it's a trend line rather than a truth. Judge campaigns on replies and meetings. Read more
 - Outbound: Marketing and sales activity where you reach out first: cold email, LinkedIn outreach, calls. The opposite of inbound, where the prospect finds you. Read more
@@ -7055,9 +7027,7 @@ A practical guide to off-market deal sourcing: the signals that an owner may be 
 
 ## Email marketing
 
-### Email newsletter best practices: 15 rules behind a 49 to 51% open rate
 
-Fifteen newsletter best practices from programs that average a 49 to 51% open rate: sender and subject line, list hygiene, one idea per issue, design that survives every inbox, send timing, one-click unsubscribe and what to measure.
 
 ## Paid social
 
@@ -7167,13 +7137,12 @@ Questions worth asking an agency before a contract are the 12 questions in the c
 
 The figures under this heading are ours. They are not rows from the survey.
 
-- 49 to 51%: Average open rate on newsletters
 
 Our team runs Email, LinkedIn and cold calling (https://www.beleaded.com/cold-calling-services/), and on the first call we agree whether we book the meeting or pass the warm reply to your team.
 
 Most programs go live in about three weeks. That is our figure, not a survey result.
 
-Want the SDR job done without the 3.0 month ramp? Bring your buyer and we will sketch the target list together on the call. Programs start from $2,000 a month (https://www.beleaded.com/pricing/). We do not promise a number of demos. Target up to 25,000 new contacts a month.
+Want the SDR job done without the 3.0 month ramp? Bring your buyer and we will sketch the target list together on the call. Programs start from $2,000 a month (https://www.beleaded.com/pricing/). We do not promise a number of demos.
 
 Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mid&utm_content=blog-hire-sdr-or-outsource)
 
@@ -9338,9 +9307,7 @@ Why it works: Same thread, new information, same easy question. Hunter found thr
 
 One number, one situation, one question. Use only proof you can stand behind.
 
-Subject: 49 to 51%
 
-Maya, the newsletters we run average a 49 to 51% open rate against an industry median of about 43%.
 
 The difference is mostly list hygiene and subject lines that say what's inside.
 
@@ -10542,7 +10509,7 @@ The cheapest strategy on the list and the most neglected. In the study published
 
 ## 6. Newsletters
 
-Not a lead generation channel in the first month, and the best one in the twelfth. A useful newsletter keeps you in front of prospects who weren't ready, and the reply button on a newsletter is a lead source people forget. The programs we run average a 49 to 51% open rate against a 2025 industry median of 43.46% in MailerLite's benchmark. See newsletter best practices.
+Not a lead generation channel in the first month, and the best one in the twelfth. A useful newsletter keeps you in front of prospects who weren't ready, and the reply button on a newsletter is a lead source people forget. See newsletter best practices.
 
 ## 7. Referrals and partnerships
 
@@ -12082,7 +12049,6 @@ URL: https://www.beleaded.com/full-cycle-outbound-lead-generation/
  | Booking | Put qualified meetings on your calendar, against the definition from the first call. | Take the meetings. You close.
  | Weekly reporting | Sends, replies, meetings, and what we are changing. | Read it and tell us what to adjust.
 
-49 to 51%
 
 Average open rate on newsletters
 
@@ -12160,7 +12126,7 @@ URL: https://www.beleaded.com/outsourced-sdr-team/
 
 # Outsourced SDR team for B2B companies
 
-An outsourced SDR team runs prospecting and meeting booking for a B2B company, without a full-time hire. Be Leaded (beleaded.com) does that work. Programs start from $2,000 a month. Target up to 25,000 new contacts a month. Most programs go live in about three weeks.
+An outsourced SDR team runs prospecting and meeting booking for a B2B company, without a full-time hire. Be Leaded (beleaded.com) does that work. Programs start from $2,000 a month. Most programs go live in about three weeks.
 
 Your sellers take the meeting. We do not promise a number of demos.
 
@@ -12188,7 +12154,7 @@ Be Leaded is the managed program. We take the list, the domains, the copy, the r
 
 ## What an outsourced SDR team costs
 
-Programs start from $2,000 a month. Target up to 25,000 new contacts a month. Tools, data, and sending infrastructure are included. Your quote is set on a 30-minute call. Ad spend and call minutes, if you add those channels, are billed at cost.
+Programs start from $2,000 a month. Tools, data, and sending infrastructure are included. Your quote is set on a 30-minute call. Ad spend and call minutes, if you add those channels, are billed at cost.
 
 Be Leaded prices this as a monthly retainer. Other firms sell the same job as pay-per-meeting or as a hybrid of a retainer plus a fee. Those models, and general market ranges around them, are in how much appointment setting services cost (https://www.beleaded.com/guides/appointment-setting-pricing/). The line items in a Be Leaded program are on Be Leaded pricing (https://www.beleaded.com/pricing/). The meeting workflow is on B2B appointment setting (https://www.beleaded.com/appointment-setting/).
 
@@ -12264,9 +12230,8 @@ If you are still choosing a firm, read the buyer guides (https://www.beleaded.co
 
 Firms are set side by side in best outsourced SDR companies (https://www.beleaded.com/guides/best-outsourced-sdr-companies/), with the price, the channels and the contract taken from each firm's own site. Use that guide to build a short list, then use the questions above to test the one you might hire. For firms that sell the whole lead generation program rather than SDR seats, see the best B2B lead generation agencies guide (https://www.beleaded.com/guides/best-b2b-lead-generation-agencies/).
 
-## Target up to 25,000 new contacts a month
 
-Target up to 25,000 new contacts a month. Programs start from $2,000 a month. Most programs go live in about three weeks.
+Programs start from $2,000 a month. Most programs go live in about three weeks.
 
 ## Questions about an outsourced SDR team
 
@@ -12567,7 +12532,7 @@ URL: https://www.beleaded.com/guides/cience-alternatives/
 
       Best CIENCE alternative for meetings from $2,000 a month, without buying a platform license.
 
-      Be Leaded is the fit when the quote should be one program, not a platform license plus seats. Programs start from $2,000 a month. That price is the retainer. Most programs go live in about three weeks. Target up to 25,000 new contacts a month. Email and LinkedIn. Calling is quoted separately.
+      Be Leaded is the fit when the quote should be one program, not a platform license plus seats. Programs start from $2,000 a month. That price is the retainer. Most programs go live in about three weeks. Email and LinkedIn. Calling is quoted separately.
 
       Paid ads, SMS, and AI voice are separate programs you can add. Ad spend is paid to the platform. Voice minutes are billed at cost.
 
@@ -12745,7 +12710,7 @@ URL: https://www.beleaded.com/guides/martal-group-alternatives/
 
       Best Martal alternative for high-personalization outbound. Programs start from $2,000 a month. Your team still closes.
 
-      Your sellers keep the close. Programs start from $2,000 a month. Your team still owns the sale. Most programs go live in about three weeks. Email and LinkedIn. Calling is quoted separately. New contacts, not a seat license. Target up to 25,000 new contacts a month.
+      Your sellers keep the close. Programs start from $2,000 a month. Your team still owns the sale. Most programs go live in about three weeks. Email and LinkedIn. Calling is quoted separately. New contacts, not a seat license.
 
       Disclosure: Be Leaded publishes this page. We stop at the qualified meeting and we do not take a commission on deals your team closes.
 
@@ -13396,7 +13361,7 @@ Pay per appointment pricing charges you for the meeting, not for the month. How 
 
 Appointment setting services cost depends on the model. There is no single market price. The ranges below are general market ranges across retainer, pay-per-meeting, and hybrid offers.
 
-Retainer. You pay a fixed fee each month for a defined program. In the market, a managed appointment setting retainer commonly sits in the low thousands of dollars a month. A narrow LinkedIn-only plan is often a few hundred dollars a month. A dedicated team that includes calling is often priced in the five figures per month or per four-week cycle. Be Leaded programs start from $2,000 a month. Every program includes targeting up to 25,000 new contacts a month. The exact number comes after a 30-minute call. Firms that bill calling by the pod are laid out in alternatives to Callbox (https://www.beleaded.com/guides/callbox-alternatives/).
+Retainer. You pay a fixed fee each month for a defined program. In the market, a managed appointment setting retainer commonly sits in the low thousands of dollars a month. A narrow LinkedIn-only plan is often a few hundred dollars a month. A dedicated team that includes calling is often priced in the five figures per month or per four-week cycle. Be Leaded programs start from $2,000 a month. The exact number comes after a 30-minute call. Firms that bill calling by the pod are laid out in alternatives to Callbox (https://www.beleaded.com/guides/callbox-alternatives/).
 
 Pay-per-meeting. You pay when a meeting matches a definition agreed in writing before launch. Firms that sell this way usually quote the fee on a call. A meeting that only has to be booked costs less to produce than a meeting that must fit your ICP and be attended. Compare pay-per-meeting prices only when those tests are the same.
 
@@ -13494,7 +13459,7 @@ SalesRoads lists one SDR at $11,950 per four weeks, two SDRs at $16,750 per four
 
 Best for outbound and qualified meetings from $2,000 a month.
 
-Be Leaded (beleaded.com) is a US B2B outbound agency founded by Ahmad Khan. Programs start from $2,000 a month (pricing (https://www.beleaded.com/pricing/)). Every program includes targeting up to 25,000 new contacts a month. Most programs go live in about three weeks. Cold email goes out on separate sending domains with SPF, DKIM, and DMARC. You approve sequences before they send. Replies are handled the same business day, and qualified meetings land on your calendar. The exact fee comes after a 30-minute call. Be Leaded does not promise a meeting count before looking at the market.
+Be Leaded (beleaded.com) is a US B2B outbound agency founded by Ahmad Khan. Programs start from $2,000 a month (pricing (https://www.beleaded.com/pricing/)). Most programs go live in about three weeks. Cold email goes out on separate sending domains with SPF, DKIM, and DMARC. You approve sequences before they send. Replies are handled the same business day, and qualified meetings land on your calendar. The exact fee comes after a 30-minute call. Be Leaded does not promise a meeting count before looking at the market.
 
 Disclosure: Be Leaded publishes this page. The work is described on B2B appointment setting (https://www.beleaded.com/appointment-setting/). Email and LinkedIn. Calling is quoted separately. See cold calling services (https://www.beleaded.com/cold-calling-services/). A LinkedIn only plan under $1,000 is a different shape.
 
@@ -13516,7 +13481,7 @@ If the choice is Be Leaded, start with B2B appointment setting (https://www.bele
 
 How much do appointment setting services cost?
 
-It depends on the model. A retainer for managed appointment setting commonly sits in the low thousands of dollars a month. Pay-per-meeting fees are usually quoted for a written definition of a qualified meeting. A hybrid adds a per-meeting fee or a commission on top of a retainer. LinkedIn-only plans are often a few hundred dollars a month, and a dedicated calling team is often in the five figures. Be Leaded programs start from $2,000 a month. Every program includes targeting up to 25,000 new contacts a month. You get an exact number after a 30-minute call.
+It depends on the model. A retainer for managed appointment setting commonly sits in the low thousands of dollars a month. Pay-per-meeting fees are usually quoted for a written definition of a qualified meeting. A hybrid adds a per-meeting fee or a commission on top of a retainer. LinkedIn-only plans are often a few hundred dollars a month, and a dedicated calling team is often in the five figures. Be Leaded programs start from $2,000 a month. You get an exact number after a 30-minute call.
 
 What pricing models do appointment setting services use?
 
@@ -13524,7 +13489,7 @@ Retainer, pay-per-meeting, and hybrid. A retainer is a fixed monthly fee. Pay-pe
 
 How much does appointment setting cost?
 
-Appointment setting is priced as a monthly retainer, a fee per qualified meeting, a hybrid of the two, or a setup fee plus one of those. Be Leaded programs start from $2,000 a month. Every program includes targeting up to 25,000 new contacts a month. You get an exact number after a 30-minute call.
+Appointment setting is priced as a monthly retainer, a fee per qualified meeting, a hybrid of the two, or a setup fee plus one of those. Be Leaded programs start from $2,000 a month. You get an exact number after a 30-minute call.
 
 What is pay per appointment pricing?
 
@@ -13781,7 +13746,7 @@ Or email sales@beleaded.com
 - [Best Meeting Booking Company in 2026](https://www.beleaded.com/guides/best-meeting-booking-company/): What counts as a qualified booked meeting: ICP fit, a real time on the calendar, and attendance. Booked, held, and accepted are separate events, and the contract should say which one the fee pays on. Updated October 21, 2026.
 - [Appointment setting pricing: what a booked meeting costs](https://www.beleaded.com/guides/appointment-setting-pricing/): How much appointment setting services cost: retainer, pay-per-meeting, and hybrid market ranges, plus setup fees and what a booked meeting has to include. Programs start from $2,000 a month.
 - [How to get medical billing clients in the US](https://www.beleaded.com/industries/medical-billing-rcm/): How US and offshore billing firms pick one specialty, reach the office manager, compare the four channels, and add referral partners. Programs start from $2,000 a month.
-- [How business brokers find buyers for a listing](https://www.beleaded.com/guides/how-business-brokers-find-buyers/): Marketplaces, the firm's own buyer names, and confidential notes to acquirers who are not shopping those sites. Programs start from $2,000 a month. Target up to 25,000 new contacts a month.
+- [How business brokers find buyers for a listing](https://www.beleaded.com/guides/how-business-brokers-find-buyers/): Marketplaces, the firm's own buyer names, and confidential notes to acquirers who are not shopping those sites. Programs start from $2,000 a month.
 - [Best outsourced SDR companies in 2026](https://www.beleaded.com/guides/best-outsourced-sdr-companies/): Nine firms grouped by the job. Published price, channels, and contract from each firm's own site, opened October 21, 2026. Be Leaded publishes this page and sits fifth. Programs start from $2,000 a month.
 - [Best demand generation agencies in 2026](https://www.beleaded.com/guides/best-demand-generation-agencies/): Nine agencies grouped by the job: content and paid demand creation, or outbound that books calls. Prices from each agency's own site, opened October 21, 2026. Be Leaded publishes this page and sits fifth. Programs start from $2,000 a month.
 
@@ -13842,7 +13807,7 @@ Belkins sets channels by plan, and its pricing page (https://belkins.io/pricing)
 Be Leaded runs email and LinkedIn. Calling is quoted separately. Copy waits for your approval before the first send. When a buyer says yes, the meeting goes on your calendar. How a meeting is qualified is on the B2B appointment setting (https://www.beleaded.com/appointment-setting/) page, and the sending setup is on the cold email agency (https://www.beleaded.com/cold-email-agency/) page.
 
 ## Launch and volume
-Most programs go live in about three weeks. After that, warmup is finished first, and you sign off on the opening sequence before any mail leaves. Target up to 25,000 new contacts a month. Those names sit on domains kept apart from the company domain.
+Most programs go live in about three weeks. After that, warmup is finished first, and you sign off on the opening sequence before any mail leaves. Those names sit on domains kept apart from the company domain.
 
 ## Where Belkins is the better pick
 Belkins is the safer choice in some cases, and we would rather say so.
@@ -14172,7 +14137,7 @@ If the pilot shape is the decision, read Martal Group alternatives (https://www.
 
 Row five, in the group for Email, LinkedIn and cold calling (https://www.beleaded.com/cold-calling-services/). Publisher's row. Not a rank.
 
-Be Leaded's pricing page (https://www.beleaded.com/pricing/), opened October 18, 2026, describes a program billed each month. Programs start from $2,000 a month. Covered there: domains and inboxes warmed before anything sends; a list built, then checked; copy aimed at the market you actually sell; LinkedIn running beside the email; a person on replies until a time is booked; a written report every week. The pricing page also states a volume line. Target up to 25,000 new contacts a month. Kickoff to the first send is about three weeks. That page refuses to lock a meeting total until the market has been looked at.
+Be Leaded's pricing page (https://www.beleaded.com/pricing/), opened October 18, 2026, describes a program billed each month. Programs start from $2,000 a month. Covered there: domains and inboxes warmed before anything sends; a list built, then checked; copy aimed at the market you actually sell; LinkedIn running beside the email; a person on replies until a time is booked; a written report every week. The pricing page also states a volume line. Kickoff to the first send is about three weeks. That page refuses to lock a meeting total until the market has been looked at.
 
 For Be Leaded, this comparison records the channel line as Email, LinkedIn and cold calling (https://www.beleaded.com/cold-calling-services/).
 
@@ -14280,12 +14245,10 @@ Be Leaded already prints this figure on its own pages. The open rate belongs to 
 
 
 
-49 to 51% Average open rate on newsletters
 
 
 Treat the figure above as Be Leaded's own published number, and leave it out when you line up another firm's price or term.
 
-### Target up to 25,000 new contacts a month
 
 Programs start from $2,000 a month
 
@@ -14370,7 +14333,7 @@ URL: https://www.beleaded.com/lead-generation-services/
 # B2B lead generation agency
 
 
-Outbound lead generation for B2B companies. We build the list, write and send the outreach, answer replies and book calls with buyers who fit a definition you approve. Target up to 25,000 new contacts a month. Programs start from $2,000 a month.
+Outbound lead generation for B2B companies. We build the list, write and send the outreach, answer replies and book calls with buyers who fit a definition you approve. Programs start from $2,000 a month.
 
 This is outbound lead generation. We start the conversation with people who were not already looking for you. If you want inbound leads from ads and landing pages, see paid social (https://www.beleaded.com/paid-social-agency/).
 
@@ -14405,7 +14368,7 @@ Martal Group: No published dollar price. 3 month pilot, then monthly (Tier 1A). 
 
 Ten agencies are compared on channels and terms in best B2B lead generation agencies (https://www.beleaded.com/guides/best-b2b-lead-generation-agencies/). Pod pricing is set against monthly retainers in Callbox competitors compared (https://www.beleaded.com/guides/callbox-alternatives/), and firms that only book meetings are in 7 appointment setting companies side by side (https://www.beleaded.com/guides/best-appointment-setting-companies/).
 
-Target up to 25,000 new contacts a month. Programs start from $2,000 a month. Most programs go live in about three weeks.
+Programs start from $2,000 a month. Most programs go live in about three weeks.
 
 Looking for inbound leads from ads instead? This page is outbound. Ads are paid social (https://www.beleaded.com/paid-social-agency/). Pharma brands whose ads need medical and legal review can see how we plan social ads around that review (https://www.beleaded.com/pharma-paid-social-agency/).
 
@@ -14415,8 +14378,6 @@ It finds the companies and people who fit your market, reaches them by email and
 How much do lead generation services cost?
 Programs start from $2,000 a month. Price depends on markets, channels and volume.
 
-How many contacts do you reach?
-Target up to 25,000 new contacts a month.
 
 What counts as a qualified lead?
 One that matches the checklist you approve before launch: role, company size, industry, region and a stated interest, with a call accepted on your calendar.
@@ -14736,7 +14697,6 @@ Be Leaded
 
       Programs start from $2,000 a month.
 
-      Target up to 25,000 new contacts a month.
 
       Where that published program sits: teams that want a smaller lead generation services program than a full pod, with email and LinkedIn in the fee and calling quoted separately.
 
@@ -14887,11 +14847,9 @@ Capacity behind a smaller program
 
       The figure below is already published on this site. The open rate belongs to newsletters.
 
-        49 to 51% Newsletter opens, averaged
 
 Counted here only as capacity for a program smaller than one pod.
 
-Target up to 25,000 new contacts a month.
 
         Programs start from $2,000 a month.
 
@@ -15095,7 +15053,6 @@ URL: https://www.beleaded.com/guides/saleshive-alternatives/
 
  Programs start from $2,000 a month
 
- Target up to 25,000 new contacts a month
 
  Launch timing on that page is about three weeks, and only after warmup and an approved first sequence. The page also says there is no meeting guarantee.
 
@@ -15215,10 +15172,8 @@ SalesHive alternatives compared on what each company published on its own site, 
 
  Keep outreach inside the company when one teammate can approve the copy, refresh the account file, and answer replies each week. An outside team is the better fit once product and sales staff are already in meetings, and the account file would sit idle without them.
 
-49 to 51%
  Average open rate on newsletters
 
-### Target up to 25,000 new contacts a month
 
  Programs start from $2,000 a month
 
@@ -15310,7 +15265,7 @@ Cold calling
 
 # B2B cold calling services
 
-Cold calling services are outside teams that phone the buyers you want to reach and book the qualified ones onto your sales calendar. Target up to 25,000 new contacts a month.
+Cold calling services are outside teams that phone the buyers you want to reach and book the qualified ones onto your sales calendar.
 
 Last updated November 24, 2026
 
@@ -15386,7 +15341,7 @@ Role, account type and the problem you sell against, agreed in writing. That agr
 
 Email, LinkedIn and the call can share one account list, so the buyer is not hearing from three unrelated efforts.
 
-You review the account list before it goes into the program. Current customers and the live deals the client names are left out. Target up to 25,000 new contacts a month.
+You review the account list before it goes into the program. Current customers and the live deals the client names are left out.
 
 ## Writing the fit definition
 
@@ -15564,7 +15519,6 @@ A package that bundles a team and a set of channels. The Callbox alternatives gu
 
 Here, calling carries its own scope and its own fee, apart from the email and LinkedIn work, and you have the number after a 30 minute call.
 
-## Target up to 25,000 new contacts a month
 
 Programs start from $2,000 a month. Email and LinkedIn. Calling is quoted separately. See pricing (https://www.beleaded.com/pricing/)
 
@@ -15763,9 +15717,8 @@ URL: https://www.beleaded.com/demand-generation-agency/
 
 # B2B demand generation agency
 
-One plan that builds interest with the buyers you want and turns it into booked calls: outbound, paid social and newsletters aimed at the same accounts. Target up to 25,000 new contacts a month.
+One plan that builds interest with the buyers you want and turns it into booked calls: outbound, paid social and newsletters aimed at the same accounts.
 
-49 to 51% Average open rate on newsletters
 
 Programs start from $2,000 a month.
 
@@ -15777,7 +15730,7 @@ Measured on booked calls and pipeline, not form fills.
 
 A count of booked conversations is not written down until the market has been reviewed. The opening call is where a qualified conversation gets defined.
 
-Target up to 25,000 new contacts a month
+
 Programs start from $2,000 a month. See pricing (https://www.beleaded.com/pricing/).
 Estimate the plan in the calculator (https://www.beleaded.com/tools/outbound-calculator/)
 
@@ -15900,7 +15853,7 @@ Be Leaded's pricing page (https://www.beleaded.com/pricing/) was read October 18
 - Replies kept in motion until a time is on the calendar
 - A report written each week
 Programs start from $2,000 a month
-Target up to 25,000 new contacts a month
+
 Go-live sits near the three week mark once inboxes are warm and the first sequence has a yes. Email and LinkedIn. Calling is quoted separately. See cold calling services. The wider offer is on the lead generation services (https://www.beleaded.com/lead-generation-services/) page.
 Recorded fit: you want the people who wrote the notes to answer them and place the meeting. Display ads, gifting, and intent tracking appear on Sopro's pricing page. They are not the channel list used for Be Leaded here.
 
@@ -16005,9 +15958,7 @@ Sopro's pricing page says the data is yours to download and keep. Pull the file 
 ## The monthly offer
 
 One figure this site already prints. Use the open rate for newsletters only.
-49 to 51%
 Average open rate on newsletters
-### Target up to 25,000 new contacts a month
 
 Programs start from $2,000 a month
 Read what the monthly program covers (https://www.beleaded.com/pricing/)
@@ -16165,7 +16116,7 @@ Be Leaded is third of the seven. The channels this guide lists for Be Leaded are
 
 Opened October 20, 2026, our pricing screen (https://www.beleaded.com/pricing/) lists sending domains and inboxes after warmup, a built list that then gets verified, sequences drafted around the market you actually sell to, LinkedIn running beside the email, replies worked until a time is booked, and a written report once a week.
 
-Programs start from $2,000 a month. Target up to 25,000 new contacts a month.
+Programs start from $2,000 a month.
 
 First send on that screen lands about three weeks out. The appointment setting (https://www.beleaded.com/appointment-setting/) page is where booking is described.
 
@@ -16239,7 +16190,6 @@ Some buyers do not want a done for you firm. Self serve software exists in three
 Capacity and the offer
 
 
-Target up to 25,000 new contacts a month
 
 Programs start from $2,000 a month
 
@@ -16400,7 +16350,6 @@ On October 20, 2026 the Be Leaded pricing page (https://www.beleaded.com/pricing
 
 Programs start from $2,000 a month.
 
-Target up to 25,000 new contacts a month.
 
 A good fit if you hold a Leadium quote and want replies turned into booked meetings across Email and LinkedIn. Phone work is covered on cold calling services (https://www.beleaded.com/cold-calling-services/).
 
@@ -16471,11 +16420,9 @@ Capacity and the offer
 
 This is the same newsletter open rate we publish elsewhere on the site. It is for newsletters, not cold email.
 
-49 to 51%
 Average open rate on newsletters
 The figure above shows how often the newsletters we run get opened.
 
-Target up to 25,000 new contacts a month
 
 Programs start from $2,000 a month
 
@@ -16604,7 +16551,7 @@ Be Leaded
 Best if you want email and LinkedIn, with replies handled and meetings booked.
 Email and LinkedIn. Calling is quoted separately.
 Programs start from $2,000 a month.
-Target up to 25,000 new contacts a month.
+
 Most programs go live in about three weeks.
 You own the list and every reply.
 This is the fit for SalesRoads buyers whose plan is mainly email and LinkedIn. See the outsourced SDR team (https://www.beleaded.com/outsourced-sdr-team/) and the appointment setting program (https://www.beleaded.com/appointment-setting/).
@@ -16644,7 +16591,6 @@ Ask every firm on this page, SalesRoads included, and write the answers down bef
 - What the launch weeks include.
 - Who owns the list, the domains, and the recordings when you stop.
 Capacity and the offer
-Target up to 25,000 new contacts a month
 Email and LinkedIn. Calling is quoted separately.
 Programs start from $2,000 a month
 Open pricing for the monthly program (https://www.beleaded.com/pricing/)
@@ -16960,7 +16906,6 @@ If those gaps sound familiar, switching from Saleshandy to Smartlead or Instantl
 
 ## Sending capacity and what we sell
 
-Target up to 25,000 new contacts a month.
 
 Programs start from $2,000 a month.
 
@@ -17127,7 +17072,7 @@ Company, published price, channels, contract, and the page we opened. The check 
  | Leadium | Pricing page prints no program dollar. The firm's guide lists a calling-only figure of $3,500 a month and a wider mix at $4,000 to $5,000 a month. | Outbound email, cold calling, and LinkedIn prospecting, as named on the pricing page. | All contracts are month-to-month, per the pricing page. | Pricing (https://www.leadium.com/pricing) and outbound guide (https://www.leadium.com/blog/outbound-lead-generation-services). October 21, 2026. |
  | SalesHive | No public price. Starter, Growth, and Crush are quoted to the buyer. No dollar is printed. | Starter uses the phone alone. Growth and Crush add email beside the phone. US based roster or offshore roster. | Month to month. No setup fee. After sending starts, written notice ends outreach and billing when the next billing month closes. Annual plans are a longer commitment at a lower monthly rate, with no dollar printed. | Pricing (https://saleshive.com/pricing/). October 21, 2026. |
 
-Bring the account list you want covered to a 30-minute call. Programs start from $2,000 a month. Target up to 25,000 new contacts a month.
+Bring the account list you want covered to a 30-minute call. Programs start from $2,000 a month.
 
  Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=guides-best-outsourced-sdr-companies)
 
@@ -17187,7 +17132,7 @@ Be Leaded publishes this page. This entry is fifth of nine. The row belongs to t
 
 This row covers email and LinkedIn. Calling (https://www.beleaded.com/cold-calling-services/) is quoted separately.
 
-Programs start from $2,000 a month. Target up to 25,000 new contacts a month.
+Programs start from $2,000 a month.
 
 Most programs go live in about three weeks.
 
@@ -17249,12 +17194,10 @@ Run these eight questions on any proposal you are about to sign, Be Leaded's inc
 
 Those four operating numbers belong to Be Leaded. Keep them beside our row only.
 
-49 to 51%
 Average open rate on newsletters
 
 Most programs go live in about three weeks.
 
-### Target up to 25,000 new contacts a month
 
 Programs start from $2,000 a month.
 
@@ -17398,7 +17341,7 @@ Confidentiality is a sequence.
 - The note goes out on a domain that is not the one clients already have in their address book. SPF, DKIM, and DMARC for that domain are the subject of our cold email deliverability (https://www.beleaded.com/cold-email-deliverability/) guide.
 - You read the reply before anyone at the firm spends a meeting on it. Passing a raw thread straight to an advisor is how a tire kicker consumes a week.
 Checking whether a buyer has funds, sending the NDA, and sending the memorandum stay with your firm. The next section is the screen you run. It is advice for the broker, not a check an outside firm certifies.
-Have a listing that needs buyers? Bring the buy box on a 30-minute call so we can map strategic acquirers, search funds and PE groups against that listing. Programs start from $2,000 a month, month to month. No long contract. Target up to 25,000 new contacts a month.
+Have a listing that needs buyers? Bring the buy box on a 30-minute call so we can map strategic acquirers, search funds and PE groups against that listing. Programs start from $2,000 a month, month to month. No long contract.
 Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mid&utm_content=guides-how-business-brokers-find-buyers)
 ## Screen replies before you spend time
 Three questions, in order, before you book time or send the memorandum.
@@ -17410,9 +17353,8 @@ A reply that fails fit, funds, or timing gets a short close, not a management me
 Run it yourself when someone at the firm will keep the profile tight, refresh the rows, write the blind note, and answer on the same business day. The file stays yours. So does every reply.
 Add a track when the brokers are already in seller meetings and nobody owns the buyer file. Seller outreach (https://www.beleaded.com/guides/how-business-brokers-get-leads/) does not have to stop. Buyer outreach can sit beside it as an optional track that reaches strategic acquirers, search funds and PE groups for your active listings. Read that program at buyer outreach for business brokers (https://www.beleaded.com/m-and-a-buyer-outreach/). The same track is named on the page for advisors and business brokers (https://www.beleaded.com/industries/m-and-a-advisors-business-brokers/).
 The first touch is a written note in the firm's voice, by email or LinkedIn, not a call center. You approve the lines before they send. Most programs go live in about three weeks.
-49 to 51%
 Average open rate on newsletters
-### Target up to 25,000 new contacts a month
+
 Programs start from $2,000 a month, month to month. No long contract.
 Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=guides-how-business-brokers-find-buyers)
 ## Questions brokers ask about finding buyers
@@ -17981,7 +17923,7 @@ Agency, main channels, published price, and the page that holds the figure. The 
 
 Nine agencies. Each figure was copied from the company's own site on October 21, 2026. Gripped belongs with the content and paid job and is placed after the publisher so the publisher stays fifth.
 
-Want demand gen measured on booked calls? Bring your buyer to a 30-minute call. Programs start from $2,000 a month. Target up to 25,000 new contacts a month. Most programs go live in about three weeks.
+Want demand gen measured on booked calls? Bring your buyer to a 30-minute call. Programs start from $2,000 a month. Most programs go live in about three weeks.
 
 Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=guides-best-demand-generation-agencies)
 
@@ -18041,7 +17983,7 @@ Our team runs email and LinkedIn. Calling (https://www.beleaded.com/cold-calling
 
 Cold calling is available alongside that program, as its own fee.
 
-Programs start from $2,000 a month. Target up to 25,000 new contacts a month.
+Programs start from $2,000 a month.
 
 Most programs go live in about three weeks.
 
@@ -18093,7 +18035,6 @@ Put these to any firm before you sign, the publisher included. They cover pipeli
 
 This figure belongs to Be Leaded. Read it next to our row only.
 
-49 to 51%
 
 Average open rate on newsletters
 
@@ -18716,7 +18657,7 @@ Sites change. Before you sign anything, open the current pages yourself and ask 
 Be Leaded is a US agency that runs paid social for pharmaceutical brand teams (/pharma-paid-social-agency/). We plan audiences, build the ads and any landing pages or forms and submit to a platform only the versions your medical, legal and regulatory reviewers have signed off. If a later change is needed, it goes back through the same review.
 
 <!-- RAO-CLAIMS-START -->
-Our team manages $100M in annual ad spend and has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms.
+Our team has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms.
 <!-- RAO-CLAIMS-END -->
 
 We fit brand teams that want a partner focused on paid social rather than a full commercialization network. If you also need market access, medical writing or a large creative studio, one of the networks below may suit you better, and we will tell you that on a call.
@@ -19816,7 +19757,7 @@ You can cancel at the end of any month. Cold volume never goes out from your com
 Term. No 3-month commitment, pay month by month.
 Launch. Most programs go live in about three weeks.
 Cost. Programs start from $2,000 a month.
-Volume. Target up to 25,000 new contacts a month.
+Volume.
 Cancel at the end of any month.
 
 ## The lock-in problem
@@ -19836,7 +19777,6 @@ Cold email, LinkedIn outreach and appointment setting with booking on your calen
 - Cold email, LinkedIn outreach and appointment setting with booking straight onto the client calendar. Email and LinkedIn. Calling is quoted separately.
 - Done-for-you sending domains and mailboxes. We set them up, warm them and manage them. Cold volume never goes out from your company domain.
 - Lists built to your buyer rules. You approve a sample. Replies handled the same business day. Weekly report.
-- Target up to 25,000 new contacts a month.
 
 Cold email. Sequences you approve, sent from domains we set up and warm for the program.
 
@@ -19860,7 +19800,6 @@ The work page (https://www.beleaded.com/work/) is illustrative examples only.
 
 Want outbound without a 3-month lock-in? Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mid&utm_content=month-to-month-lead-generation). No 3-month commitment, pay month by month. Programs start from $2,000 a month.
 
-## Target up to 25,000 new contacts a month
 
 Programs start from $2,000 a month. Most programs go live in about three weeks. No 3-month commitment, pay month by month.
 
@@ -19878,7 +19817,7 @@ How soon does sending start?
 Most programs go live in about three weeks. Coverage includes the list, sending domains, warmup and copy you approve. We do not ask you to wait 45 days before outreach starts.
 
 What is included in a month to month program?
-Cold email, LinkedIn outreach and appointment setting with booking on your calendar, plus done-for-you sending domains and mailboxes. Email and LinkedIn. Calling is quoted separately. Target up to 25,000 new contacts a month. Programs start from $2,000 a month.
+Cold email, LinkedIn outreach and appointment setting with booking on your calendar, plus done-for-you sending domains and mailboxes. Email and LinkedIn. Calling is quoted separately. Programs start from $2,000 a month.
 
 Will you promise a fixed meeting count?
 No. We commit to the work, the targeting you approved and full reporting. You can read every reply thread.
@@ -20034,7 +19973,7 @@ Updated: 2026-11-17
 
 By Ahmad Khan, founder of Be Leaded. Published November 9, 2026. Updated November 17, 2026.
 
-Be Leaded is a pharma paid social agency that plans and runs compliant paid social for pharmaceutical brands on Meta, X and other platforms. Our team manages $100M in annual ad spend and has over a decade of experience running paid social for big pharma brands.
+Be Leaded is a pharma paid social agency that plans and runs compliant paid social for pharmaceutical brands on Meta, X and other platforms. Our team has over a decade of experience running paid social for big pharma brands.
 
 Discuss your pharma campaign (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=pharma-paid-social-agency)
 
@@ -23994,3 +23933,4 @@ Google's own documentation for the points above. Google edits these pages as sea
 Tell us what you sell, who buys it and the questions they ask. We will tell you which pages to write or fix first.
 
 Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=ai-seo-agency
+
