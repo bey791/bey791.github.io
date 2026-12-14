@@ -23186,11 +23186,11 @@ The best fit is a B2B company that can say what it sells in plain words, has a p
 
 It fits when your offer can be explained in a few sentences, when your site is one you can edit and when sales can pick up the phone when a lead comes in. It also fits when you already have pages that rank but do not say anything an answer could use.
 
-It is a poor fit when nobody on your team can approve and publish pages, when you want a guaranteed placement or when your offer is not yet settled. It is also the wrong choice if you want dozens of thin pages written to match every phrase.
+It does not fit well if no one at your company can approve and publish pages, when you want a guaranteed placement or when your offer is not yet settled. It is also the wrong choice if you want dozens of thin pages written to match every phrase.
 
 Should another kind of firm suit you better, you will hear that from us on the first call. Starting work that your team cannot use helps nobody.
 
-## How the work begins
+## How an engagement starts
 
 The first call settles the scope. We need to learn who buys from you, what they ask and which pages you have now.
 
@@ -23234,7 +23234,7 @@ Either way, the same checks apply: clear answers, matching markup, a crawlable s
 
 A buyer who finds you in an answer still needs a way to talk to you. Search visibility works best next to the rest of your pipeline.
 
-Be Leaded also runs cold email, LinkedIn outreach, paid search, paid social on Meta, LinkedIn and X, newsletters and meeting booking. Each program has its own job. Search visibility brings people who are already looking. Outbound reaches people who are not. If you want both, we can scope them as separate programs, so the results of each stay clear. See our lead generation services at /lead-generation-services/ and our demand generation work at /demand-generation-agency/ for how those fit together.
+Be Leaded also runs cold email, LinkedIn outreach, paid search, paid social campaigns on Meta, LinkedIn and X, newsletters and meeting booking. Each program has its own job. Search visibility brings people who are already looking. Outbound reaches people who are not. If you want both, we can scope them as separate programs, so the results of each stay clear. See our lead generation services at /lead-generation-services/ and our demand generation work at /demand-generation-agency/ for how those fit together.
 
 ## Questions
 
@@ -23262,9 +23262,9 @@ Q: How long does it take to see results?
 A: No one can give an honest date. Pages must be crawled and indexed before they can appear in any answer, and AI tools differ in how often they update. We tell you what we see as it happens and do not predict a number of weeks.
 
 Q: Do you write the pages or do we?
-A: We write them, and you approve each one before it goes live. If your team has writers, we can also brief them and review what they produce.
+A: We write them, and nothing goes live until you have signed off on it. If your team has writers, we can also brief them and review what they produce.
 
-Q: What do you need from us to start?
+Q: What should we have ready before we start?
 A: Your site address, a list of your services, the competitors your buyers mention and the questions they ask on sales calls. Search Console access helps if you have it. We cover the rest on the first call.
 
 ## Related
