@@ -6930,7 +6930,7 @@ Write down what you changed. If you rewrite the first line, swap the list, and a
 | 5. Follow-up | Two more touches that add a fact, then a stop | Email one | The later notes are not bumps |
 | 6. Volume | More inboxes, not a higher daily count on a tired inbox | Everything above | The segment's reply rate is one you would run again |
 
-Step 1 is still open if delivery is off. Hunter's 20 to 49 emails per inbox per day is a ceiling, not a quota. If the rate does not move, go back up the table.
+If delivery is off, go back to Step 1 before you change the copy. Hunter's 20 to 49 emails per inbox per day is a ceiling, not a quota. If the rate does not move, go back up the table.
 
 Read interested replies beside the total. Sort a yes the same day. The sheet needs the segment sentence, the definition, people who got email one, total replies, interested replies, complaints, and the one change allowed next week. Do not buy a bigger list, switch tools, or email five people at one account to escape a flat week.
 
@@ -7397,7 +7397,7 @@ The ICO's three-part test is the working version for UK sends, and the same shap
 
 A lawful message can still be filtered, and an unlawful one draws the complaints that make filtering worse. People who asked to stop, then got another email, use the spam button. Gmail and Yahoo publish complaint thresholds and expect one-click unsubscribe on bulk marketing mail. Those rules stay in the deliverability guide. A dead opt-out is how a legal miss becomes a placement miss.
 
-An honest subject meets CAN-SPAM and reduces the "this is not what I opened" complaint. SPF, DKIM, and DMARC prove the domain. They do not prove consent or replace the postal address. Publish them before warmup, using the authentication guide. A suppression list that every inbox checks is part of how our infrastructure sends. List rules and the opt-out are part of the cold email program if you want them handled. You still approve the market and the message.
+An honest subject meets CAN-SPAM and reduces the "this is not what I opened" complaint. SPF, DKIM, and DMARC prove the domain. They do not prove consent or replace the postal address. Publish them before warmup, using the authentication guide. Every inbox we run checks one shared suppression list before it sends. List rules and the opt-out are part of the cold email program if you want them handled. You still approve the market and the message.
 
 ## FAQ
 
@@ -9444,7 +9444,7 @@ Use a domain that is not the company's primary domain, publish SPF, DKIM, and DM
 
 In the first week, read the aggregate reports. You want your own aligned mail and nothing else on that domain. A second inbox on the same host usually keeps the same SPF record. A new domain needs the full set. A new sequencer needs a new selector, a fresh test, and only then removal of the old key.
 
-When placement drops, sample a live header again. A DNS edit, a rotated selector, or a tracking change can break a record that passed last month. Passing these checks is part of how our infrastructure sends. A pass does not forgive a bad list. The domains, the tests, and the ramp are part of the cold email program if you want them handled. You still approve the market and the copy.
+When placement drops, sample a live header again. A DNS edit, a rotated selector, or a tracking change can break a record that passed last month. We set up every sending domain to pass these checks. A pass does not forgive a bad list. The domains, the tests, and the ramp are part of the cold email program if you want them handled. You still approve the market and the copy.
 
 ## FAQ
 
