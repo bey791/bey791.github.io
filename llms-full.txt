@@ -726,6 +726,60 @@ You will get an exact number after the call. Outreach runs on separate domains, 
 
 Last updated October 22, 2026
 
+## What does Be Leaded do for appointment setting?
+
+Be Leaded books qualified sales meetings for B2B companies. We find the buyers you describe, run the outreach, answer the replies and put the meetings that match your written definition on your sellers' calendar.
+
+It is a done for you program. You do not buy tools, data or inboxes, and you do not manage anyone. Your part is the offer, the buyer definition, a yes on the copy and a seller who takes the meeting. One program covers:
+
+- A written definition of a qualified meeting, agreed before the first send
+- A verified list of accounts and contacts that match that definition
+- Separate sending domains and inboxes that we set up and warm, so cold volume stays off your company domain
+- Plain text email sequences you approve, with LinkedIn from your team's own profiles when it helps
+- Replies answered the same business day, with times offered and the invite placed on your seller's calendar
+- A weekly report of sends, bounces, replies and meetings booked
+
+Cold calling can run beside email and LinkedIn as its own program, and it is quoted separately. If you only want warm replies handed to your team instead of booked meetings, say so on the call and the scope follows that.
+
+## Who is B2B appointment setting for?
+
+It is for B2B companies that can name the buyer they want to meet and have a seller ready to take those meetings this month. If you sell to consumers, or the offer still changes every week, start somewhere else.
+
+Signs it fits:
+
+- You can name the titles, the type of company and the problem those people have
+- A seller, founder or partner on your side owns the calendar and will show up
+- You want meetings without hiring, training and managing an SDR
+- The offer already closes when the right person is in the room
+
+Signs to wait:
+
+- Nobody on your team can take a meeting in the next month
+- You want a meeting count promised before anyone has looked at the market
+- One person on your team already owns the list, the copy and the replies every week, so software may be enough. The trade is laid out in cold email software or an agency (https://www.beleaded.com/guides/cold-email-software-vs-agency/)
+
+Software companies, IT services firms, M&A advisors and professional services firms use the same program, with the list and the copy written for each market.
+
+## How does appointment setting work with Be Leaded?
+
+We agree in writing who counts as a qualified meeting and build the sending setup and the list. Once you approve the copy, we launch. Most programs go live in about three weeks, and from then on we answer replies the same business day and book the matches.
+
+1. Intro call. Thirty minutes with the founder on your market, your buyer and what a campaign would look like.
+2. Written definition. Title, type of company and the problem, plus whether a reschedule still counts.
+3. Setup. Separate domains with SPF, DKIM and DMARC that we warm for two to three weeks, plus a verified list built to the definition.
+4. Your approval. You read every sequence before it sends. Nothing goes out without your yes.
+5. Launch. Email goes out on a steady ramp, with LinkedIn timed between the emails when it helps. A reply on either channel stops the other.
+6. Booking. A match gets two times in their time zone and one booking link, and the invite goes on your seller's calendar with the thread and the reason they replied.
+7. Every week. A report of sends, bounces, replies and meetings booked, with every thread visible to you.
+
+## How do I book a call about appointment setting?
+
+Book a 30-minute call with the founder using the button below, or email sales@beleaded.com. You leave with a clear picture of your market, what a campaign would look like and what it would cost.
+
+Bring four things: the offer in a few plain sentences, the titles you want in the room, the problem those people already have and the name of the seller who will take the meetings. You get an exact number after the call. Month to month, no long-term contract.
+
+30 minutes: fit for your market + what a campaign looks like. No pitch deck.
+
 ## From a list to a booked call
 
 Three steps. The definition is written before the first send.
@@ -949,6 +1003,22 @@ Yes. On the calendar of the person who takes the meeting, with the reply thread 
 
 It depends on how tight the written definition is. A loose qualified bar makes a per meeting fee hard to read. A tight definition makes either fee shape easier to judge. Retainer, per meeting, and hybrid shapes are compared in the appointment setting pricing guide (https://www.beleaded.com/guides/appointment-setting-pricing/).
 
+**Does Be Leaded do B2B appointment setting?**
+
+Yes. Be Leaded runs B2B appointment setting for you. It finds buyers who match your definition, runs the outreach, answers the replies and puts a qualified meeting on your sales team's calendar. Programs start from $2,000 a month, with scope set on the call. Most programs go live in about three weeks.
+
+**How long does it take to start appointment setting?**
+
+Most programs go live in about three weeks. That time covers the written definition, separate sending domains and their warmup, the verified list and your approval of the copy.
+
+**Is appointment setting the same as cold calling?**
+
+No. Appointment setting is the outcome: a qualified meeting on your seller's calendar. Cold calling is one way to get there. Our programs lead with cold email, with LinkedIn beside it when it helps, and calling is quoted as its own program.
+
+**What should an appointment setting contract say?**
+
+Four things in writing: what counts as a qualified meeting, whether a reschedule still counts, what the fee covers and who keeps the list and the replies. At Be Leaded you keep the list and the replies, during the program and after it ends.
+
 Comparing appointment setting companies before you sign? Read the Cold email & appointment setting guides (https://www.beleaded.com/guides/), then Best company for cold email (https://www.beleaded.com/guides/best-company-for-cold-email/). For what a booked meeting costs, read appointment setting pricing (https://www.beleaded.com/guides/appointment-setting-pricing/).
 
 ## Tell us who you want to meet.
@@ -984,7 +1054,7 @@ Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=bele
 
 An email from a stranger is easy to ignore. An email from someone whose face you saw on LinkedIn yesterday is not. Running both channels in one sequence is the single biggest lift we see in reply rates.
 
-If you are weighing other done for you LinkedIn shops, the comparison is Cleverly alternatives (https://www.beleaded.com/guides/cleverly-alternatives/). Firms that pair LinkedIn with email and calling are in B2B lead generation agencies in 2026 (https://www.beleaded.com/guides/best-b2b-lead-generation-agencies/). Phone-heavy shops in that mix are covered in multi-channel Callbox alternatives (https://www.beleaded.com/guides/callbox-alternatives/).
+If you are weighing other done for you LinkedIn shops, the comparison is Cleverly alternatives (https://www.beleaded.com/guides/cleverly-alternatives/). Firms that pair LinkedIn with email and calling are in B2B lead generation agencies in 2026 (https://www.beleaded.com/guides/best-b2b-lead-generation-agencies/). Phone-heavy shops in that mix are covered in multi-channel Callbox alternatives (https://www.beleaded.com/guides/callbox-alternatives/). When the outcome you want is a meeting on your sellers' calendar from either channel, see B2B appointment setting (https://www.beleaded.com/appointment-setting/).
 
 Staffing desks pair a profile note with email about one live req. That version is lead generation for staffing and recruiting companies (https://www.beleaded.com/industries/staffing-recruiting/).
 Business brokers and advisors use the same profile-plus-email motion for mandates. That industry writeup is M&A advisor lead generation (https://www.beleaded.com/industries/m-and-a-advisors-business-brokers/).
@@ -6339,7 +6409,7 @@ The questions we hear on first calls, answered plainly. If yours isn't here, ask
 
 **What does Be Leaded do?**
 
-Be Leaded is a B2B marketing agency based in the US. We run cold email (https://www.beleaded.com/cold-email-agency/) and appointment setting, LinkedIn outreach, paid social and search, newsletter, email and SMS programs, AI voice follow-up, and off-market deal flow for M&A advisors and business brokers. We build the infrastructure, write every message and book meetings on your calendar. The whole program is described on lead generation services (https://www.beleaded.com/lead-generation-services/).
+Be Leaded is a B2B marketing agency based in the US. We run cold email (https://www.beleaded.com/cold-email-agency/) and appointment setting (https://www.beleaded.com/appointment-setting/), LinkedIn outreach, paid social and search, newsletter, email and SMS programs, AI voice follow-up, and off-market deal flow for M&A advisors and business brokers. We build the infrastructure, write every message and book meetings on your calendar. The whole program is described on lead generation services (https://www.beleaded.com/lead-generation-services/).
 
 **How does a program start?**
 
@@ -6942,7 +7012,7 @@ The order is placement, list, ask, then volume. The copy is approved before it s
 
 If placement is clean and the ask is one question, a low rate is usually the offer or the market. Read the noes. If they do not recognize the problem, change the segment or the offer and hold it still. A low rate on a new domain is not a verdict on the copy: finish warmup, then judge the words.
 
-If the team will not keep the definition, the suppression list, and the weekly read, a cold email program can run the file, the inboxes, and the replies. If the gap is people rather than process, outsourced SDRs (https://www.beleaded.com/outsourced-sdr-team/) can work the replies and follow-ups too. You still approve who counts as a fit, and you still approve the lines. Scope starts on a call. We do not name a reply rate before the market is clear, because the honest number depends on the offer and the buyers. Appointment setting is the same motion when the outcome you want is a qualified meeting on the calendar.
+If the team will not keep the definition, the suppression list, and the weekly read, a cold email program can run the file, the inboxes, and the replies. If the gap is people rather than process, outsourced SDRs (https://www.beleaded.com/outsourced-sdr-team/) can work the replies and follow-ups too. You still approve who counts as a fit, and you still approve the lines. Scope starts on a call. We do not name a reply rate before the market is clear, because the honest number depends on the offer and the buyers. Appointment setting is the same motion when the outcome you want is a qualified meeting on the calendar. Firms that run that work for you are compared in the best cold email agency guide (https://www.beleaded.com/guides/best-cold-email-agency/).
 
 ## FAQ
 
@@ -7152,7 +7222,7 @@ Spamhaus splits this work. The Domain Blocklist (DBL) covers low reputation doma
 
 ## Sending from the company domain
 
-Cold email on the domain you use for invoices and internal mail ties that reputation to the campaign. Yahoo says to separate bulk mail from user and transactional mail, because each IP and DKIM domain has its own reputation. Use a separate domain with its own SPF, DKIM, and DMARC. The deliverability guide explains the split. If the company domain is already in spam, stop cold sends on it and move the campaign to a new domain that passes a seed test first.
+Cold email on the domain you use for invoices and internal mail ties that reputation to the campaign. Yahoo says to separate bulk mail from user and transactional mail, because each IP and DKIM domain has its own reputation. Use a separate domain with its own SPF, DKIM, and DMARC. The deliverability guide explains the split. If the company domain is already in spam, stop cold sends on it and move the campaign to a new domain that passes a seed test first. To hand the sending setup to a firm instead, compare cold email agencies on sending domains and reply handling (https://www.beleaded.com/guides/best-cold-email-agency/).
 
 
 ## One-click unsubscribe for bulk senders
@@ -9560,7 +9630,7 @@ Two things people get wrong. First, they switch warmup off at launch. Keep it ru
 
 ## Warmup tools
 
-Every major cold email platform includes a warmup network: Saleshandy, Instantly and Smartlead (https://www.beleaded.com/guides/saleshandy-alternatives/) all do. They exchange emails between customer inboxes, open them, reply and rescue them from spam. In our programs Saleshandy's warmup has been the most reliable of the three, which is one reason it's our default for new domains. The tool matters less than the discipline of leaving it on.
+Every major cold email platform includes a warmup network: Saleshandy, Instantly and Smartlead (https://www.beleaded.com/guides/saleshandy-alternatives/) all do. They exchange emails between customer inboxes, open them, reply and rescue them from spam. In our programs Saleshandy's warmup has been the most reliable of the three, which is one reason it's our default for new domains. The tool matters less than the discipline of leaving it on. If you would rather have warmup run for you, see which cold email agency fits your budget (https://www.beleaded.com/guides/best-cold-email-agency/).
 
 ## What to watch during warmup
 
@@ -10003,7 +10073,7 @@ LinkedIn works best as the second channel in a sequence, so the prospect sees a 
 | 8 | Email | Last email |
 | 10 | LinkedIn | Follow-up or voice note |
 
-This is the structure behind our LinkedIn lead generation program, and the email side is covered in the cold email templates guide.
+This is the structure behind our LinkedIn lead generation program, and the email side is covered in the cold email templates guide. When you want those replies turned into booked meetings for you, see our appointment setting service (https://www.beleaded.com/appointment-setting/).
 
 ## What gets ignored
 
@@ -11658,7 +11728,7 @@ URL: https://www.beleaded.com/full-cycle-outbound-lead-generation/
 
 ## The stages, and what you do
 
-      Full cycle means we do not hand you a login and a list. It also means you are not absent. The right column is the client's work.
+      Full cycle means we do not hand you a login and a list. It also means you are not absent. The right column is the client's work. How we qualify replies and book the meeting is set out on outsourced appointment setting (https://www.beleaded.com/appointment-setting/).
 
           Full-cycle outbound stages, and the work that stays with the client.
            |  | Stage | What Be Leaded does | What you do
@@ -12724,6 +12794,8 @@ The best cold email agency is the one that can prove separate sending domains, c
 - Researched lines, month to month: SalesBread.
 - Done for you personalization with email plus LinkedIn and same day human replies: Be Leaded. Programs start from $2,000 a month.
 
+Ahmad Khan founded Be Leaded, a US agency for B2B outbound. It runs done for you cold email: the list, sequences you approve before anything sends, mail from separate domains and replies answered the same business day until a meeting is booked. LinkedIn is timed beside the email. A typical launch is about three weeks after kickoff.
+
 Disclosure: prices, domain notes, and reply notes come from each company's own site, checked October 17, 2026. A missing dollar is pricing on request. Rows are grouped by the job, not ranked. Be Leaded is the fifth row.
 
 ## Comparison table
@@ -12814,6 +12886,11 @@ Sources, checked October 17, 2026: https://salesbread.com/ , https://salesbread.
 
 Match the job, then open the source. Teams that want a guaranteed volume package or a calling floor should not hire Be Leaded.
 
+### Fit by type of buyer
+
+- B2B SaaS: OneAway prints both of its packages with prices, so it is the pick when you want the number and the commitment in front of you first. Be Leaded fits SaaS teams that want email and LinkedIn written for the account and demos booked, as set out on the B2B SaaS (https://www.beleaded.com/industries/b2b-saas/) page.
+- Professional services firms: Be Leaded fits firms that win work on relationships, with LinkedIn and email that lead with something useful, as set out on the professional services (https://www.beleaded.com/industries/professional-services/) page. Cleverly is the lighter LinkedIn first test.
+
 ## Reply handling and what counts as a meeting
 
 Two lines decide whether two agencies are selling the same thing: who handles a reply, and what a qualified meeting means. Ask every vendor to put both in writing before you sign.
@@ -12821,6 +12898,66 @@ Two lines decide whether two agencies are selling the same thing: who handles a 
 Who reads a positive reply, who books the time, and how fast that happens. What title, company, and problem count as qualified, and who owns a no-show. If those lines are missing, the fee is not comparable.
 
 Be Leaded's published line on this site is: a person answers replies the same business day. Scope is on the pricing page (https://www.beleaded.com/pricing/). The appointment setting page (https://www.beleaded.com/appointment-setting/) is where a qualified meeting is defined in writing. For a side by side that includes Belkins, see Belkins alternatives (https://www.beleaded.com/guides/belkins-alternatives/).
+
+## Cold email agency pricing models at a glance
+
+Cold email agencies charge a monthly retainer, a fee for each qualified meeting, a hybrid of the two, a one time setup fee or some mix of these. The table shows which firms on this page use which, so you can compare like with like.
+
+Model | How it works | What to check | On this page
+
+Monthly retainer | A fixed fee each month for a defined program | What sits inside the fee: data, inboxes, copy and replies | Be Leaded, Leadium, SalesHive, CIENCE and the Cleverly cold email Growth tier
+
+Pay per meeting or lead | A fee for each meeting or lead that meets an agreed definition | Who defines qualified, and whether a no show counts | Cleverly cold email Scale tier and the OneAway appointment setter add on
+
+Hybrid | A flat fee plus a commission or a fee when a meeting qualifies | Which events trigger the extra fee | Martal Group Tier 2 and Tier 3
+
+Setup fee | A one time charge before the monthly work starts | What it covers and what happens to the domains afterward | OneAway and CIENCE
+
+Term | Yearly tier, multi month commitment, pilot or month to month | The minimum term and how you cancel | Belkins yearly tiers, OneAway three months, Martal Group pilot, the others month to month or cancel any time
+
+How each model is built, and what sits outside the quote, is in the cold email agency pricing guide (https://www.beleaded.com/guides/cold-email-agency-pricing/).
+
+## Who should hire a cold email agency
+
+Hire a cold email agency when nobody on your team can own the list, the copy, the inboxes and the replies every week, or when you want meetings without adding a hire. Buy software instead when someone already can.
+
+An agency tends to fit when:
+
+- no one has the time or skill to run outbound every week
+- you want someone else to watch sending domains, warmup and deliverability
+- you would rather approve copy than write it
+- you want replies answered and meetings booked for you
+
+Software is usually enough when:
+
+- one person owns outbound and has the hours for it
+- that person is comfortable with domains and DNS records
+- you want to change a message and see the result the same afternoon
+
+The cold email software vs agency (https://www.beleaded.com/guides/cold-email-software-vs-agency/) guide compares the two task by task.
+
+## If the agency disappeared tomorrow, could you keep running?
+
+Only if the contract says what you keep. Get a written answer on four things before you sign: the contact list, the reply history, the copy and the sending domains and mailboxes.
+
+- Contact list. Ask whether you receive the file, with the verification results.
+- Reply history. Ask that every thread stays visible to you while the program runs, not only after you cancel.
+- Copy. Ask whether the sequences you approved are yours to reuse.
+- Sending domains and mailboxes. These carry the sender reputation, so ask who owns them and how handoff works.
+
+At Be Leaded the lists and replies are yours. The sending domains and mailboxes we set up are managed by us while the program runs, so ask how handoff works if you stop. Programs run month to month with no long-term contract. The guide to choosing a cold email agency (https://www.beleaded.com/guides/choosing-a-cold-email-agency/) lists this as one of its twelve questions.
+
+## Why cold email campaigns fail
+
+Most failed campaigns trace back to four things: the wrong accounts, weak contact data, a poor sending setup and replies that nobody handles quickly. Check each one before you blame the copy.
+
+- Wrong accounts. A list that does not match your buyer brings replies from people who cannot buy.
+- Weak data. Stale or purchased contact lists bounce, and a high bounce rate drags down inbox placement for the sends after it.
+- Poor infrastructure. Cold volume on your company domain, missing authentication or too much mail through one inbox puts the whole domain at risk.
+- No reply handling. Interested prospects cool off within hours, so a reply that waits for days often goes cold.
+- A meeting nobody defined. If qualified is not written down, you and the agency will count different things.
+
+The inbox setup checker (https://www.beleaded.com/tools/inbox-setup-checker/) tests SPF, DKIM, DMARC and MX for a domain. The cold email deliverability guide (https://www.beleaded.com/cold-email-deliverability/) and why cold emails go to spam (https://www.beleaded.com/blog/cold-emails-going-to-spam/) go further on the sending side.
 
 ## FAQ
 
@@ -12830,11 +12967,35 @@ The best cold email agency is the one that can prove separate sending domains, c
 
 How much does a cold email agency cost?
 
-Figures below were on each company's own site on October 17, 2026. Programs start from $2,000 a month. SalesHive and SalesBread print no dollar, so both are pricing on request, and Cleverly's cold email price is pricing on request too. OneAway prints Intro at $3,250 a month plus a $299 setup, and Managed at $6,200 a month plus a $499 setup. CIENCE prints a campaign team at $2,000 a month and graph8 at $499 a month, with SDRs from $1,750 a month offshore or $3,500 a month for the US and Europe (https://www.cience.com/pricing/, checked October 21, 2026). Belkins prints an average starter price from $5,000, and structured data on the appointment setting page sets a minimum of $8,000. Cleverly's LinkedIn plans start at $397 a month. Leadium's guide prints $3,500 a month for calling only and $4,000 to $5,000 a month when email and LinkedIn are added. SalesRoads prints $11,950 per four weeks for one SDR and publishes a price for each team size from 1 to 6 SDRs. Martal Group says Customize your pricing and does not publish a dollar figure. Confirm every quote in writing.
+Figures below were on each company's own site on October 17, 2026. Programs start from $2,000 a month. SalesHive and SalesBread print no dollar, so both are pricing on request, and Cleverly's cold email price is pricing on request too. OneAway prints Intro at $3,250 a month plus a $299 setup, and Managed at $6,200 a month plus a $499 setup. CIENCE prints a campaign team at $2,000 a month and graph8 at $499 a month, with SDRs from $1,750 a month offshore or $3,500 a month for the US and Europe (https://www.cience.com/pricing/, checked October 21, 2026). Belkins prints an average starter price from $5,000, and structured data on the appointment setting page sets a minimum of $8,000. Cleverly's LinkedIn plans start at $397 a month. Leadium's guide prints $3,500 a month for calling only and $4,000 to $5,000 a month when email and LinkedIn are added. SalesRoads prints $11,950 per four weeks for one SDR and publishes a price for each team size from 1 to 6 SDRs. Martal Group says Customize your pricing and does not publish a dollar figure. Confirm every quote in writing. How each pricing model works is in the cold email agency cost (https://www.beleaded.com/guides/cold-email-agency-pricing/) guide.
 
 Is Be Leaded or Belkins better for cold email?
 
 They are different products. Be Leaded fits done for you personalization with email plus LinkedIn and same day human replies. Programs start from $2,000 a month. Belkins fits packaged mid market volume on a yearly tier, and the appointment setting page lists an average starter from $5,000. Ask both how a qualified meeting is defined in writing. The full side by side is in Be Leaded vs Belkins (https://www.beleaded.com/guides/be-leaded-vs-belkins/).
+
+Is Be Leaded a done for you cold email agency in the US?
+
+Yes. Ahmad Khan founded Be Leaded, a US agency for B2B outbound. The monthly program covers the list, the copy, sending domains, inboxes and warmup, reply handling and booking, with LinkedIn timed beside the email. You approve each sequence before it sends. The cold email agency page has the detail (https://www.beleaded.com/cold-email-agency/).
+
+Does a cold email agency book the meetings or only send the emails?
+
+It depends on the agency, so ask. Some stop at sending and hand you the replies. Ask who answers each reply and who books the call. Get the meaning of a qualified meeting in writing. At Be Leaded replies are answered the same business day and a qualified meeting is defined in writing before the first send.
+
+Who is Be Leaded a good fit for as a cold email agency?
+
+B2B companies that want email written for the account, with LinkedIn timed beside it and a written meeting definition. It is a weaker fit for a packaged volume program or a calling floor. Belkins and SalesRoads cover those jobs on this page.
+
+Who owns the domains and lists if a cold email agency stops?
+
+It depends on the contract, so ask before you sign and get the answer in writing. Ask separately about the contact list, the reply history, the copy and the sending domains and mailboxes. At Be Leaded the lists and replies are yours, and the sending domains and mailboxes we set up are managed by us while the program runs.
+
+Which cold email agency is best for service businesses and which for B2B SaaS?
+
+For B2B SaaS, OneAway is the pick when you want published prices and a three month commitment in view first, and Be Leaded fits teams that want email and LinkedIn written for the account and demos booked. For professional services firms, Be Leaded fits firms that win work on relationships, and Cleverly is a lighter LinkedIn first test. Match the job to a row in the comparison table rather than to an industry label.
+
+Which cold email agency is best month to month?
+
+Belkins sells yearly appointment tiers, OneAway asks for a three month commitment and Martal Group starts with a pilot. Leadium, Cleverly, SalesRoads, SalesHive and SalesBread are month to month or cancel any time, and so is Be Leaded. Leadium suits calling, email and LinkedIn on a month to month retainer. Be Leaded suits email plus LinkedIn with copy you approve and replies answered the same business day.
 
 ## Sources checked October 17, 2026
 
@@ -12856,7 +13017,6 @@ Thirty minutes with the founder. You'll leave with a clear picture of your marke
 Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_content=guides-best-cold-email-agency)
 
 Or email sales@beleaded.com
-
 ---
 
 URL: https://www.beleaded.com/guides/cold-email-agency-pricing/
@@ -15587,7 +15747,7 @@ Want the people who write the emails to be the same people who answer them and p
 Three paths show up when a vendor describes what happens after someone writes back. Path one: the agency qualifies the reply and books the time. Path two: the agency hands the positive reply to your side. Path three: the route changes with the plan you bought.
 A small team that has no SDR seat usually needs path one, so the reply is not waiting on someone already booked into other work. That is the job an outsourced sales development team (https://www.beleaded.com/outsourced-sdr-team/) covers. A team that already has an SDR often wants path two, so the handoff is warm and that SDR keeps the conversation.
 Firms are named here only when their own site states the path.
-Reply handling and booking are on Be Leaded's pricing page, inside the monthly program. This guide lists Be Leaded's channels as email and LinkedIn. Calling is quoted separately. Email steps live on our cold email agency (https://www.beleaded.com/cold-email-agency/) writeup. LinkedIn steps live on the LinkedIn lead generation (https://www.beleaded.com/linkedin-lead-generation-agency/) writeup.
+Reply handling and booking are on Be Leaded's pricing page, inside the monthly program. This guide lists Be Leaded's channels as email and LinkedIn. Calling is quoted separately. Email steps live on our cold email agency (https://www.beleaded.com/cold-email-agency/) writeup. LinkedIn steps live on the LinkedIn lead generation (https://www.beleaded.com/linkedin-lead-generation-agency/) writeup. Agencies that lead with email are grouped by job in best cold email agencies compared (https://www.beleaded.com/guides/best-cold-email-agency/).
 Sopro's homepage puts direct email replies, phone calls, LinkedIn messages, web chat, and website conversions straight into your team's hands. That is path two, in Sopro's words.
 Cleverly's FAQ says a short follow-up runs once a connection is accepted, until the person responds, and then you take over, unless the plan is appointment setting, where a response handler takes it instead. That is path three.
 SalesBread's homepage says its team monitors the inbox, then emails you when a lead is ready. That hands the next step back to you.
@@ -15817,7 +15977,7 @@ LinkedIn only or with email
 
 LinkedIn caps how many invitations one profile can send, so the reach of a single profile stays limited. Email can cover more accounts in the same week. Running both lets one channel follow the other.
 
-LinkedIn on its own fits best when the buyers are active there and the account list is small. Coaches, consultants, and recruiters often match that shape. When the list outgrows one profile, email is the channel that carries the extra accounts. How we run the profile side is on LinkedIn lead generation (https://www.beleaded.com/linkedin-lead-generation-agency/). The inbox build is described on our cold email agency (https://www.beleaded.com/cold-email-agency/) writeup.
+LinkedIn on its own fits best when the buyers are active there and the account list is small. Coaches, consultants, and recruiters often match that shape. When the list outgrows one profile, email is the channel that carries the extra accounts. For that email side, the cold email agency comparison (https://www.beleaded.com/guides/best-cold-email-agency/) groups firms by the job. How we run the profile side is on LinkedIn lead generation (https://www.beleaded.com/linkedin-lead-generation-agency/). The inbox build is described on our cold email agency (https://www.beleaded.com/cold-email-agency/) writeup.
 
 Keeping a LinkedIn account safe
 
@@ -19412,7 +19572,7 @@ Cold email, LinkedIn outreach and appointment setting with booking on your calen
 
 - Month to month. No 3-month commitment, pay month by month. Cancel anytime.
 - No 45-day ramp story. Most programs go live in about three weeks. List build, sending domains, warmup and approved copy come first, then outreach.
-- Cold email, LinkedIn outreach and appointment setting with booking straight onto the client calendar. Email and LinkedIn. Calling is quoted separately.
+- Cold email, LinkedIn outreach and appointment setting with booking straight onto the client calendar (https://www.beleaded.com/appointment-setting/). Email and LinkedIn. Calling is quoted separately.
 - Done-for-you sending domains and mailboxes. We set them up, warm them and manage them. Cold volume never goes out from your company domain.
 - Lists built to your buyer rules. You approve a sample. Replies handled the same business day. Weekly report.
 - Target up to 25,000 new contacts a month.
