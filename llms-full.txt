@@ -23928,3 +23928,17 @@ Google's own documentation for the points above. Google edits these pages as sea
 Tell us what you sell, who buys it and the questions they ask. We will tell you which pages to write or fix first.
 
 Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=ai-seo-agency
+
+---
+
+URL: https://www.beleaded.com/ecommerce-email-sms-marketing/
+
+# Ecommerce email and SMS flows that sell while you sleep
+
+You pay a team to run your email and SMS. Every week you get a campaign calendar and a screenshot of opens. But when you ask how much money your abandoned cart flow made last month, nobody gives you a straight answer.
+
+Here is the direct answer: most stores do not need more emails. They need five automated flows built properly (welcome, abandoned cart, browse abandonment, post purchase and win back), SMS used only where it earns its place, and campaigns and a newsletter that people want to open. This guide shows you what each one should look like, how to audit what your team has built and what to ask before you hire anyone, us included.
+
+Sections: Why flows matter more than campaigns; The five flows every store needs; Campaigns and newsletter design; Where SMS fits, and where it does not; Email deliverability basics; How to audit your current team in one afternoon; What to ask an agency before you hire them; How Be Leaded runs ecommerce email and SMS; Want a second opinion on your flows?
+
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=ecommerce-email-sms-marketing
