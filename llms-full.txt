@@ -1259,7 +1259,7 @@ We will tell you if we are the wrong firm for the brief. There is no value in st
 
 ## Running LinkedIn ads next to Meta and X
 
-LinkedIn is the professional feed. Some teams also run campaigns on Meta and X. Those channels can carry a different story to a different mix of people.
+LinkedIn is the professional feed. Some teams also run campaigns on Meta and X (see the best B2B X ads agencies). Those channels can carry a different story to a different mix of people.
 
 We also plan and run campaigns on Meta and X at /paid-social-agency/. This page does not cover that work. If you already have a program in one of those places, we will not force LinkedIn to copy it. We will ask what each channel is for and keep the measurement honest, so a result on one is not counted as a result on the other without a reason.
 
@@ -1321,7 +1321,7 @@ Q: How long before we should judge the campaigns?
 A: The first weeks are for confirming that tracking is clean, that sales is receiving records and that the early audiences make sense. That period is not a verdict. Give the campaigns a full quarter before you treat the numbers as a pattern, and longer if your sales cycle itself runs past a quarter.
 
 Q: Can LinkedIn ads run next to work on Meta and X?
-A: Yes. LinkedIn can sit next to campaigns on Meta and X, as long as each channel has a clear job and you do not count the same result twice without a reason. We also run work on Meta and X on a separate program. This page covers paid LinkedIn campaigns only.
+A: Yes. LinkedIn can sit next to campaigns on Meta and X, as long as each channel has a clear job and you do not count the same result twice without a reason. We also run work on Meta and X on a separate program. This page covers paid LinkedIn campaigns only. For Google search campaigns, see our paid search agency page.
 
 ## Related
 
@@ -1952,7 +1952,7 @@ The program fits a company that has an offer people can understand on a phone sc
 - You want a fixed number of leads, sales or appointments as a condition of starting
 - No one on your side can take the inquiries once they arrive
 - The brief is mainly organic social posting, influencer work or a site redesign
-- You want this page to stand in for a sector program that already has tighter rules, such as pharma, dental or personal injury work
+- You want this page to stand in for a sector program that already has tighter rules, such as pharma, dental, med spa or personal injury work
 
 If you already have ads running and mainly want a reading of the account, start with the free Meta ad account audit (https://www.beleaded.com/paid-social-audit/). If you want LinkedIn and X in the same program as Facebook and Instagram, use the page for Meta, LinkedIn and X campaigns (https://www.beleaded.com/paid-social-agency/) rather than stretching this Meta only scope.
 
@@ -2122,7 +2122,7 @@ Radius and city targeting matched to where patients actually travel, with adult 
 
 ### Service-line creative
 
-One offer per campaign. Practice photos, provider intros and plain consult language. No copy that asserts a viewer has a condition.
+One offer per campaign. Practice photos, provider intros and plain consult language. No copy that asserts a viewer has a condition. Pharma brand teams can read how to choose a pharma paid social agency.
 
 ### Forms and pages
 
@@ -2870,9 +2870,9 @@ Injectable consults stay in one campaign. Laser hair removal stays in another. S
 
 ## Consult types we can advertise
 
-Injectable consults are often the first offer a spa wants in market, because the desk already knows how to book that visit. The ad names the consult the practice already provides. It does not tell the viewer they need a treatment. It does not invent a discount the spa does not already offer.
+Injectable consults are often the first offer a spa wants in market, because the desk already knows how to book that visit. The ad names the consult the practice already provides. It does not tell the viewer they need a treatment. It does not invent a discount the spa does not already offer. Practices that are not spas can read our paid social for medical practices page.
 
-Laser hair removal gets a campaign and a form of its own. Someone seeking that consult is a different buyer than someone booking a skin visit. The ad can name the service and the area of the body the spa actually treats. It does not pledge a finished result or a set number of sessions.
+Laser hair removal gets a campaign and a form of its own. Someone seeking that consult is a different buyer than someone booking a skin visit. The ad can name the service and the area of the body the spa actually treats. It does not pledge a finished result or a set number of sessions. Booking reminders can also go out by text, which our SMS marketing agency page covers.
 
 Skin consults and body consults follow the same pattern: their own campaign, a visit the spa actually offers and no claim of a finished look in the copy. If your menu also includes a membership or a package consult, that offer waits until the first campaign is booking and the desk can keep up.
 
@@ -3030,7 +3030,7 @@ What stays with you when the outbound work moves outside:
 
 You hire a team to run the work that comes before a sales conversation, instead of staffing it yourself.
 
-Every B2B company that sells to named accounts has the same chain of work in front of the first meeting. Someone decides who the buyer is. Someone builds and checks the list. Someone writes the outreach, sets up the sending and keeps the inboxes healthy. Someone reads the replies, answers the interested ones and puts a time on the calendar. Outsourcing lead generation means paying an outside team to run most of that chain for you.
+Every B2B company that sells to named accounts has the same chain of work in front of the first meeting. Someone decides who the buyer is. Someone builds and checks the list. Someone writes the outreach, sets up the sending and keeps the inboxes healthy. Someone reads the replies, answers the interested ones and puts a time on the calendar. Outsourcing lead generation means paying an outside team to run most of that chain for you. Inbound channels are a separate job, covered on our AI SEO agency and paid search agency pages.
 
 Outsourcing lead generation services usually means outbound work. The outside team starts the conversation with people who were not already looking for you, by email and LinkedIn, and books the calls that come out of it. If what you need is inbound demand from ads and landing pages, that is a different hire, covered on our paid social (https://www.beleaded.com/paid-social-agency/) page.
 
@@ -4052,7 +4052,7 @@ Sell-side firms that need owner mandates use our broker and advisor seller progr
 
 ## What private equity deal sourcing means here
 
-Thesis first. Then a living target list. Then confidential notes to owners. Then screened intros your partners take. Proprietary conversations start when you reach the owner before a formal sale process crowds the room.
+Thesis first. Then a living target list. Then confidential notes to owners. Then screened intros your partners take. Proprietary conversations start when you reach the owner before a formal sale process crowds the room. For companies that are not listed for sale, read how to find off-market businesses for sale.
 
 Stage Common default This track
 
@@ -20282,11 +20282,11 @@ We talk through which of these your shoppers use and whether your team has the c
 
 ## Start with the stores that matter
 
-Not every location needs the same push. We discuss which stores have the stock, staff and room for more customers, and which areas you want to grow, so ads point people to a place that can serve them.
+Not every location needs the same push. We discuss which stores have the stock, staff and room for more customers, and which areas you want to grow, so ads point people to a place that can serve them. Stores that also text customers can read about our SMS marketing agency work.
 
 ## Opening a store or running a local event
 
-A new store, a relocation or an in-store event is a local job. The people worth reaching live within an easy trip of that address, and the ad should say what is actually there on the day, such as the range, the event or the opening hours.
+A new store, a relocation or an in-store event is a local job. The people worth reaching live within an easy trip of that address, and the ad should say what is actually there on the day, such as the range, the event or the opening hours. Local service businesses such as med spas follow the same logic, and our Facebook ads for med spas page covers that work.
 
 We talk through how far your customers realistically travel, whether neighboring stores should be kept out of the plan and how your team will handle extra footfall. Where a store has little spare capacity, the better move may be to hold the push until it can serve more people.
 
@@ -20547,7 +20547,7 @@ On this page, appointment setting for commercial roofing contractors means a pro
 
 Be Leaded runs that program as done-for-you work: the list, the written outreach, the calls when you want calling included and the booking itself. Your estimators and salespeople still go to the building, still inspect what they need to inspect and still write the proposal. The job of this page is to say exactly where our work starts and where it stops, so a commercial roofer can tell whether the motion fits the way that company sells.
 
-A commercial roofing sale rarely turns on a single inbound form. The buyer may manage many sites, already have a roofer on file and move only when a leak, a planned capital project or a coming fiscal year makes the roof a priority. Appointment setting is the work of starting a conversation with that buyer in your service area, on buildings you can actually crew, before your estimator spends a morning on a site that was never in play.
+A commercial roofing sale rarely turns on a single inbound form. The buyer may manage many sites, already have a roofer on file and move only when a leak, a planned capital project or a coming fiscal year makes the roof a priority. Appointment setting is the work of starting a conversation with that buyer in your service area, on buildings you can actually crew, before your estimator spends a morning on a site that was never in play. Contractors who also want to be found in search can read about our AI SEO agency work.
 
 ## This page is for commercial roofs only
 Commercial roofing and residential roofing are sold in different ways, to different people, on different calendars. This URL is only for contractors who sell to commercial buildings. It does not book jobs with homeowners, does not run ads for a seasonal offer and does not follow up a web form with a text to a household.
@@ -21327,7 +21327,7 @@ If you are comparing firms, that is our entry. The rest of this page covers what
 
 ## Which searchers this list serves
 
-The reader we have in mind is a searcher. That covers a traditional search backed by a group of investors, a self-funded search paid for from savings and a search run by two partners. All of them are looking for one company to buy and run. All of them have a clock on the search.
+The reader we have in mind is a searcher. That covers a traditional search backed by a group of investors, a self-funded search paid for from savings and a search run by two partners. All of them are looking for one company to buy and run. All of them have a clock on the search. Funds and sponsors with a buy box can read about private equity deal sourcing.
 
 It is not for an advisor or a broker who needs meetings with owners ready to sell a company on their behalf. That is the sell side of the same market. It needs a different kind of firm. Advisors can use our comparison of M&A deal sourcing firms for advisors (/guides/best-m-and-a-deal-sourcing-firms/) instead.
 
@@ -21835,7 +21835,7 @@ Paid social for a B2B company is rarely one channel. Each platform does a differ
 
 - LinkedIn: targeting by job title, company and industry, which makes it the default for reaching named roles and target accounts
 - Meta (Facebook and Instagram): broad reach and retargeting, useful for staying in front of people who already visited your site or engaged with your content
-- X: conversation driven placements that suit launches, events and categories where buyers follow industry voices
+- X: conversation driven placements that suit launches, events and categories where buyers follow industry voices (compare B2B X ads agencies)
 
 A team that runs all three needs to understand three ad managers, three sets of creative formats and three ways of reporting. That breadth is often the first thing that pushes companies toward outside help.
 
@@ -21900,7 +21900,7 @@ If three or more of these hold, an internal hire is worth serious thought. Start
 - You need to run Meta, LinkedIn and X together and nobody inside has run all three
 - Creative is the bottleneck and ads have not changed in a long time
 - Leads arrive but nobody follows up quickly or consistently
-- You want to test the channel before committing to permanent headcount
+- You want to test the channel before committing to permanent headcount (pharma teams can read the pharma agency vs in-house guide)
 - A previous hire left and took the account knowledge with them
 
 Agencies are strongest where breadth and output matter. They are weakest when the brief is vague, so prepare your positioning, target accounts and sales process before you sign.
@@ -22776,7 +22776,7 @@ Ask, too, how the firm works when a unit has to change after it is already in ma
 
 ## How medical, legal and regulatory review should work
 
-Review is the constraint that most often decides whether a paid social program ships. Your firm should be able to describe, in plain language, how a first draft becomes an approved unit.
+Review is the constraint that most often decides whether a paid social program ships. Your firm should be able to describe, in plain language, how a first draft becomes an approved unit. For clinics and practices rather than drug brands, see paid social for medical practices.
 
 Ask who sits in the review meetings. Ask how comments are logged. Ask what happens when a reviewer rejects a claim, a visual or a landing-page line after the media plan is already built. A good answer names a person, a file and a turnaround, not a slogan about quality.
 
