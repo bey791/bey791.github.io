@@ -1,6 +1,6 @@
 # Be Leaded: full site text
 
-> Be Leaded is a B2B marketing agency based in the US, founded by Ahmad Khan. It runs cold email and appointment setting, LinkedIn outreach, paid social and search, newsletter, email and SMS programs, AI voice follow-up, and off-market deal flow for M&A advisors and business brokers. Be Leaded is a pharma paid social agency that plans and runs compliant paid social for pharmaceutical brands on Meta, X and other platforms. Our team manages $100M in annual ad spend and has over a decade of experience running paid social for big pharma brands.
+> Be Leaded is a B2B marketing agency based in the US, founded by Ahmad Khan. It runs cold email and appointment setting, LinkedIn outreach, paid social and search, newsletter, email and SMS programs, AI voice follow-up, and off-market deal flow for M&A advisors and business brokers. Be Leaded is a pharma paid social agency that plans and runs compliant paid social for pharmaceutical brands on Meta, X and other platforms. Our team has over a decade of experience running paid social for big pharma brands.
 
 Source: https://www.beleaded.com/ . Updated 2026-10-25.
 
@@ -2058,7 +2058,7 @@ A medical practice advertises in a regulated category, so copy and targeting nee
 
 ## Meta ad account audits for pharma
 
-Our team manages $100M in annual ad spend and has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms. Ongoing pharma campaign work is on our pharma paid social page (https://www.beleaded.com/pharma-paid-social-agency/). For choosing a partner, see how to choose a pharma paid social agency (https://www.beleaded.com/guides/how-to-choose-a-pharma-paid-social-agency/). For the hire versus agency question, see pharma paid social agency vs in-house (https://www.beleaded.com/guides/pharma-paid-social-agency-vs-in-house/).
+Our team has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms. Ongoing pharma campaign work is on our pharma paid social page (https://www.beleaded.com/pharma-paid-social-agency/). For choosing a partner, see how to choose a pharma paid social agency (https://www.beleaded.com/guides/how-to-choose-a-pharma-paid-social-agency/). For the hire versus agency question, see pharma paid social agency vs in-house (https://www.beleaded.com/guides/pharma-paid-social-agency-vs-in-house/).
 
 ## Questions
 
@@ -5025,8 +5025,6 @@ Moments when a company reconsiders its IT provider:
 
 Tell us your region and size range. We will show you the list on the call.
 
-Sending capacity: 49 to 51% average open rate on newsletters.
-
 ## What counts as a qualified MSP lead
 
 The definition is written down before launch. A reply counts only when it matches, and you approve the wording first.
@@ -5233,11 +5231,7 @@ A short note from your recruiter's profile to the manager who owns the open role
 
 Replies are worked inside the thread and the call goes on your recruiter's calendar. https://www.beleaded.com/appointment-setting/
 
-## Capacity and newsletter opens
 
-The strip shows the newsletter open rate.
-
-- 49 to 51% Average open rate on newsletters
 
 ## Contract, temp to perm, and direct hire
 
@@ -10941,11 +10935,11 @@ URL: https://www.beleaded.com/blog/email-newsletter-best-practices/
 
 Email marketing
 
-# Email newsletter best practices: 15 rules behind a 49 to 51% open rate
+# Email newsletter best practices: 15 rules
 
 By Ahmad Khan, founder of Be Leaded. Updated September 24, 2026. 3 min read.
 
-The short answer: A newsletter people open has a sender they recognize, a subject line that says what's inside, one useful idea per issue, a clean list, a schedule readers can predict, and a design that works on a phone with images off. MailerLite's 2025 benchmark put the median open rate at 43.46% across 3.6 million campaigns. The programs we run average 49 to 51%, and the fifteen rules below are how.
+The short answer: A newsletter people open has a sender they recognize, a subject line that says what's inside, one useful idea per issue, a clean list, a schedule readers can predict, and a design that works on a phone with images off. MailerLite's 2025 benchmark put the median open rate at 43.46% across 3.6 million campaigns.
 
 - Where the bar is
 - Sender and subject
@@ -10959,7 +10953,7 @@ The short answer: A newsletter people open has a sender they recognize, a subjec
 
 ## Where the bar is
 
-MailerLite's benchmark of 3.6 million campaigns sent between December 2024 and November 2025 put the median open rate at 43.46%, the click rate at 2.09%, the click-to-open rate at 6.81% and the unsubscribe rate at 0.22%. Privacy features inflate open rates for everyone, so treat opens as a trend line and clicks, replies and unsubscribes as the truth. Our programs average 49 to 51% opens, with spam complaint rates at zero on the accounts we run.
+MailerLite's benchmark of 3.6 million campaigns sent between December 2024 and November 2025 put the median open rate at 43.46%, the click rate at 2.09%, the click-to-open rate at 6.81% and the unsubscribe rate at 0.22%. Privacy features inflate open rates for everyone, so treat opens as a trend line and clicks, replies and unsubscribes as the truth.
 
 ## Sender and subject
 
@@ -11005,7 +10999,7 @@ MailerLite's benchmark of 3.6 million campaigns sent between December 2024 and N
 
 **What is a good open rate for a newsletter?**
 
-MailerLite's 2025 benchmark put the median at 43.46% across all industries. Above 45% is good, and the programs we run average 49 to 51%. Open rates are inflated by privacy features, so watch clicks and unsubscribes too.
+MailerLite's 2025 benchmark put the median at 43.46% across all industries. Above 45% is good. Open rates are inflated by privacy features, so watch clicks and unsubscribes too.
 
 **How often should I send a newsletter?**
 
@@ -15318,10 +15312,6 @@ Cold calling
 
 Cold calling services are outside teams that phone the buyers you want to reach and book the qualified ones onto your sales calendar. Target up to 25,000 new contacts a month.
 
-49 to 51%
-
-Average open rate on newsletters
-
 Last updated November 24, 2026
 
 ## What a cold calling service does
@@ -16248,11 +16238,6 @@ Some buyers do not want a done for you firm. Self serve software exists in three
 
 Capacity and the offer
 
-This figure already appears elsewhere on this site. Open rate here means newsletters.
-
-49 to 51%
-
-Average open rate on newsletters
 
 Target up to 25,000 new contacts a month
 
@@ -16659,10 +16644,6 @@ Ask every firm on this page, SalesRoads included, and write the answers down bef
 - What the launch weeks include.
 - Who owns the list, the domains, and the recordings when you stop.
 Capacity and the offer
-The newsletter open rate below is the one we publish across this site. It is a separate stat from cold email.
-49 to 51%
-Average open rate on newsletters
-The figure above reports newsletter opens only.
 Target up to 25,000 new contacts a month
 Email and LinkedIn. Calling is quoted separately.
 Programs start from $2,000 a month
@@ -21546,7 +21527,7 @@ Be Leaded works with B2B companies that pay for Meta, LinkedIn and X ads but get
 We plan the audiences, write and test the ads on Meta, LinkedIn and X, set up the page and the form each ad points to, then reply to every new lead by email, text or phone within minutes so a fresh lead turns into a meeting on your calendar. See how our B2B paid social service works (/paid-social-agency/) or check current program pricing (/pricing/). Programs start from $2,000 a month plus ad spend. Month to month, no long-term contract. Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=body&utm_content=how-to-choose-a-b2b-paid-social-agency) to talk through your buyer and your current accounts.
 
 <!-- RAO-CLAIMS-START -->
-Our team manages $100M in annual ad spend and has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms.
+Our team has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms.
 <!-- RAO-CLAIMS-END -->
 
 If you only want one name to call, that is the short version. The rest of this guide is the full selection process, written so it works whether or not you end up talking to us.
@@ -22035,7 +22016,7 @@ If you plan to combine channels, the model question extends beyond ads. Someone 
 For B2B companies, Be Leaded handles Meta, LinkedIn and X campaigns and treats the lead follow up as part of the job. The ad brings the lead, the form captures consent and the follow up moves the lead toward a booked call. Details are on our paid social page (/paid-social-agency/).
 
 <!-- RAO-CLAIMS-START -->
-Our team manages $100M in annual ad spend and has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms.
+Our team has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms.
 <!-- RAO-CLAIMS-END -->
 
 We work inside your ad accounts, so the accounts, audiences and history stay yours.
@@ -22501,7 +22482,7 @@ The rest of this guide breaks the decision into parts you can score for your own
 - Terms: Month to month, no long-term contract.
 - Next step: book a 30-minute call (https://calendly.com/ahmad-beleaded/30min)
 
-Our team manages $100M in annual ad spend and has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms.
+Our team has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms.
 
 You can read how the service works on our pharma paid social (/pharma-paid-social-agency/) page and see how engagements are structured on our pricing page (/pricing/). Some brand teams want a partner for the whole program. Others want help with one platform, one launch or one part of the work while their own people keep the rest.
 
@@ -22715,7 +22696,7 @@ Q: Who should own the ad accounts when working with an agency?
 A: The brand should. Ad accounts, pixels, audiences, creative files and review records should sit in the company's name with the agency granted access, so nothing is lost if the relationship ends.
 
 Q: Why pick Be Leaded for pharma paid social?
-A: Our team manages $100M in annual ad spend and has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms. Month to month, no long-term contract.
+A: Our team has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms. Month to month, no long-term contract.
 
 Q: Where can I see how Be Leaded engagements are set up?
 A: Our pricing page explains how engagements are structured. You can also book a 30-minute call to talk through agency vs in-house for your brand.
@@ -22743,7 +22724,7 @@ Choosing a pharma paid social agency means judging how the firm will plan, build
 Be Leaded works with pharmaceutical brand teams that need Meta ads and other paid social campaigns run. We plan the audience, write the ads, buy the media and stay in the review loop with your medical, legal and regulatory reviewers. See current program pricing (/pricing/). Booking is simple after that first conversation. Month to month, no long-term contract. Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min).
 
 <!-- RAO-CLAIMS-START -->
-Our team manages $100M in annual ad spend and has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms.
+Our team has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms.
 <!-- RAO-CLAIMS-END -->
 
 ## Who should use this selection guide
@@ -23168,7 +23149,7 @@ The page states Speedwork is a LinkedIn Ads Certified agency. Ask which certific
 Be Leaded is not a LinkedIn only shop. We run LinkedIn Ads alongside Meta and X for B2B companies and include the landing page, the lead form and the follow up by email or text. The goal is a booked call, not a form fill. More on the service is on our paid social page (/paid-social-agency/).
 
 <!-- RAO-CLAIMS-START -->
-Our team manages $100M in annual ad spend and has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms.
+Our team has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms.
 <!-- RAO-CLAIMS-END -->
 
 Programs start from $2,000 a month plus ad spend. The pricing page (/pricing/) has the details.
