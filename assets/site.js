@@ -2888,6 +2888,64 @@
       return "direct";
     }
   }
+  /* Traffic class. AI sources are checked first, then organic search. A host
+     or utm_source that matches neither is "referral", and no host and no
+     matching source is "direct". Returns { cls, host } where host is the
+     normalized site (www. dropped, subdomains folded into the listed domain)
+     so a caller can build class-host. Direct returns an empty host. */
+  var blAiHosts = ["chatgpt.com", "chat.openai.com", "perplexity.ai", "gemini.google.com", "copilot.microsoft.com", "claude.ai"];
+  var blOrganicHosts = ["bing.com", "duckduckgo.com", "yahoo.com", "ecosia.org", "search.brave.com"];
+  function blNormalizeHost(value) {
+    var v = String(value || "").toLowerCase().replace(/^\s+|\s+$/g, "");
+    if (!v) return "";
+    if (v.indexOf("://") > -1) v = v.slice(v.indexOf("://") + 3);
+    v = v.split("/")[0].split("?")[0].split("#")[0];
+    if (v.indexOf("@") > -1) v = v.slice(v.lastIndexOf("@") + 1);
+    v = v.replace(/:\d+$/, "").replace(/\.+$/, "");
+    if (v.indexOf("www.") === 0) v = v.slice(4);
+    return v;
+  }
+  function blHostInList(host, list) {
+    var i;
+    for (i = 0; i < list.length; i++) {
+      if (host === list[i] || (host.length > list[i].length && host.slice(-(list[i].length + 1)) === "." + list[i])) return list[i];
+    }
+    return "";
+  }
+  function blIsGoogleSearchHost(host) {
+    return /^google\.(com?\.)?[a-z]{2,3}$/.test(host);
+  }
+  function blTrafficClass(host, utmSource) {
+    var h = blNormalizeHost(host);
+    var s = blNormalizeHost(utmSource);
+    var hit;
+    if (h) {
+      hit = blHostInList(h, blAiHosts);
+      if (hit) return { cls: "ai", host: hit };
+    }
+    if (s) {
+      hit = blHostInList(s, blAiHosts);
+      if (hit) return { cls: "ai", host: hit };
+    }
+    if (h) {
+      if (blIsGoogleSearchHost(h)) return { cls: "organic", host: h };
+      hit = blHostInList(h, blOrganicHosts);
+      if (hit) return { cls: "organic", host: hit };
+    }
+    if (s) {
+      if (blIsGoogleSearchHost(s)) return { cls: "organic", host: s };
+      hit = blHostInList(s, blOrganicHosts);
+      if (hit) return { cls: "organic", host: hit };
+    }
+    if (h) return { cls: "referral", host: h };
+    return { cls: "direct", host: "" };
+  }
+  /* Class for a bl_ft record. first_referrer "direct" means no referrer. */
+  function blFtTrafficClass(ft) {
+    var ref = ft && ft.first_referrer;
+    if (!ft) return { cls: "direct", host: "" };
+    return blTrafficClass(ref && ref !== "direct" ? ref : "", ft.utm_source || "");
+  }
   function blReadFirstTouch() {
     var raw, parsed;
     try { raw = localStorage.getItem("bl_ft"); }
@@ -2898,6 +2956,10 @@
     if (!parsed || typeof parsed !== "object") return null;
     if (typeof parsed.ts !== "number" || parsed.ts !== parsed.ts) return null;
     if (Date.now() - parsed.ts > blFtMaxAge) return null;
+    if (!parsed.traffic_class) {
+      try { parsed.traffic_class = blFtTrafficClass(parsed).cls; }
+      catch (err3) {}
+    }
     return parsed;
   }
   function blCaptureFirstTouch() {
@@ -2916,6 +2978,7 @@
       if (source) rec.utm_source = source;
       if (medium) rec.utm_medium = medium;
       if (campaign) rec.utm_campaign = campaign;
+      rec.traffic_class = blFtTrafficClass(rec).cls;
       rec.ts = Date.now();
       try { localStorage.setItem("bl_ft", JSON.stringify(rec)); }
       catch (err2) {}
@@ -2951,16 +3014,20 @@
       return false;
     }
   }
-  /* utm_term is the first referrer host. Direct, a missing bl_ft, and the
+  /* utm_term is the traffic class and host, for example ai-chatgpt.com or
+     organic-google.com. A direct visit gets one only when bl_ft.utm_source is
+     an AI or organic source. Direct with no source, a missing bl_ft, and the
      five excepted pathnames are left alone. Nav slot links are left alone.
      An existing utm_term stays. Other query keys stay byte-identical. */
   function blAppendCalendlyUtmTerm() {
-    var ft, host, links, i, attr, raw, parsed, next, base, hashAt, p, key, hasTerm;
+    var ft, tc, host, links, i, attr, raw, parsed, next, base, hashAt, p, key, hasTerm;
     try {
       if (blTermPageExcepted()) return;
       ft = blReadFirstTouch();
-      if (!ft || !ft.first_referrer || ft.first_referrer === "direct") return;
-      host = encodeURIComponent(String(ft.first_referrer));
+      if (!ft || !ft.first_referrer) return;
+      tc = blFtTrafficClass(ft);
+      if (tc.cls === "direct" || !tc.host) return;
+      host = encodeURIComponent(tc.cls + "-" + tc.host);
       links = document.querySelectorAll('a[href*="calendly.com/ahmad-beleaded"]');
       for (i = 0; i < links.length; i++) {
         if (blNavSlotLink(links[i])) continue;
@@ -3070,6 +3137,7 @@
         catch (errFt) { ftClick = null; }
         if (ftClick && ftClick.landing_page) clickParams.landing_page = ftClick.landing_page;
         if (ftClick && ftClick.first_referrer) clickParams.first_referrer = ftClick.first_referrer;
+        if (ftClick && ftClick.traffic_class) clickParams.traffic_class = ftClick.traffic_class;
         try { audience = a.getAttribute("data-audience") || ""; }
         catch (errAud) { audience = ""; }
         if (audience) clickParams.audience = audience;
@@ -3084,6 +3152,10 @@
       var fields = { position: position, page_path: pagePath };
       if (cta) fields.cta = cta;
       if (slot) fields.cta_slot = slot;
+      try {
+        var ftCta = blReadFirstTouch();
+        if (ftCta && ftCta.traffic_class) fields.traffic_class = ftCta.traffic_class;
+      } catch (errCtaFt) {}
       gtag("event", "cta_click", fields);
     }
     try {
