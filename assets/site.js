@@ -701,20 +701,6 @@
           });
         })(el);
       });
-      // Live capacity counter: 400,000 emails a day of capacity
-      var cap = hero.querySelector("[data-cap-n]");
-      if (cap) {
-        var c0 = performance.now(), perSec = 400000 / 86400, capOn = false;
-        if ("IntersectionObserver" in window) {
-          new IntersectionObserver(function (en) {
-            capOn = en.some(function (x) { return x.isIntersecting; });
-          }).observe(cap);
-        } else capOn = true;
-        setInterval(function () {
-          if (!capOn) return;
-          cap.textContent = Math.floor((performance.now() - c0) / 1000 * perSec).toLocaleString("en-US");
-        }, 1000);
-      }
       if (!cv) return;
       var ctx = cv.getContext("2d"); if (!ctx) return;
       var W = 0, H = 0, dots = [], mx = -9999, my = -9999, t0 = performance.now(), raf = 0, visible = false, ripples = [], lastAmb = 0;
