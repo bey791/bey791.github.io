@@ -1330,6 +1330,266 @@ Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=bele
 
 ---
 
+# X Ads Agency (Twitter Ads) for B2B and Pharma | Be Leaded
+
+URL: https://www.beleaded.com/x-ads-agency/
+Title: X Ads Agency (Twitter Ads) for B2B and Pharma | Be Leaded
+Meta: X ads agency (formerly Twitter ads) for B2B and pharma brands. We plan and run paid campaigns on X, set up the X Pixel and review every lead each week.
+H1: X (Twitter) ads agency for B2B and pharma
+
+X (Twitter) ads agency for B2B and pharma
+
+By Ahmad Khan, Founder. Published and updated December 14, 2026.
+
+Be Leaded is an X ads agency, or Twitter ads agency, running campaigns on X for B2B companies and pharma brands. We target by keywords, conversations and the accounts buyers follow. We write the posts, set up the X Pixel and the Conversion API where your stack allows it and review every lead each week. The ad account stays yours.
+
+Finance teams keep asking us the same question about month end close. We put our answer in a two page note. Grab it, or pick a time to walk through it with us.
+
+A sample promoted post on X and the steps from a first look to a booked call. Example Software Co is invented for this picture. It is not a real business.
+
+## What an X ads agency does
+
+An X ads agency buys and manages paid placements on X, the platform that used to be called Twitter. The job covers who sees each ad, what the post says, which format it runs in, how results are tracked and what happens to each lead after it arrives.
+
+Be Leaded runs this as a done-for-you service. We start with the buyer you already sell to and work out where that person shows up on X: the topics they post about, the publications and founders they follow and the searches they run. Then we build the campaigns, write and design the posts, set up the lead form or the landing page, install the tracking and meet with you every week to decide what stays, what stops and what we test next.
+
+We are not a media buying desk that takes a budget and sends a monthly export. We work inside an X ads account that belongs to you. X charges the media to that account. Our part is the plan, the build, the weekly changes, the lead follow up and the reporting.
+
+Part of the job is saying no. X is a strong channel for some buyers and a weak one for others. When the people you sell to rarely read X, or when your offer needs a long walkthrough before anyone would raise a hand, we will tell you on the first call instead of spending your money to prove it.
+
+## Who we run X ads for
+
+Two kinds of advertiser come to us for X: B2B companies whose buyers talk shop in public and pharmaceutical brand teams that need campaigns planned around their review process.
+
+On the B2B side, X tends to suit software, fintech, developer tools, security, data and other categories where buyers follow analysts, founders and trade press and argue about the problem in open threads. A founder who posts about a pricing change, an engineer who complains about a tool or a finance lead who shares a regulatory update are all signals X can act on. Those are the moments a well written post can join.
+
+On the pharma side, we run pharmaceutical brand campaigns, on Meta, X and other platforms. X has its own rules for health and pharmaceutical advertising, which change by product type and by country, so pharma work on X starts with the policy and the brand's review rather than with targeting. The section on pharma below explains how that works.
+
+What both groups share is a need for leads that sales can actually use. A pile of likes or a jump in followers does not help a sales team. We plan every campaign around a next step that someone on your side will act on.
+
+## How we find business buyers on X
+
+X does not offer job title or company targeting in the way LinkedIn does. We build the audience from what people say, search and follow, plus the data you already own.
+
+Keywords come first for most B2B programs. X lets an advertiser target people by the words in their recent posts and searches, with broad, phrase and exact matching plus negative keywords to keep out the wrong crowd. We build keyword sets from the language your buyers use about the problem, not from your product name. A list of the phrases your best customers used on sales calls is one of the most useful things you can bring to the first meeting.
+
+Follower based targeting is the second layer. X can show ads to people whose interests look like the followers of accounts you name. For a B2B buyer those accounts are usually trade publications, analysts, well known operators in the field and sometimes your own competitors. We test small groups of accounts against each other so you can see which ones bring in people who look like customers.
+
+Conversation and interest targeting are the third layer. They are broader. We use them mostly as filters or for reach around an event, a launch or a news cycle your buyers will be watching, not as the main plan.
+
+Your own data sits underneath all of this. A list of target accounts, current pipeline or past customers can be uploaded as a custom audience, either to reach those people directly or to exclude them. Visitors to your site can be retargeted once the X Pixel is in place. People who watched a video or engaged with an earlier post form another warm group. In most B2B programs these warm sources outperform cold audiences, since everyone in them has met your brand before.
+
+Every audience is checked against reality. After the first weeks we look at who actually filled in the form or booked a call. If the keyword set is pulling in students and job seekers rather than buyers, it gets cut or rebuilt.
+
+## X ad formats we use and when
+
+A new program rarely needs every format X sells. We start with the few that fit the offer and add others when there is a reason.
+
+Promoted posts carry most B2B programs. They read like an ordinary post from your account, shown to people who do not already follow you. Text with an image, a short video or a carousel of a few cards all work in this slot. A strong promoted post makes one point, names who it is for and gives a reason to act now.
+
+Lead Gen Ads put a short form inside X. The person taps the ad, fills in the form without leaving the app and the submission comes to you. After the first time, X can fill in some details for them. We use these when the next step is simple, such as a document, a short assessment or a request for a call.
+
+Video earns its place when you have something worth watching: a product walkthrough, a short clip from a talk or a founder explaining a hard problem in plain words. We cut it for a phone screen and keep the first seconds clear without sound.
+
+Follower campaigns grow the audience of a company or founder account. They make sense when you post often enough that a bigger audience will see your future posts for free. They do not make sense as a lead program on their own.
+
+Takeovers and other premium placements tied to trends are expensive fixed buys. For most B2B and pharma brands we leave them out unless a launch or a major industry event justifies the cost and your team can support the attention.
+
+## Tracking with the X Pixel and the Conversion API
+
+Impressions, likes and clicks on X say very little about revenue. Tracking has to connect each lead to the campaign and the post that produced it.
+
+The X Pixel records what people do on your site after they see or click an ad, such as a form submission or a booked meeting. The Conversion API sends the same kind of event from a server, which holds up better when a browser blocks tags. We set up both where your stack allows it, then check that one action is counted once and not twice.
+
+Native lead forms on X are tracked differently, because the person never visits your site. Those submissions are exported or sent to your CRM, and we tag them with the campaign so sales knows where they came from.
+
+The last step is the CRM. When your CRM can report meetings and opportunities back, we tie them to the X campaign that started the conversation. That is the number we review with you. We do not present engagement rate as proof that a sales program is working.
+
+Tracking work needs someone on your side who can place a tag or approve a server change. We will tell you exactly what we need and why before we ask for access.
+
+## A lead form on X or a page you own
+
+Both paths can work. The choice depends on how much the buyer needs to know before they hand over their details.
+
+A form inside X is quick. It keeps the person in the app and asks for very little effort. That usually means more submissions, and some of them come from people who were only mildly curious. It suits offers where the next step explains itself.
+
+A landing page asks the visitor for more. They leave X, load your page and read before they decide. Fewer people finish, but the ones who do have seen your story and answered the questions you chose. A page also lets you show proof, explain pricing logic and qualify with more than a couple of fields. If the page loads slowly on a phone or buries the point, the ad cannot rescue it, so we review the page before any paid traffic goes there.
+
+Plenty of programs run both. A short guide or checklist can sit behind a native form. A request for a demo or a pharma brand's disease awareness page usually works better as a page you control.
+
+## What happens after a lead arrives
+
+Most money lost on paid social is lost after the form is filled in. A lead who waits a day for an answer has often moved on.
+
+For B2B programs we reach each new lead fast by email, text or phone, answer first questions and get the call booked on your calendar. The lead arrives in your CRM with the campaign and the post attached, so the person who takes the meeting knows what the buyer responded to.
+
+If your own sales team prefers to make the first contact, we set up the routing so each lead reaches the right person right away, and we review response times with you each week. Either way, our follow-up speed is part of the program, not something left to chance after launch.
+
+For pharma campaigns, follow up depends on the campaign type and what your reviewers allow. Many pharma programs on X are awareness work with no lead capture at all. Where there is a form, the brand decides what happens to it.
+
+## X ads for pharmaceutical brands
+
+X restricts health and pharmaceutical advertising. Some cases are allowed only with X's prior authorization, and the rules differ by product and by country. Pharma work on X starts there.
+
+Planning begins with a question: what has your team already cleared with X for this product, this market and this type of campaign? When X will not permit the idea, you hear it from us before any creative exists. If authorization is required, the process starts with the X account team and stays with your company.
+
+Your medical, legal and regulatory reviewers keep authority over every claim, every line of risk information and every destination page. We prepare the posts, the targeting plan and any landing page or form for that review. Only the versions your reviewers approve are submitted to X. Any later edit, whether X requests it or your team does, returns to those reviewers before it goes live. We keep a record of what was submitted and what was approved.
+
+Short formats make this harder, not easier. A post on X has very little room, so the review has to settle how risk information and required statements will appear alongside it, whether that is in the post, the card or the page it links to. That decision belongs to your reviewers. Our job is to build creative that leaves room for it from the start rather than trimming it in later.
+
+Our targeting never assumes someone has an illness, and our copy never addresses the reader as a patient. Audiences follow X's rules and your brand's choices. Please do not send us patient information. We do not give legal, medical or regulatory advice. Neither your reviewers nor X can be counted on to approve any given ad.
+
+For the wider program on Meta, X and LinkedIn, including how campaigns move through your review, see our page on paid social for pharmaceutical brands at /pharma-paid-social-agency/.
+
+## Writing posts that fit the X feed
+
+X is fast, blunt and text heavy. Ads that sound like a brochure get skipped. Ads that sound like a sharp person in your field get read.
+
+The posts we write lead with a point of view or a specific problem, not a slogan. They name who the post is for, say one useful thing and give a plain next step. When a founder or a senior person at your company has a voice people already follow, we may build posts around that voice, with their approval on every word.
+
+Posts wear out quickly on X because the same people see them again and again. We plan fresh posts and clips on a steady rhythm and switch off weak ones early, rather than letting a tired post burn budget for a month.
+
+Nothing runs without your sign off. You, or the person you name, approve the posts, the destination and the targeting plan before anything is submitted to X. If a claim needs a source or legal review on your side, we wait.
+
+## Brand safety and where your ads appear
+
+Many advertisers ask the same first question about X: will our ads show up next to something we would hate to be seen with? It is a fair question and it deserves a direct answer.
+
+We set the brand safety and placement controls that X offers before the first ad runs, add keyword and account exclusions for your category and review placement data as the campaigns run. If something looks wrong, we raise it with you and change the settings.
+
+No setting removes every risk, and we will not pretend it does. If your brand cannot accept any exposure on X, that is a good reason not to run there, and we would rather you hear that from us before you spend.
+
+## What we cover in the weekly review
+
+Every week we meet marketing and, ideally, someone from sales. The review covers the whole path from the post to the meeting.
+
+We go through spend, reach and the posts that held attention or fell flat. We also look at what people did after they clicked or opened the form. We look at which keywords and follower groups brought in people who resemble your customers and which brought in noise.
+
+Then we look at the leads themselves. How many were contacted, how fast, how many turned into meetings and what sales thought of them. If your CRM reports pipeline back, we look at opportunities for the period that has ended. Those figures describe that period. They are not a forecast.
+
+Every review ends with a short written list: what we keep, what we pause, what we test next and where budget should shift. You always know what changed and why.
+
+## How a program starts
+
+The first call sets the scope: who you want to reach, the offer you trust, your current tools and who will pick up each new lead.
+
+Bring whatever you have. That might be an existing X ads account, a target account list, a few phrases your buyers use and the name of whoever approves ads. If you have run X before, we look at those campaigns together. For pharma brands, bring what you know about X's rules for your product and an outline of your review process.
+
+Once the scope is agreed, we request access to your X ads account and help with the X Pixel or the Conversion API. We then build the audiences, write the posts, set up the form or page and the follow up and send the full package for your approval. Nothing launches before that.
+
+Most programs launch about three weeks in. The early weeks are about confirming that tracking works, that leads reach the right people and that the first audiences make sense. They are not a verdict on X. A fair test needs enough time to show a pattern, more so when deals take months to close.
+
+If your buyers are talking about your category on X, let us look at it with you. We will cover the audiences, the formats, the tracking and how each lead gets followed up.
+
+## Your account, your spend, your data
+
+Your company owns the X ads account, the pixel, every audience and every post we publish. We work through access you grant and can remove at any time.
+
+X bills the media straight to your account, and that spend sits outside our fee. You can check every dollar of it whenever you like. Our fee covers the work and is agreed once the scope is clear. There is no long-term contract. The work runs month to month.
+
+If we stop working together, everything stays with you: the campaigns, the audiences, the history and the posts. We hand over our notes and a map of the account so whoever comes next can pick up where we left off.
+
+## When X is the right channel and when it is not
+
+X earns a place when your buyers use it. It wastes money when they do not.
+
+Try this before you spend anything. Type the words your customers use for their problem into the X search bar. Recent threads from people who resemble your buyers are a good sign. A feed full of vendors pitching each other is a bad one.
+
+X is a good fit when your category is discussed in public, when you can describe your buyer by what they read and talk about and when someone will follow up each lead the day it arrives. It also fits teams that already run LinkedIn or Meta and want to reach the same buyers during live industry moments.
+
+X is the wrong first move when you need to reach a small set of named accounts by job title, when your buyers barely use X or when the offer takes a long explanation before anyone would act. In those cases LinkedIn is usually the better first channel, with X added later for retargeting. We will tell you which way we would go.
+
+## How X works alongside LinkedIn and Meta
+
+X is rarely the only channel in a B2B plan. Each platform reaches the buyer in a different frame of mind.
+
+LinkedIn reaches people by role and company while they are at work. Meta reaches the same people in their personal feeds and is strong for retargeting. X reaches them inside live conversations about their field. We run campaigns on Meta, LinkedIn and X, and we plan each channel around its own job instead of copying one campaign into three places.
+
+If LinkedIn is part of your plan, our LinkedIn ads program at /linkedin-ads-agency/ covers paid campaigns there. For Facebook and Instagram, read about our Facebook and Meta ads agency at /facebook-ads-agency/ work. When channels run together, we keep the measurement honest so one sale is not counted three times.
+
+Some teams want ads tied straight to fast lead response on Meta and LinkedIn as well. That broader program, ads with follow-up built in at /paid-social-agency/, is described on its own page.
+
+## Comparing X ads agencies
+
+If you are talking to several firms, ask each of them the same questions, us included.
+
+Ask whose account the ads will run in. Ask which keywords and accounts they would use to find your buyer and how they would prove those people are the right ones. Ask who sets up the X Pixel and the Conversion API and which number they will report each week. Ask who writes the posts, how often they change and who contacts a lead once it comes in. For pharma, ask how they have worked inside a brand's review before and what they do when X rejects an approved ad.
+
+A short, specific plan for your market tells you more than a long deck. If a firm cannot say when it would turn the work down, be careful.
+
+If you want to compare B2B X ads agencies at /guides/best-x-ads-agencies-for-b2b/ side by side, we keep a separate buyer guide for that. Read it to sharpen your questions, then come back here when you want to scope a program with Be Leaded.
+
+## Common ways X ad budgets get wasted
+
+The waste we see on X rarely comes from one bad bid. It comes from setup and follow up.
+
+Chasing followers or engagement when the goal is sales conversations is the most common one. Relying on broad interest categories instead of keywords and follower groups is another. So is launching without the pixel, leaving campaigns on default placement settings or running the same three posts for months.
+
+Then there are the quieter leaks. Leads land in an inbox nobody owns. The landing page was built for desktop and breaks on a phone. The ad account sits under an agency login you cannot see. Each of these can sink a program that had good targeting and good creative.
+
+For pharma, the costly mistake is building creative before the platform question is settled. If X will not allow the campaign type in your market, every hour spent on the ads is lost.
+
+## Running X ads in house or with an agency
+
+Some teams should keep X in house. The answer depends on time and skill, not on a rule.
+
+Keep it in house if someone on your team knows X Ads Manager, can write in the voice of the feed, can keep the tracking working and can meet sales every week. On X that person also needs time to refresh posts often, because the feed moves quickly.
+
+Bring in help when no one has that time, when tracking has never been set up properly or when campaigns have run for months without a structure sales trusts. We are also happy to review an in house plan for a team that intends to keep X but would like a second opinion.
+
+## Questions
+
+Short answers for anyone hiring an X ads agency, and on how Be Leaded runs campaigns there.
+
+Q: What does an X ads agency do?
+A: It sets up and runs paid campaigns on X, the platform formerly called Twitter. That covers audiences, posts, formats and tracking with the X Pixel and Conversion API, plus a weekly review of leads with sales. Be Leaded runs it as a done-for-you program inside the X ads account you own.
+
+Q: How do you reach business buyers on X?
+A: X has no job title targeting, so we use keywords from recent posts and searches, people similar to the followers of accounts your buyers follow, conversation topics and your own data, such as uploaded lists and site visitors. We then check who actually converts and cut the groups that bring in the wrong people.
+
+Q: Do you run X ads for pharmaceutical brands?
+A: Yes. We run pharmaceutical brand campaigns, on Meta, X and other platforms. X restricts health and pharmaceutical ads and some cases need prior authorization from X. Your medical, legal and regulatory reviewers approve every post and page, and only approved versions are submitted.
+
+Q: Which X ad formats do you use?
+A: Most programs start with promoted posts using text, images, short video or carousels, plus Lead Gen Ads with a native form when the next step is simple. Follower campaigns and premium trend placements are used only when there is a clear reason for them.
+
+Q: Who owns the X account and who pays for media?
+A: Your company owns the account, along with the pixel, the audiences and the posts. You can remove our access at any time. X bills media straight to your account, outside our fee. We agree the fee for our work on a 30-minute call. There is no long-term contract. The work runs month to month.
+
+Q: Should we send leads to an X form or to a landing page?
+A: A native form on X suits a simple offer and a short path. A landing page you own suits a buyer who needs more context before acting. Many programs use both. Either way, someone has to contact each lead quickly.
+
+Q: How do you track leads from X ads?
+A: We set up the X Pixel on your site and the Conversion API where your stack allows it, tag native form leads with their campaign and connect results to your CRM. The weekly review looks at meetings and opportunities, not engagement rate.
+
+Q: Can X ads run next to LinkedIn and Meta?
+A: Yes. We run campaigns on Meta, LinkedIn and X. Each channel gets its own job and its own creative, and we keep measurement clean so the same result is not counted twice.
+
+## Related
+
+- /guides/best-x-ads-agencies-for-b2b/ (B2B X ads firms compared): A buyer guide for teams still weighing their options, kept apart from this service page.
+- /pharma-paid-social-agency/ (Paid social for pharmaceutical brands): How pharma campaigns on Meta, X and LinkedIn move through your medical, legal and regulatory review.
+- /linkedin-ads-agency/ (LinkedIn ads for B2B): Paid LinkedIn campaigns for teams that need to reach buyers by role and company.
+
+## Sources
+
+Official X pages and X developer documentation behind the platform details above. X changes its products and policies often, so check the current page before relying on a single line.
+
+- X: Advertise on X: https://business.x.com/en/advertising
+- X Help Center: Healthcare and pharmaceutical advertising: https://help.x.com/en/business-and-advertising/healthcare
+- X Ads API docs: Campaign management and targeting: https://github.com/xdevplatform/docs/blob/main/x-ads-api/campaign-management.mdx
+- X Ads API docs: Custom audiences: https://github.com/xdevplatform/docs/blob/main/x-ads-api/audiences.mdx
+- X Ads API docs: Lead generation and native lead forms: https://github.com/xdevplatform/docs/blob/main/x-ads-api/lead-generation.mdx
+- X Ads API docs: Conversion API for web: https://github.com/xdevplatform/docs/blob/main/x-ads-api/measurement/web-conversions.mdx
+
+## Are your buyers on X?
+
+Tell us who you are selling to, what they talk about online and who on your side will take the first call.
+
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=x-ads-agency
+
+---
+
 URL: https://www.beleaded.com/paid-social-agency/
 
 - Home
@@ -3107,6 +3367,159 @@ Thirty minutes with the founder. You'll leave with a clear picture of your marke
 Or email sales@beleaded.com
 
 Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=bookbar&utm_content=newsletter-agency)
+
+---
+
+URL: https://www.beleaded.com/sms-marketing-agency/
+
+- Home
+- Services
+- SMS marketing
+
+# SMS marketing for B2C brands
+
+By Ahmad Khan, Founder. Published and updated December 14, 2026.
+
+This page is for B2C brands that already have a customer list and want to text it. We run SMS for subscribers who have opted in, and the steps below show what is set up before the first text goes out. Email for the same list sits under Newsletters, email and SMS.
+
+## How the SMS program is set up
+
+Five things are in place before a customer gets a text.
+
+Before the first text
+
+### The five checks before a customer gets a text.
+
+- Is the sending number registered for business texting (A2P 10DLC)?
+- Did the form ask for consent in words the person could read?
+- Are STOP and HELP replies handled without anyone stepping in?
+- Are texts sent at reasonable hours, in one thread per customer?
+- No bought or scraped numbers at any time
+
+## What the texting rules ask for, in plain terms
+
+This is general information and not legal advice. Ask counsel to review your consent wording before anything goes out.
+
+### Consent comes first
+
+US law, through the Telephone Consumer Protection Act, calls for prior express written consent before marketing texts are sent by an automated system. In practice, the person entered their number on your form and clearly agreed to marketing texts from your business. A pre-ticked box does not count. A scraped number does not count. A past purchase does not count unless the customer also agreed to texts.
+
+Save the wording the form showed, the time of the submission and the source. When a complaint comes in months later, that record is what answers it.
+
+### Registration before the first send
+
+Mobile carriers expect a business that texts from an ordinary 10-digit number to register the brand and the campaign first. Messages from an unregistered sender get filtered or blocked. The process takes a few days and asks for sample messages and the way people sign up, so it belongs before the first send.
+
+### STOP, HELP and sending hours
+
+A STOP reply must end the messages at once and get a single confirmation. A HELP reply should give the business name and a way to contact it. The first message names the business, and later messages respect the frequency the customer was told at opt-in. Texts go out in reasonable hours for the recipient's time zone.
+
+The step-by-step list is in our SMS compliance guide.
+
+## What a good first text carries
+
+Four things fit in one short message, and the sample at the top of this page shows them.
+
+- 1 A person's name The text comes from a named person at the brand, not from a faceless number.
+- 2 The brand name The customer can tell at a glance who is writing.
+- 3 A reason The text says why it exists and what the customer asked for or agreed to.
+- 4 The opt-out line Reply STOP to opt out appears in the first message.
+
+## Text messages B2C brands send, and when each fits
+
+Every type below goes only to people who opted in. What changes is the reason for the text.
+
+| Message type | What it says | When it fits |
+| Welcome text | Thanks the new subscriber, names the brand and says what to expect and how often. | Right after the person signs up on your form. |
+| New arrival or restock | One short note about a product the customer showed interest in. | When there is real news, not on a fixed weekly slot. |
+| Reminder | The time, the place and a way to reschedule. | Before an appointment, a pickup or a delivery window. |
+| Follow-up | A personal reply to a question or a request for an offer. | The same day the customer asked. |
+| Win-back | A short check-in with an easy way to say yes or stop. | When a customer has gone quiet for a while. |
+
+One conversation per customer is easier to follow than several overlapping campaigns. When a customer replies, a person should read the answer and write back in the same thread. A text that reads like a person following up gets a different reception than a broadcast.
+
+## Questions to ask any SMS marketing agency
+
+Bring these to the first call, whoever you hire.
+
+Before you sign
+
+### Eight questions, in the order they matter.
+
+- Where did every number on the list come from?
+- What did the form say when the person agreed to texts?
+- Is the business number registered for A2P 10DLC before the first send?
+- What happens when someone replies STOP or HELP?
+- Who writes the texts, and who approves them before they go out?
+- Which hours do texts go out, and in whose time zone?
+- Who answers when a customer replies?
+- What gets reported after each send?
+
+## What to look at after each send
+
+Read the same few numbers every time and change one thing before the next send.
+
+Replies show whether the text read like a person. Clicks and bookings show whether the offer was worth acting on. Opt-outs show whether the list, the timing or the frequency is wrong, and a rise in opt-outs after one send is a reason to look at that send before the next. Complaints and carrier filtering show whether the registration and the wording are holding up.
+
+Compare a segment with itself from one send to the next rather than with another brand's figures, because a list built from a loyalty program behaves differently from a list built from a lead form.
+
+## Where texts fit next to email
+
+Texts are short and personal. Email carries the longer story. Most brands with a list need both.
+
+A text suits a time-sensitive nudge to a customer who agreed to hear from you: a back-in-stock note, an appointment reminder or a reply to a question they asked. A newsletter suits the longer story, the new arrival or the useful tip. Welcome and re-engagement flows connect the two, so a new subscriber hears from the brand in a sensible order.
+
+Anyone who has not asked for texts stays off the list. For new prospects, cold email is the route. Newsletters, campaign email and automations for the same list are covered under Newsletters, email and SMS, and designed issues are in the newsletter gallery.
+
+## Questions about SMS marketing
+
+**Is SMS marketing legal?**
+
+Yes, under three conditions: each person gave prior express written consent, the sending number is registered for A2P 10DLC and every opt-out is honored automatically. A business that texts people who never agreed risks TCPA claims, and those are counted message by message. This is general information and not legal advice.
+
+**Is 10DLC registration needed before texting customers?**
+
+Yes, when the texts come from an ordinary 10-digit US number. Carriers will filter or block messages from senders that never registered. Registration goes through The Campaign Registry, usually by way of the texting provider, ahead of the first send.
+
+**Can I text a person who submitted a lead form?**
+
+Only when the form plainly said texts would follow and the person agreed to that. The consent wording belongs on the form, because a link to a privacy policy is not enough on its own.
+
+**What does the one-to-one consent rule say?**
+
+A rule from the FCC that would have made every consent name one specific seller. A court threw it out in January 2025 and the FCC removed it in July 2025, so the older standard of prior express written consent still governs. Consent collected through a form you own, for your own business, was the safe route before the rule and remains so.
+
+**What hours can texts go out?**
+
+Reasonable hours in the time zone of the person receiving the text, and a few states set tighter limits than the federal rules for calls. Our sends go out from 9 AM to 7 PM local time, apart from a conversation the customer began.
+
+**What should the consent language on a form say?**
+
+The form should tell the person, in plain words, that marketing texts from your business are coming and roughly how often. It should add that agreeing is not required to buy, that standard message and data rates may apply and that STOP ends the texts while HELP gets assistance. Counsel should read the wording before it goes live.
+
+**How often should a brand text?**
+
+Tell people how often at opt-in and keep to it. Fewer texts with a clear reason hold a list better than frequent ones, and the right pace depends on the brand and its list.
+
+**What is set up before the first text?**
+
+Registration, consent capture, STOP and HELP handling, sending hours and a list with no purchased or scraped numbers. The five steps are listed near the top of this page.
+
+**Which brands is this page for?**
+
+Consumer brands with a customer list to work, texting people who opted in.
+
+**Can texts and email run together?**
+
+Yes. Email can carry the longer story and a text the short follow-up, as long as the person agreed to each. The email side is described under Newsletters, email and SMS.
+
+## Tell us about your customer list.
+
+A half hour with the founder. Bring the list, the form it came from and what you want the texts to do.
+
+Or email sales@beleaded.com
+
+Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=bookbar&utm_content=sms-marketing-agency)
 
 ---
 
@@ -13912,7 +14325,7 @@ Why we do not sell a lead count: We commit to the work and the reporting, not a 
 
 When an agency is the wrong choice: no clear buyer yet, a deal too small to pay for outbound, inbound from ads (paid social, https://www.beleaded.com/paid-social-agency/), or a need for closers rather than meetings. If you need demand built before anyone is ready to talk, that is demand generation (https://www.beleaded.com/demand-generation-agency/), a separate program.
 
-Lead generation by industry: B2B SaaS, IT services and MSPs, staffing and recruiting, M&A advisors and brokers, professional services, and agencies on white label. The rest of the set is on industries (https://www.beleaded.com/industries/).
+Lead generation by industry: B2B SaaS, IT services and MSPs, staffing and recruiting, M&A advisors and brokers, professional services, and agencies on white label. The rest of the set is on industries (https://www.beleaded.com/industries/). Technology companies have their own page: lead generation for technology companies (https://www.beleaded.com/lead-generation-for-technology-companies/).
 
 Agency, hiring an SDR, or pay per lead: the model table on the page compares a lead generation agency, hiring an SDR, and pay per lead. A retainer, not a fee per lead. Programs start from $2,000 a month, and the call sets the exact figure.
 
@@ -18830,7 +19243,7 @@ On fees, Upgrow publishes a setup fee plus a monthly management fee, and its X a
 
 ## Be Leaded
 
-X is one channel within our paid social on Meta, LinkedIn and X, run for B2B companies. We pick the audience from keywords, the accounts your buyers follow and your own lists, write the posts and set up the form or page each one points to. When a lead arrives, someone on our team contacts that person quickly by email, text or phone and books the call onto your calendar.
+X is one channel within our paid social on Meta, LinkedIn and X, run for B2B companies. We pick the audience from keywords, the accounts your buyers follow and your own lists, write the posts and set up the form or page each one points to. When a lead arrives, someone on our team contacts that person quickly by email, text or phone and books the call onto your calendar. If you want to hire Be Leaded for this work, start on our X ads agency page (/x-ads-agency/).
 
 Programs start from $2,000 a month plus ad spend. Ad spend is paid to X directly and isn't part of our fee. Read our pricing (/pricing/) for what each program covers. Month to month, no long-term contract. Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=body&utm_content=best-x-ads-agencies-for-b2b) to go over your buyers and your X account.
 
