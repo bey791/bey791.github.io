@@ -1387,7 +1387,7 @@ Two kinds of advertiser come to us for X: B2B companies whose buyers talk shop i
 
 On the B2B side, X tends to suit software, fintech, developer tools, security, data and other categories where buyers follow analysts, founders and trade press and argue about the problem in open threads. A founder who posts about a pricing change, an engineer who complains about a tool or a finance lead who shares a regulatory update are all signals X can act on. Those are the moments a well written post can join.
 
-On the pharma side, we run campaigns for pharmaceutical brands on Meta, LinkedIn and X. X has its own rules for health and pharmaceutical advertising, which change by product type and by country, so pharma work on X starts with the policy and the brand's review rather than with targeting. The section on pharma below explains how that works.
+On the pharma side, we run pharmaceutical brand campaigns, on Meta, X and other platforms. X has its own rules for health and pharmaceutical advertising, which change by product type and by country, so pharma work on X starts with the policy and the brand's review rather than with targeting. The section on pharma below explains how that works.
 
 What both groups share is a need for leads that sales can actually use. A pile of likes or a jump in followers does not help a sales team. We plan every campaign around a next step that someone on your side will act on.
 
@@ -1572,7 +1572,7 @@ Q: How do you reach business buyers on X?
 A: X has no job title targeting, so we use keywords from recent posts and searches, people similar to the followers of accounts your buyers follow, conversation topics and your own data, such as uploaded lists and site visitors. We then check who actually converts and cut the groups that bring in the wrong people.
 
 Q: Do you run X ads for pharmaceutical brands?
-A: Yes. We run campaigns for pharmaceutical brands on Meta, LinkedIn and X. X restricts health and pharmaceutical ads and some cases need prior authorization from X. Your medical, legal and regulatory reviewers approve every post and page, and only approved versions are submitted.
+A: Yes. We run pharmaceutical brand campaigns, on Meta, X and other platforms. X restricts health and pharmaceutical ads and some cases need prior authorization from X. Your medical, legal and regulatory reviewers approve every post and page, and only approved versions are submitted.
 
 Q: Which X ad formats do you use?
 A: Most programs start with promoted posts using text, images, short video or carousels, plus Lead Gen Ads with a native form when the next step is simple. Follower campaigns and premium trend placements are used only when there is a clear reason for them.
