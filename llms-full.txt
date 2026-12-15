@@ -13881,6 +13881,184 @@ Or email sales@beleaded.com
 
 ---
 
+# MailerLite vs ConvertKit (Kit): Compare, Then Switch
+URL: https://www.beleaded.com/guides/kit-to-mailerlite/
+Title: MailerLite vs ConvertKit (Kit): Compare, Then Switch
+Meta: MailerLite vs ConvertKit, now called Kit: how to choose between them and how to move subscribers, tags, forms and sequences over. Book a 30 minute call.
+H1: MailerLite vs ConvertKit: how to compare them and move from Kit
+
+Guides
+
+MailerLite vs ConvertKit: how to compare them and move from Kit
+
+By Ahmad Khan (https://www.beleaded.com/about/), Founder. Published and updated December 16, 2026.
+
+Kit is the new name for ConvertKit. If you are weighing MailerLite against it, the real question is rarely which tool is better in general. It is whether your list, your tags and your sequences will work better in MailerLite once they arrive. This guide covers the comparison first, then the switch itself.
+
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=guides-kit-to-mailerlite
+
+Switching to MailerLite? Book a 30-minute call and we'll walk through your move. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mailerlite&utm_content=guides-kit-to-mailerlite)
+
+## MailerLite vs ConvertKit: the short version
+
+Both are email platforms built for people who publish to a list. The choice usually comes down to how you organize subscribers, how much your automations branch and whether you sell through an online store.
+
+- Lean toward MailerLite if you want groups and rule based segments side by side (groups and segments (https://www.mailerlite.com/help/what-is-the-difference-between-groups-and-segments)), a visual workflow editor with conditions and split tests (workflow steps (https://www.mailerlite.com/help/how-to-use-automation-steps)), store triggers for a shop on Shopify or WooCommerce (store integrations (https://www.mailerlite.com/help/how-to-create-an-abandoned-cart-email-automation)) and a public API for your own connections (API docs (https://developers.mailerlite.com/getting-started)).
+
+- Stay with Kit if your current setup already does what you need and nobody on the team has time to rebuild forms and sequences. A move only pays off when the new account is set up properly.
+
+- On plans, check what each one includes on MailerLite's plans page (https://www.mailerlite.com/pricing) and Kit's plans page (https://kit.com/pricing) against your own subscriber count, because plan contents change.
+
+## How to choose between Kit and MailerLite
+
+These are the areas we look at with a creator or small team before recommending a move. The MailerLite side links to its own documentation. For the Kit side, check your current account.
+
+### Organizing subscribers
+
+MailerLite sorts people into groups (it also calls them tags) plus segments that update themselves from rules you set (groups and segments (https://www.mailerlite.com/help/what-is-the-difference-between-groups-and-segments)). Ask whether your Kit tags map cleanly onto that.
+
+### Automation builder
+
+MailerLite workflows combine triggers, delays, conditions, A/B split steps and actions such as webhooks or group moves (automation workflows (https://www.mailerlite.com/help/how-to-create-an-automation-workflow)). List the Kit automations you rely on and check each has an equivalent.
+
+### Selling products
+
+A connected store unlocks e-commerce triggers in MailerLite for carts, checkouts and purchases (e-commerce triggers (https://www.mailerlite.com/help/e-commerce-automation-triggers)). This matters most if you run a shop next to your newsletter.
+
+### Forms and landing pages
+
+MailerLite builds forms under its Forms tab and landing pages under its Sites tab (MailerLite guide for Kit users (https://www.mailerlite.com/help/migrate-from-kit)). Count how many of each you would need to recreate.
+
+### Connecting other tools
+
+MailerLite has a REST API that uses JSON (developer docs (https://developers.mailerlite.com/getting-started)) and connects to other apps through Zapier (Zapier guide (https://www.mailerlite.com/help/how-to-connect-mailerlite-to-other-apps-using-zapier)).
+
+### Time to switch
+
+MailerLite's Kit guide has you carry subscribers over as a file and rebuild the rest, so weigh those hours honestly before you decide.
+
+## What moves from Kit and what you rebuild
+
+MailerLite publishes a dedicated guide for leaving Kit. It breaks the move into four parts: export your subscribers from Kit as a CSV and import them on the Subscribers page, recreate your forms and landing pages, recreate your email templates and rebuild your automated flows (how to migrate from Kit to MailerLite (https://www.mailerlite.com/help/migrate-from-kit)).
+
+In plain terms, your contacts travel as a file. Your forms, designs and sequences are rebuilt in MailerLite, which is also the best chance you will get to drop the ones that stopped earning their keep.
+
+On the Kit side, the export is a bulk action. Kit's help center has you open Subscribers, filter Status to confirmed subscribers, select all, then choose Export from the three dots menu. The download link arrives by email and export links expire after five days, so download it promptly (Kit on exporting subscribers (https://help.kit.com/en/articles/2502489-how-to-export-subscribers-in-kit)). Filter to confirmed subscribers so unconfirmed people are not carried over by accident.
+
+Kit describes Email Sequences as self contained sets of automated emails that a subscriber goes through in order, with each email timed from when the subscriber joined or from the delay after the previous email (Kit on Email Sequences (https://help.kit.com/en/articles/2502629-creating-and-sending-an-email-sequence-in-kit)). That lines up with a MailerLite workflow of Email steps separated by Delay steps, which is why sequences are usually the easiest part of the rebuild.
+
+MailerLite is also clear about who should come along: only people who opted in, leaving behind anyone who unsubscribed, marked your emails as spam or went inactive (MailerLite migration advice (https://www.mailerlite.com/help/migrate-from-kit)). Its import tool backs that up. Addresses already marked unsubscribed, bounced or as a spam complaint in your MailerLite account fail to import, as do banned role addresses such as admin@ (why imports fail (https://www.mailerlite.com/help/how-to-import-subscribers)).
+
+## Turning Kit tags into MailerLite groups
+
+Tags are the heart of most Kit accounts, so this is the step to plan with care. In MailerLite, groups do the job tags did. They hold whoever you put in them and change only when you or an automation moves people. Segments are different: each one follows a rule, such as a signup date or campaign activity. Membership then updates automatically (the difference between groups and segments (https://www.mailerlite.com/help/what-is-the-difference-between-groups-and-segments)).
+
+The import screen helps here. If your file includes a Tags or Groups column, MailerLite lets you choose whether new groups should be created from it, then match them to existing groups or new ones once the import finishes (import settings (https://www.mailerlite.com/help/how-to-import-subscribers)).
+
+Our rule of thumb: tags that someone chose, such as a topic interest, become groups. Tags that describe behavior, such as recent clickers, are often better rebuilt as segments, because MailerLite will keep them current for you.
+
+Custom fields need the same attention. MailerLite fields come in text, number and date types. Deleting a field removes its data from every subscriber profile (custom fields in MailerLite (https://www.mailerlite.com/help/how-to-create-and-use-custom-fields)). Create the fields before the import so every Kit column has somewhere to land.
+
+## Rebuilding Kit sequences and visual automations
+
+A Kit sequence becomes a MailerLite automation. Start with a trigger such as joining a group, then add Email steps with a Delay between each one. Without delays, steps run immediately one after another, so every email would go at once (how MailerLite workflows run (https://www.mailerlite.com/help/how-to-create-an-automation-workflow)).
+
+Branching logic moves into a Condition step, which splits people into two paths based on rules like campaign activity or a field value. Tagging steps from Kit usually become the copy to groups, move to groups or remove from groups actions (MailerLite rules and actions (https://www.mailerlite.com/help/how-to-use-automation-steps)).
+
+The tricky part is readers who are halfway through a sequence on the day you switch. MailerLite lets you add chosen subscribers or a whole group to a workflow by hand and start them at a specific step, skipping the trigger check (manually adding subscribers to a workflow (https://www.mailerlite.com/help/how-to-set-up-automation-triggers)). We note where each reader sits in each Kit sequence, put those readers into matching groups and drop each group in where they left off.
+
+Also watch the import option that controls whether fresh contacts kick off group based automations (import options (https://www.mailerlite.com/help/how-to-import-subscribers)). Leave it off for the bulk move. Otherwise your whole list could receive a welcome email it already got years ago.
+
+## Forms, landing pages and email designs
+
+Rebuild each Kit form in the Forms tab and each landing page under Sites, then swap the embed code on your website so new signups reach MailerLite (forms and landing pages (https://www.mailerlite.com/help/migrate-from-kit)). Remember that new MailerLite forms have double opt-in on by default and every form sends a separate confirmation message (double opt-in settings (https://www.mailerlite.com/help/how-to-use-double-opt-in-when-collecting-subscribers)).
+
+Email designs go into My templates, either from MailerLite's ready layouts or from scratch in the Drag & drop editor (recreating templates (https://www.mailerlite.com/help/migrate-from-kit)). Plain text style letters are common among Kit users. They are easy to keep in MailerLite with a simple template.
+
+## Before the first send from MailerLite
+
+MailerLite asks Kit movers to authenticate their domain before the final steps, which means adding DKIM, SPF and verification records at your DNS host (domain authentication (https://www.mailerlite.com/help/how-to-verify-and-authenticate-your-domain)). A DMARC record sits on top of that as a TXT record (DMARC basics (https://www.mailerlite.com/help/the-basics-of-dmarc)).
+
+Then test. MailerLite suggests previewing forms and landing pages, sending yourself test emails and triggering each automation to confirm it behaves as expected (testing your setup (https://www.mailerlite.com/help/migrate-from-kit)). We add one more check: compare the active subscriber count in Kit against MailerLite and explain every gap before anything goes out.
+
+## A cutover order that readers never notice
+
+- Map tags to groups or segments and create custom fields in MailerLite.
+
+- Authenticate the domain and confirm the records are approved.
+
+- Rebuild forms, landing pages, templates and automations while Kit keeps running.
+
+- Import subscribers with automation triggering switched off.
+
+- Place readers who were mid sequence at the matching step.
+
+- Swap the website forms, send a test issue to your team and then send the first real one.
+
+- Keep Kit read only for a short while in case a detail needs checking.
+
+## Worked example: sorting imported Kit contacts into groups with n8n and an AI step
+
+Kit users often arrive with a free text answer collected at signup and no clean structure to hold it. This build turns those answers into groups during the move. It uses n8n. This is a description of how we work, with no named customer and no outcome.
+
+- Prepare the data. Before importing, create a text custom field for the signup answer so the matching CSV column has somewhere to land (custom fields (https://www.mailerlite.com/help/how-to-create-and-use-custom-fields)). Import the Kit file into one holding group and match columns to fields. Switch off the option that triggers automations linked to a group so nobody gets a welcome email by accident (MailerLite import guide (https://www.mailerlite.com/help/how-to-import-subscribers)). Create the target groups the answers will be sorted into (groups (https://www.mailerlite.com/help/how-to-create-and-use-groups)).
+
+- Choose the trigger. This is a one time job, so the n8n workflow starts by hand after the import has finished. On MailerLite's n8n page you can see the setup: add a MailerLite node, then paste in the API key from your Developer API page. The same page says n8n lets you mix visual nodes with your own code and web requests (MailerLite and n8n (https://www.mailerlite.com/integrations/n8n)).
+
+- Fetch the people. The workflow lists the subscribers in the holding group. The MailerLite MCP server (https://developers.mailerlite.com/mcp/) documents a tool for the same job. The API offers the same read through its group endpoints (groups API (https://developers.mailerlite.com/docs/groups.html)).
+
+- Add the AI step. An HTTP request node sends each signup answer to the AI model with a closed list of group names and one rule: return exactly one name from the list. If none fits, return the word unclear.
+
+- Check the answer in code. A JavaScript function in n8n checks the model's reply against the closed list. Anything that does not match exactly is routed to a group called needs a person. The model never invents a new group.
+
+- Perform the action. The workflow adds each subscriber to the chosen group. We use the add to group call, not the update call, because the update endpoint treats the groups you send as the complete list and removes the rest (subscribers API (https://developers.mailerlite.com/docs/subscribers.html)). The MCP server lists an assign to group tool as well (MailerLite MCP server (https://developers.mailerlite.com/mcp/)).
+
+- Review as a person. Open each new group in MailerLite and read a sample of answers beside the group they landed in. Work through every reader in needs a person by hand. Then compare the holding group's count with the sum of the new groups (MailerLite MCP server (https://developers.mailerlite.com/mcp/) lists a subscriber count tool for this).
+
+- Go live in order. Only after sign off do we put each approved group into the matching Kit replacement automation. MailerLite lets you add a chosen group to a workflow at a specific step and skips the trigger check when you do (automation triggers (https://www.mailerlite.com/help/how-to-set-up-automation-triggers)). Readers who were midway through a Kit sequence can enter at the step where they stopped.
+
+The groups that come out of this are ordinary MailerLite groups, so later segments and automations can use them like any other (groups and segments (https://www.mailerlite.com/help/what-is-the-difference-between-groups-and-segments)).
+
+## Getting help with a Kit to MailerLite move
+
+If the list is small and the sequences are simple, the steps above are enough to do it yourself. When there are many tags, several sequences or a store attached, it is worth handing the move to people who do it often. Our MailerLite agency (https://www.beleaded.com/mailerlite-agency/) handles the mapping, the rebuild and the testing, then keeps your newsletter running after the switch. See the MailerLite services page (https://www.beleaded.com/mailerlite-agency/) for the full scope.
+
+Not sure the move is worth it yet? Talk it through with us before you decide (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=guides-kit-to-mailerlite).
+
+Opening a new account? Join MailerLite (https://www.mailerlite.com/?linkId=lp_170762&sourceId=newsletter-experts&tenantId=mailerlite). Affiliate link: Be Leaded may earn a commission if you sign up.
+
+## Questions about MailerLite vs ConvertKit
+
+Q: Is Kit the same as ConvertKit?
+A: Yes. ConvertKit now goes by Kit, so guides comparing MailerLite vs Kit and MailerLite vs ConvertKit are talking about the same product.
+
+Q: Should a creator choose MailerLite or ConvertKit?
+A: Pick the one whose way of organizing readers matches yours. MailerLite pairs manual groups with automatic segments and adds store triggers for creators who sell products. If Kit already fits and nothing is broken, staying is a fair choice.
+
+Q: How does MailerLite compare to Kit on plans?
+A: Plans change, so compare the current plan details on MailerLite's plans page (https://www.mailerlite.com/pricing) and Kit's plans page (https://kit.com/pricing) with your own subscriber count.
+
+Q: Do my Kit tags come over to MailerLite?
+A: They can arrive as groups. If your CSV has a Tags column, the import lets you create groups from it. See how to import subscribers (https://www.mailerlite.com/help/how-to-import-subscribers).
+
+Q: Will my Kit sequences transfer automatically?
+A: They are rebuilt as MailerLite automations, either from scratch or from its templates. See MailerLite guide for Kit users (https://www.mailerlite.com/help/migrate-from-kit).
+
+Q: What is the first step?
+A: Grab half an hour on our calendar (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=guides-kit-to-mailerlite). Bring a rough count of your tags and sequences and we will tell you plainly how we would run the move.
+
+## Tell us who you want to meet.
+
+Thirty minutes with the founder. You'll leave with a clear picture of your market, what a campaign would look like and what it would cost.
+
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=guides-kit-to-mailerlite
+
+Or email sales@beleaded.com
+
+Month to month, no long-term contract.
+
+---
+
 URL: https://www.beleaded.com/guides/belkins-alternatives/
 
 - Home (https://www.beleaded.com/)
