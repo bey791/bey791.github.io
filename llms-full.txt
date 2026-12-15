@@ -3369,7 +3369,7 @@ Yes. We write every issue, or edit what your team provides. You approve each one
 
 **Which email platform do you use?**
 
-Most of our programs run on MailerLite. If you're on another platform, tell us which one and we'll say plainly whether we can run it there or move your list over.
+We build and run newsletters and AI automations inside MailerLite. If you're on another platform, tell us which one and we'll say plainly whether we can run it there or move your list over.
 
 **Is SMS marketing legal?**
 
@@ -10992,7 +10992,7 @@ One useful idea, written like a note from a person, with one clear next step. Ad
 
 **Which platform should I use?**
 
-Most of our programs run on MailerLite. Any major platform works if it supports authentication, one-click unsubscribe and segmentation. The list and the writing matter more than the tool.
+We build and run newsletters and AI automations inside MailerLite. Any major platform works if it supports authentication, one-click unsubscribe and segmentation. The list and the writing matter more than the tool.
 
 ## Sources
 
