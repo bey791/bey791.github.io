@@ -12653,9 +12653,9 @@ By Ahmad Khan (https://www.beleaded.com/about/), Founder. Published and updated 
 
 MailerLite vs Mailchimp comes down to scope. Mailchimp builds marketing flows across email and SMS with deep Shopify ties and a wide set of segmentation tools, while MailerLite keeps email, forms, landing pages and automations in a simpler account with a direct Mailchimp import tool. If your program is mostly newsletters plus a handful of flows, MailerLite is usually the easier home. If you lean on SMS or advanced behavioral segments, check carefully before you move, because MailerLite cannot import those segments.
 
-Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=mailchimp-to-mailerlite
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=guides-mailchimp-to-mailerlite
 
-Switching to MailerLite? Book a 30-minute call and we'll walk through your move. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mailerlite&utm_content=mailchimp-to-mailerlite)
+Switching to MailerLite? Book a 30-minute call and we'll walk through your move. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mailerlite&utm_content=guides-mailchimp-to-mailerlite)
 
 ## The short answer
 
@@ -12819,7 +12819,7 @@ Plan your timeline around this list rather than around the subscriber import, wh
 
 ## Want the move handled?
 
-We take Mailchimp accounts into MailerLite and rebuild the parts that do not import. See our MailerLite agency page (https://www.beleaded.com/mailerlite-agency/) for the scope, or set up a 30 minute call about your Mailchimp move (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=mailchimp-to-mailerlite).
+We take Mailchimp accounts into MailerLite and rebuild the parts that do not import. See our MailerLite agency page (https://www.beleaded.com/mailerlite-agency/) for the scope, or set up a 30 minute call about your Mailchimp move (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=guides-mailchimp-to-mailerlite).
 
 Ready to open an account? Get started with MailerLite (https://www.mailerlite.com/?linkId=lp_170762&sourceId=newsletter-experts&tenantId=mailerlite). Affiliate link: Be Leaded may earn a commission if you sign up.
 
@@ -12877,7 +12877,7 @@ A: Yes. Moving lists from Mailchimp and rebuilding forms, templates and flows is
 
 Send us a rough list of your audiences, tags and flows. We will tell you what moves cleanly into MailerLite, what has to be rebuilt and how we would sequence the switch.
 
-Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=mailchimp-to-mailerlite
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=guides-mailchimp-to-mailerlite
 
 Or email sales@beleaded.com
 
