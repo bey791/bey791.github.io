@@ -14081,7 +14081,7 @@ See Sopro alternatives (https://www.beleaded.com/guides/sopro-alternatives/). Se
 # MailerLite Review for Ecommerce: Real Strengths and Limits
 URL: https://www.beleaded.com/guides/mailerlite-review-ecommerce/
 Title: MailerLite Review for Ecommerce: Real Strengths and Limits
-Meta: An honest MailerLite review for ecommerce brands: store integrations, abandoned cart and purchase automations, AI tools and the limits in MailerLite's own docs.
+Meta: An honest MailerLite review for ecommerce brands: store integrations, abandoned cart and purchase automations, AI tools and the limits in MailerLite's docs.
 H1: MailerLite review for ecommerce: real strengths and real limits
 
 Guide
