@@ -152,7 +152,7 @@ Be Leaded offers MailerLite setup, migration to MailerLite, newsletters in Maile
 - Clutch profile: https://clutch.co/profile/be-leaded
 - Company LinkedIn: https://www.linkedin.com/company/beleaded
 - Founded: 2023
-- Employees: 11 to 50
+- Employees: 2 to 9
 - Headquarters: Be Leaded Group LLC, 30 N Gould St #69992, Sheridan, WY 82801, USA
 
 ## Services
