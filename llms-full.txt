@@ -24129,3 +24129,17 @@ Here is the direct answer: most stores do not need more emails. They need five a
 Sections: Why flows matter more than campaigns; The five flows every store needs; Campaigns and newsletter design; Where SMS fits, and where it does not; Email deliverability basics; How to audit your current team in one afternoon; What to ask an agency before you hire them; How Be Leaded runs ecommerce email and SMS; Want a second opinion on your flows?
 
 Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=ecommerce-email-sms-marketing
+
+---
+
+URL: https://www.beleaded.com/ai-appointment-booking-agent-medical-practices/
+
+# AI appointment booking agent for medical practices
+
+It is Monday morning. The phones started ringing before the doors opened, two people are at the window, and a patient who wanted to book a physical is listening to hold music. By the time someone picks up, they have hung up and called the practice down the road.
+
+An AI appointment booking agent answers every call, day or night, books and reschedules under your rules, sends reminders, and hands anything clinical or urgent to a person. It does not replace your front desk. It takes the repetitive calls off their plate so no patient goes to voicemail. This guide covers what a good agent does, how to judge one, what to ask about patient data, and how we build and run them.
+
+Sections: What a good booking agent actually does; What to ask any vendor about patient data; How to judge an agent before you sign; A simple plan you can use even without us; How Be Leaded builds and manages your booking agent
+
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=ai-appointment-booking-agent-medical-practices
