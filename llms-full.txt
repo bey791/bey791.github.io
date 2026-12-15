@@ -16675,9 +16675,9 @@ By Ahmad Khan (https://www.beleaded.com/about/), Founder. Published and updated 
 
 A MailerLite automation is a workflow that starts when a subscriber meets a trigger like being added to a group or submitting a form, and then moves them through steps you set: emails, delays, conditions, split tests and actions. To build one, open Automations, create a workflow, pick a trigger, add steps and activate it. AI automations go a level further by connecting MailerLite to outside tools through the MailerLite MCP server, the REST API and webhooks, or through n8n, Make and Zapier.
 
-Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=mailerlite-ai-automations
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=guides-mailerlite-ai-automations
 
-Switching to MailerLite? Book a 30-minute call and we'll walk through your move. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mailerlite&utm_content=mailerlite-ai-automations)
+Switching to MailerLite? Book a 30-minute call and we'll walk through your move. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mailerlite&utm_content=guides-mailerlite-ai-automations)
 
 ## How a MailerLite automation works
 
@@ -16814,7 +16814,7 @@ The Free plan caps how many automations can be active at the same time, and send
 
 ## Getting it built
 
-If you would rather hand this off, our MailerLite agency page (https://www.beleaded.com/mailerlite-agency/) explains how we set up automations and AI automations, or you can pick a 30 minute slot to map your workflows (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=mailerlite-ai-automations).
+If you would rather hand this off, our MailerLite agency page (https://www.beleaded.com/mailerlite-agency/) explains how we set up automations and AI automations, or you can pick a 30 minute slot to map your workflows (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=guides-mailerlite-ai-automations).
 
 No account yet? Sign up for MailerLite (https://www.mailerlite.com/?linkId=lp_170762&sourceId=newsletter-experts&tenantId=mailerlite). Affiliate link: Be Leaded may earn a commission if you sign up.
 
@@ -16865,7 +16865,7 @@ A: Yes. That is part of our MailerLite work, and every email that reaches subscr
 
 Tell us what should happen after someone signs up, buys or goes quiet. We will map the workflow, the AI pieces and the approvals before anything goes live.
 
-Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=mailerlite-ai-automations
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=guides-mailerlite-ai-automations
 
 Or email sales@beleaded.com
 
