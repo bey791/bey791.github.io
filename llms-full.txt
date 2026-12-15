@@ -24143,3 +24143,17 @@ An AI appointment booking agent answers every call, day or night, books and resc
 Sections: What a good booking agent actually does; What to ask any vendor about patient data; How to judge an agent before you sign; A simple plan you can use even without us; How Be Leaded builds and manages your booking agent
 
 Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=ai-appointment-booking-agent-medical-practices
+
+---
+
+URL: https://www.beleaded.com/ai-voice-agent-restaurants/
+
+# AI voice agent for restaurants: never miss a reservation or takeout call again
+
+It is 7:30 on a Friday. Every table is full, the host is walking a party of six to the back, and the phone has rung four times. Each of those calls was someone who wanted to give you money: a booking for Saturday, a takeout order, a question about the patio. They did not leave a voicemail. They called somewhere else.
+
+An AI voice agent for restaurants picks up every call, books tables under your rules, takes takeout orders, answers menu and hours questions, and passes anything unusual to your staff. Your host stays with the guests in the room. Here is what a good one does, how to test one, and how we set it up and run it for you.
+
+Sections: The calls a restaurant gets, and what the agent should do with each; How to test an agent before you pay for it; What to ask whoever builds it; How Be Leaded sets it up and runs it; Stop losing the Friday night calls
+
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=ai-voice-agent-restaurants
