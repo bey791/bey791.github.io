@@ -24433,3 +24433,73 @@ Here is the direct answer: most stores do not need more emails. They need five a
 Sections: Why flows matter more than campaigns; The five flows every store needs; Campaigns and newsletter design; Where SMS fits, and where it does not; Email deliverability basics; How to audit your current team in one afternoon; What to ask an agency before you hire them; How Be Leaded runs ecommerce email and SMS; Want a second opinion on your flows?
 
 Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=ecommerce-email-sms-marketing
+
+---
+
+URL: https://www.beleaded.com/custom-ai-agent-development/
+
+# Custom AI agent development: build one that actually does a job
+
+Everyone is telling you to "add AI." You have seen the demos. But when you try to picture an AI agent in your own business, it gets fuzzy fast. What would it do on a Tuesday? Who checks its work? What happens when it gets something wrong?
+
+The direct answer: a useful AI agent has one clear job, clear rules, access to the right information, and a person it hands off to. Voice receptionists that book appointments, chat agents that answer support questions, sales agents that qualify leads, and internal agents that sort and route work are all practical today. This guide shows how to pick the job, scope it, judge a builder, and keep it working after launch.
+
+Sections: The four kinds of agents most businesses need; How to scope an agent in one page; What it takes, in effort; What to ask any builder; How Be Leaded builds and manages custom AI agents
+
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=custom-ai-agent-development
+
+---
+
+URL: https://www.beleaded.com/ai-automation-agency/
+
+# AI automation for businesses: get your team out of copy and paste
+
+Your best people spend their afternoons doing work a computer should do. Copying leads from a form into the CRM. Chasing quotes that went quiet. Building the same Monday report by hand. Sorting a shared inbox to find the one message that matters. None of it is hard. All of it is slow, and when it slips, money slips with it.
+
+The direct answer: AI automation takes repetitive, rule based work, like follow ups, data entry, reporting, inbox and lead triage, CRM updates and content operations, and runs it automatically, with a person checking the exceptions. This guide shows how to find what to automate, the common automations that pay off, what to ask a builder, and how we do it.
+
+Sections: Find what to automate in a week; Common automations that pay off; What to ask whoever builds it; How Be Leaded builds and runs AI automation
+
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=ai-automation-agency
+
+---
+
+URL: https://www.beleaded.com/ecommerce-ad-creatives-agency/
+
+# Ad creatives and ads management for ecommerce brands
+
+Your ads worked last spring. Same product, same budget, and now every sale costs more and nobody can tell you why. Your agency keeps saying the algorithm is learning. You keep paying for it.
+
+The direct answer: most ecommerce ad accounts that stall are not missing a magic setting. They are running the same few tired creatives, their tracking is leaking, or nobody is testing new ideas in a disciplined way. Fix those three and the account usually tells you what to do next. This guide shows how to check your own account, what a real creative testing system looks like, what to ask an agency, and how we run it.
+
+Sections: Check your account in 30 minutes; What a creative testing system looks like; What to ask an ads agency before you hire them; How Be Leaded runs ad creatives and ads management; Want a second pair of eyes on your ad account?
+
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=ecommerce-ad-creatives-agency
+
+---
+
+URL: https://www.beleaded.com/ecommerce-newsletter-agency/
+
+# Newsletter design plus marketing for ecommerce brands
+
+Your newsletter goes out every Thursday. It looks nice. It has a hero image, three products and a discount code. And every week a few more people unsubscribe, the clicks shrink, and the email that used to bring in a good day of orders now barely moves the needle.
+
+The direct answer: a newsletter that sells is one people want to open. That means a real reason to read it, a design that works on a phone, and a list that is cared for. This guide shows what good looks like, a simple way to plan issues, how to design them, how to keep landing in the inbox even at very large volume, and how we run it if you would rather hand it off.
+
+Sections: What good looks like; Plan a month of issues in one hour; Design that works on a phone; Staying in the inbox, especially at volume; How to measure it; How Be Leaded runs newsletter design and marketing; Want a newsletter people actually open?
+
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=ecommerce-newsletter-agency
+
+---
+
+URL: https://www.beleaded.com/marketing-workflows/
+
+# Any marketing workflow, built in the tools you already use
+
+You already pay for the tools. Klaviyo or Mailchimp for email, Attentive or Postscript for texts, HubSpot or GoHighLevel for leads, Shopify for the store, maybe Zapier or Make holding it all together. The problem is not the tools. It is that nobody has the time to set them up properly, so half the features sit unused and data falls through the gaps.
+
+The direct answer: we take on any marketing work and build any marketing workflow inside your existing stack. You keep your accounts and your data. We do the setup, the writing, the building and the running.
+
+Sections: What people ask us to build; Before you hire anyone, check your stack; What to ask an agency that will work in your tools; How Be Leaded works
+
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=marketing-workflows
