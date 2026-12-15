@@ -16661,6 +16661,218 @@ Or emailsales@beleaded.com (mailto:sales@beleaded.com)Copy
 
 ---
 
+# MailerLite Automation Guide: Workflows, AI, MCP and API
+URL: https://www.beleaded.com/guides/mailerlite-ai-automations/
+Title: MailerLite Automation Guide: Workflows, AI, MCP and API
+Meta: How MailerLite automation works: triggers, steps and templates, plus AI automations through the MCP server, API, webhooks, n8n, Make and Zapier.
+H1: MailerLite automation: how to build workflows and AI automations
+
+Guide
+
+MailerLite automation: how to build workflows and AI automations
+
+By Ahmad Khan (https://www.beleaded.com/about/), Founder. Published and updated December 16, 2026.
+
+A MailerLite automation is a workflow that starts when a subscriber meets a trigger like being added to a group or submitting a form, and then moves them through steps you set: emails, delays, conditions, split tests and actions. To build one, open Automations, create a workflow, pick a trigger, add steps and activate it. AI automations go a level further by connecting MailerLite to outside tools through the MailerLite MCP server, the REST API and webhooks, or through n8n, Make and Zapier.
+
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=mailerlite-ai-automations
+
+Switching to MailerLite? Book a 30-minute call and we'll walk through your move. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mailerlite&utm_content=mailerlite-ai-automations)
+
+## How a MailerLite automation works
+
+Every workflow begins with a trigger. The moment a subscriber meets it, they start the sequence, and MailerLite processes each step in order until the workflow ends. Two details catch most beginners. Steps run back to back with no pause, so two emails without a delay between them arrive together. And a step cannot run if the one before it failed, which is why the automation activity tab is worth checking after launch (MailerLite workflow guide (https://www.mailerlite.com/help/how-to-create-an-automation-workflow)).
+
+Inside the editor, steps come in two kinds. Rules decide how people move through the workflow, and actions decide what happens to them along the way (MailerLite automation steps (https://www.mailerlite.com/help/how-to-use-automation-steps)). MailerLite's automation page describes the builder as something a non specialist can run without help, with triggers aimed at welcome emails, lead magnets, date based messages and post purchase care (MailerLite automation builder (https://www.mailerlite.com/features/automation)).
+
+Be Leaded writes newsletters in MailerLite and wires AI automations into it, so what follows is the method we use when we set workflows up.
+
+## Choosing the right trigger
+
+MailerLite's standard automation triggers and a typical use for each.
+
+|Trigger |Fires when |Typical use |
+|Joins a group |Someone is added to a group you pick |Welcome series, lead magnet delivery |
+|Completes a form |Someone submits a MailerLite form |Follow up tied to one specific signup |
+|Clicks a link |Someone clicks a chosen link in a campaign |Interest based follow up |
+|Updated field |A subscriber field changes |Stage changes synced from a CRM |
+|Event anniversary |A saved date comes around again |Birthdays, renewals, sign up dates |
+|Exact date |A fixed calendar date arrives |Launches and webinars |
+|Joins a segment |Someone starts matching a segment |Re engagement and lifecycle moves |
+
+Those seven are the defaults listed in MailerLite's trigger guide. The guide also covers a setting that lets people re enter a workflow when they rejoin its group, limited to once every 24 hours. It warns that a form trigger only fires if the workflow is already active when the form is submitted (automation triggers (https://www.mailerlite.com/help/how-to-set-up-automation-triggers)). Stores that connect Shopify, WooCommerce or another supported platform get extra purchase and cart triggers on top (e-commerce triggers (https://www.mailerlite.com/help/e-commerce-automation-triggers)).
+
+On the Power plan, one workflow can have up to three triggers. They do not combine; each is a separate door into the same sequence, so an exclusion has to be set on every trigger that supports one (multiple triggers (https://www.mailerlite.com/help/how-use-multiple-automation-triggers)).
+
+## The steps you build with
+
+### Delay
+
+A delay holds people for a set number of minutes, hours, weeks or months, or until a time of day, a day of the week, a day of the month, a calendar date or a date stored in their profile. If someone lands on a date based delay after that date has passed, you choose whether they stop, skip ahead or jump to another step (MailerLite automation steps (https://www.mailerlite.com/help/how-to-use-automation-steps)).
+
+### Condition
+
+A condition splits the path in two using up to five rules, matched on all or any of them. Rules can look at campaign activity, activity inside the same workflow, custom field values, group membership or segment membership. Conditions are checked the instant someone arrives, so put a delay before any condition that depends on whether they opened or clicked the previous email.
+
+### A/B split
+
+On the Comfort and Power plans, a split step can test up to three versions of an email or a delay inside the workflow.
+
+### Actions
+
+Besides sending an email, actions can call a webhook, email an internal notification, jump to another step, change a custom field, copy or move people between groups, remove them from groups or unsubscribe them. The webhook action takes a URL and the secret key shown in the webhook settings on the Integrations page.
+
+### Templates
+
+If a blank canvas slows you down, the template library offers predesigned workflows you can filter by goal, preview and then finish by choosing the group, the fields and the email designs (automation templates (https://www.mailerlite.com/help/how-to-use-automation-templates)).
+
+## Building your first workflow, start to finish
+
+- Decide the single job the workflow does and the group, form or field that starts it.
+- On the Automations page, click Create workflow, drag the trigger in and save it.
+- Add the first email, then a delay, then the next email. Never stack two emails without a delay.
+- Add a condition after a delay if later emails should depend on opens, clicks or a field.
+- Use actions to tag outcomes: move finishers to a group or update a field your CRM reads.
+- Send test emails, run a test subscriber through the path and watch the activity tab.
+- Activate, then check the Drafts tab for any workflow that broke because a group or form it used was deleted (MailerLite workflow guide (https://www.mailerlite.com/help/how-to-create-an-automation-workflow)).
+
+## Where AI fits in MailerLite automation
+
+AI shows up in two places. The first is inside the app, where HeyLite Intelligence offers a writing assistant in the editors, a subject line generator and smart sending, with availability that depends on your plan (HeyLite Intelligence overview (https://www.mailerlite.com/help/heylite-intelligence-toolkit-overview)). These help you write the emails inside a workflow faster. They do not decide who gets what.
+
+The second place is outside the app, where AI tools and automation platforms talk to MailerLite. That is what most people mean by AI automations, and MailerLite offers five ways in.
+
+### 1. The MailerLite MCP server
+
+MCP, the Model Context Protocol, is a standard way for AI assistants to use outside systems. MailerLite runs a remote MCP server that any compatible app can connect to with a single address and a login (MailerLite MCP server (https://developers.mailerlite.com/mcp/)). Its automation tools go well beyond reading data. They include a guided conversational build, a tool that turns a written plan into a complete workflow with triggers, emails, delays, conditions, splits and actions, a dry run that lists the steps in order with warnings and sends nothing plus a test send tool. Built workflows arrive as drafts that stay off until someone switches them on.
+
+That draft default is the right one. We treat anything an AI tool builds as a first pass: a person reads every email, checks every condition and runs a test contact through before the workflow goes live.
+
+### 2. The REST API
+
+The API takes and returns JSON at a single base address, and requests authenticate with a bearer token generated under Integrations. MailerLite shows each token only once, so store it right away. A token also stops working if the user who created it leaves the account (API getting started (https://developers.mailerlite.com/getting-started)). The API is the route for a script or backend job, for example a nightly sync that writes CRM stages into a field which then fires an Updated field trigger.
+
+### 3. Webhooks
+
+Webhooks push events out of MailerLite the moment they happen, so your other systems do not have to keep asking. Events include new and updated subscribers, unsubscribes, bounces, spam reports, group changes, automation starts and finishes and campaign sends, opens and clicks. Your endpoint has to answer with a 2XX code inside three seconds or the delivery counts as failed. Webhooks only fire for active accounts (MailerLite webhooks (https://developers.mailerlite.com/api/webhooks)).
+
+### 4. n8n and Make
+
+MailerLite's n8n listing describes workflows that start from subscriber activity in MailerLite and can mix no code nodes with JavaScript, branching logic and custom HTTP calls, connected with your API key (MailerLite n8n listing (https://www.mailerlite.com/integrations/n8n)). Make is described as a visual builder that moves data between MailerLite and thousands of other apps, set up as a scenario you test and then schedule (MailerLite Make listing (https://www.mailerlite.com/integrations/make)). Both suit teams that want an AI step, such as classifying a form answer, in the middle of a flow without writing a full app.
+
+### 5. Zapier
+
+Zapier links apps through Zaps. A Zap opens with an event in one app, then runs steps in others, and MailerLite can play either role (MailerLite Zapier guide (https://www.mailerlite.com/help/how-to-connect-mailerlite-to-other-apps-using-zapier)). It is the quickest route when the other app already lives in Zapier.
+
+## Which connection to use
+
+Pick the lightest option that does the job. Each one adds something your team has to look after.
+
+- Zapier when both apps already have Zapier support and the logic is a straight line from one event to one result.
+- Make or n8n when the flow branches, loops over records or needs an AI step in the middle. n8n also suits teams that want to write a little JavaScript.
+- Webhooks plus your own endpoint when another system must react to MailerLite events right away.
+- The API when a backend job or your own product needs to create subscribers, update fields or manage groups at scale.
+- The MCP server when a person wants to ask an AI assistant questions about the account, draft a workflow or pull automation numbers without opening dashboards.
+
+You do not need all five. One sensible pairing is Make for day to day data movement and the MCP server for reporting and first drafts.
+
+## Worked example: how we build a lead magnet workflow with the MCP server
+
+Here is the build process we use, start to finish. It names no brand and makes no promise about results. Every tool mentioned is listed in MailerLite's MCP or help documentation.
+
+- Trigger. A MailerLite signup form offers a downloadable checklist. The workflow will start on Completes a form for that form, so it only runs for people who asked for the checklist (automation triggers (https://www.mailerlite.com/help/how-to-set-up-automation-triggers)).
+- Fields. The form asks for a job role. Through the MCP server, the assistant lists the account's custom fields and creates a text field for role if one does not exist yet; field creation and listing are both in the server's tool list (MailerLite MCP server (https://developers.mailerlite.com/mcp/)).
+- AI step. We write a plain language plan: the trigger, a delivery email, a two day delay, a condition on the role field and a different second email for each branch. The assistant turns it into a workflow with the build tool, which saves the result as a draft that stays switched off.
+- Action. The plan ends with an action that copies everyone who finishes into a group for engaged readers, so later campaigns can target them (automation steps (https://www.mailerlite.com/help/how-to-use-automation-steps)).
+- Review. The assistant runs the dry run tool, which lists each step in order with warnings and sends nothing. A person then rewrites every email, sends tests with the test tool, reads them in a real inbox and switches the workflow on by hand.
+- After launch. Once a week the assistant pulls sends, opens, clicks and unsubscribes for the workflow and each of its emails, and a person decides whether anything changes.
+
+The AI does the assembly and the reporting. People decide the wording, the logic and the moment it goes live.
+
+## Five AI automation patterns that hold up
+
+These are patterns, not promises. Each one uses only the features described above.
+
+- CRM stage to email. An API job or Make scenario writes a deal stage into a custom field, and an Updated field trigger starts the matching sequence.
+- Form answer sorting. A new subscriber fires a webhook to n8n, an AI step reads their free text answer and the API places them in the right group, which starts the right welcome path.
+- Unsubscribe and bounce cleanup. Webhooks for unsubscribes and bounces update your CRM so sales stops emailing people who opted out.
+- Weekly workflow report. An AI assistant connected through MCP pulls sends, opens, clicks and unsubscribes for each automation and writes a short summary for the team.
+- Draft first, approve second. An AI assistant drafts a new nurture workflow through MCP, a dry run lists its steps and a person edits, tests and activates it.
+
+## Mistakes that break automations
+
+- Back to back emails without a delay step, so both land at once.
+- A condition on opens or clicks placed right after an email, before anyone has had time to act.
+- Deleting a group or form a live workflow depends on, which pushes it into Drafts.
+- Exclusions set on one trigger of a multi trigger workflow but not the others.
+- A webhook endpoint that does slow work before replying and times out.
+- Letting an AI tool switch a workflow on without a person testing it first.
+
+## Limits worth knowing
+
+The Free plan caps how many automations can be active at the same time, and sending pauses if the account passes its subscriber or monthly email cap (Free plan FAQ (https://www.mailerlite.com/help/free-plan-update-faq)). Multiple triggers need the Power plan, A/B split steps need Comfort or Power and several AI tools are paid features. The MCP server is available on every plan, though the AI tool you connect may need its own paid plan (HeyLite Intelligence overview (https://www.mailerlite.com/help/heylite-intelligence-toolkit-overview)).
+
+## Getting it built
+
+If you would rather hand this off, our MailerLite agency page (https://www.beleaded.com/mailerlite-agency/) explains how we set up automations and AI automations, or you can pick a 30 minute slot to map your workflows (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=mailerlite-ai-automations).
+
+No account yet? Sign up for MailerLite (https://www.mailerlite.com/?linkId=lp_170762&sourceId=newsletter-experts&tenantId=mailerlite). Affiliate link: Be Leaded may earn a commission if you sign up.
+
+## Sources
+
+Each source is a MailerLite help, developer or integration page, read on December 16, 2026. Check the live page before building, since features change.
+
+- MailerLite, creating an automation workflow (https://www.mailerlite.com/help/how-to-create-an-automation-workflow)
+- MailerLite, automation triggers (https://www.mailerlite.com/help/how-to-set-up-automation-triggers)
+- MailerLite, automation steps (https://www.mailerlite.com/help/how-to-use-automation-steps)
+- MailerLite, multiple triggers (https://www.mailerlite.com/help/how-use-multiple-automation-triggers)
+- MailerLite, automation templates (https://www.mailerlite.com/help/how-to-use-automation-templates)
+- MailerLite, e-commerce triggers (https://www.mailerlite.com/help/e-commerce-automation-triggers)
+- MailerLite, automation builder (https://www.mailerlite.com/features/automation)
+- MailerLite, MCP server (https://developers.mailerlite.com/mcp/)
+- MailerLite, HeyLite Intelligence (https://www.mailerlite.com/help/heylite-intelligence-toolkit-overview)
+- MailerLite, API getting started (https://developers.mailerlite.com/getting-started)
+- MailerLite, webhooks (https://developers.mailerlite.com/api/webhooks)
+- MailerLite, n8n (https://www.mailerlite.com/integrations/n8n)
+- MailerLite, Make (https://www.mailerlite.com/integrations/make)
+- MailerLite, Zapier (https://www.mailerlite.com/help/how-to-connect-mailerlite-to-other-apps-using-zapier)
+- MailerLite, Free plan FAQ (https://www.mailerlite.com/help/free-plan-update-faq)
+
+## Frequently asked questions
+
+Q: How do I create an automation in MailerLite?
+A: Open the Automations page, click Create workflow, drag a trigger into the editor and save it. Then add steps under the trigger with the plus icon, design each email and activate the workflow (MailerLite workflow guide (https://www.mailerlite.com/help/how-to-create-an-automation-workflow)).
+
+Q: What triggers does MailerLite automation support?
+A: Seven standard triggers cover groups, forms, link clicks, field updates, anniversaries, exact dates and segments. Connected stores add six e-commerce triggers (automation triggers (https://www.mailerlite.com/help/how-to-set-up-automation-triggers), e-commerce triggers (https://www.mailerlite.com/help/e-commerce-automation-triggers)).
+
+Q: Does MailerLite have AI automation?
+A: MailerLite has AI writing and subject line tools inside the app and an MCP server that lets AI tools build and manage automations from a plan. Its API, webhooks and integrations with n8n, Make and Zapier connect workflows to other systems.
+
+Q: Can AI build a MailerLite workflow for me?
+A: Through the MCP server, yes. Its build_automation tool creates a whole workflow from a plan as a draft that stays switched off, so a person can review and test it before turning it on (MailerLite MCP server (https://developers.mailerlite.com/mcp/)).
+
+Q: Are MailerLite automations available on the Free plan?
+A: Yes, with a cap on how many automations can be active at once. Multiple triggers in one workflow and A/B split steps need a paid plan (Free plan FAQ (https://www.mailerlite.com/help/free-plan-update-faq), automation steps (https://www.mailerlite.com/help/how-to-use-automation-steps)).
+
+Q: Why did all my automation emails send at once?
+A: MailerLite processes steps one after another without waiting. If two emails follow each other without a delay step in the middle, subscribers receive both together (MailerLite workflow guide (https://www.mailerlite.com/help/how-to-create-an-automation-workflow)).
+
+Q: Can you build MailerLite AI automations for us?
+A: Yes. That is part of our MailerLite work, and every email that reaches subscribers gets a person's sign off first. Details are on our MailerLite agency page (https://www.beleaded.com/mailerlite-agency/).
+
+## Want your MailerLite automations built and tested?
+
+Tell us what should happen after someone signs up, buys or goes quiet. We will map the workflow, the AI pieces and the approvals before anything goes live.
+
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=mailerlite-ai-automations
+
+Or email sales@beleaded.com
+
+Month to month, no long-term contract.
+
+---
+
 URL: https://www.beleaded.com/guides/memoryblue-alternatives/
 
 - Home (https://www.beleaded.com/)
