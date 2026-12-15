@@ -17379,6 +17379,188 @@ Thirty minutes with the founder. You will leave knowing which accounts are reali
 
 ---
 
+# MailerLite Templates: Automation and Email Templates Guide
+URL: https://www.beleaded.com/guides/mailerlite-automation-templates/
+Title: MailerLite Templates: Automation and Email Templates Guide
+Meta: How MailerLite templates work for automations and emails, which workflows to build first and the setup mistakes to skip. Book a 30 minute call.
+H1: MailerLite templates: which automation and email templates to use first
+
+Guides
+
+MailerLite templates: which automation and email templates to use first
+
+By Ahmad Khan (https://www.beleaded.com/about/), Founder. Published and updated December 16, 2026.
+
+MailerLite gives you two kinds of templates. Automation templates hand you a ready workflow. Email templates hand you a ready design. This guide covers how each one works inside the account, which workflows earn their place first and where teams moving from another platform tend to trip.
+
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=mailerlite-automation-templates
+
+Switching to MailerLite? Book a 30-minute call and we'll walk through your move. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mailerlite&utm_content=mailerlite-automation-templates)
+
+## Two kinds of MailerLite templates
+
+When people search for MailerLite templates they usually mean one of two things. The difference matters for how you plan the build.
+
+- Automation templates are prebuilt workflows. MailerLite describes them as predesigned layouts you pick by goal, then complete by filling in the group, custom field, email design and other missing pieces (MailerLite on automation templates (https://www.mailerlite.com/help/how-to-use-automation-templates)).
+
+- Email templates are saved designs for campaigns and automation emails. MailerLite calls them predesigned campaigns you can save and reuse so new sends stay consistent (MailerLite on email templates (https://www.mailerlite.com/help/everything-about-email-templates)).
+
+Most accounts need both. The workflow decides who gets which message and when. The email template decides what that message looks like once it lands.
+
+## How MailerLite automation templates work
+
+You open the Automation page, start a new automation and browse the template list, which you can filter by category through a drop down menu. Each template has a preview, so you can read the layout before you commit to it. Once you select one, you click through each step to complete the trigger, the email design and anything else left blank. You can also add, edit or delete steps as you go (how to use automation templates (https://www.mailerlite.com/help/how-to-use-automation-templates)).
+
+A template is a starting shape, not a finished program. It does not know your offer, your groups or the fields you collect at signup. The real work is deciding what goes in each blank so the flow matches how a reader actually becomes a buyer.
+
+One detail catches people early. An Email step that is attached to a Condition step cannot be deleted until you first remove it from that condition (MailerLite template note (https://www.mailerlite.com/help/how-to-use-automation-templates)). If a template feels stuck, that is usually why.
+
+## The parts every workflow is built from
+
+Whether you start from a template or a blank canvas, MailerLite workflows use the same pieces. Knowing them makes any template easier to adapt.
+
+### Triggers
+
+Every workflow starts with one. Options include joining a group, completing a form, clicking a link, an updated field, joining a segment, an event anniversary and an exact date (automation triggers (https://www.mailerlite.com/help/how-to-set-up-automation-triggers)).
+
+### Delays
+
+A Delay step adds a pause before or between steps. It can also hold subscribers until a set time of day (automation steps (https://www.mailerlite.com/help/how-to-use-automation-steps)).
+
+### Conditions
+
+A Condition step splits the flow into two branches based on rules such as campaign activity, workflow activity or custom field values (condition rules (https://www.mailerlite.com/help/how-to-use-automation-steps)).
+
+### A/B split tests
+
+An A/B split testing step lets you test versions of Delay and Email steps inside a workflow. MailerLite lists it for paid plans (A/B split step (https://www.mailerlite.com/help/how-to-use-automation-steps)).
+
+### Actions
+
+Send email, webhook, internal notification, move to step, update custom field, copy to groups, move to groups, remove from groups and unsubscribe (automation actions (https://www.mailerlite.com/help/how-to-use-automation-steps)).
+
+### Store triggers
+
+With a connected store you get e-commerce triggers such as abandoned cart, abandoned checkout, buys any product, buys a specific product and buys from a category (e-commerce triggers (https://www.mailerlite.com/help/e-commerce-automation-triggers)).
+
+## Which automation templates to set up first
+
+Order matters more than volume. These are the flows we build before anything clever, because each one answers a moment when a reader is already paying attention.
+
+### Welcome series
+
+Starts when someone joins a group or completes a form (trigger options (https://www.mailerlite.com/help/how-to-set-up-automation-triggers)). It introduces who you are, sets expectations for future emails and points to one next step.
+
+### Lead magnet delivery
+
+The Completes a form trigger fires when someone submits a MailerLite form, so the download arrives right away with a short follow up behind it (form trigger (https://www.mailerlite.com/help/how-to-set-up-automation-triggers)).
+
+### Click based follow up
+
+The Clicks a link trigger lets you send a second message only to readers who showed interest in a specific offer (link trigger (https://www.mailerlite.com/help/how-to-set-up-automation-triggers)).
+
+### Birthday or anniversary
+
+The Event anniversary trigger runs every year from a date custom field, which suits birthdays and signup anniversaries (anniversary trigger (https://www.mailerlite.com/help/how-to-set-up-automation-triggers)).
+
+### Abandoned cart
+
+For Shopify, WooCommerce, PrestaShop, Shoper, Wix or the e-commerce API, the Abandoned cart trigger starts a reminder when items are left in a cart (abandoned cart setup (https://www.mailerlite.com/help/how-to-create-an-abandoned-cart-email-automation)).
+
+### Re-engagement
+
+A segment can be built from campaign activity and updates on its own, so a Joins a segment trigger can reach quiet readers before you clean the list (groups and segments (https://www.mailerlite.com/help/what-is-the-difference-between-groups-and-segments)).
+
+## Email templates: saving your own designs
+
+For campaigns, MailerLite has a template gallery you can filter by category. You can also apply your brand styles to a gallery design. Be aware that its pre-designed templates are listed as a paid feature on its higher plans (email template plans (https://www.mailerlite.com/help/everything-about-email-templates)).
+
+You can also build your own. Under My templates you create a new template in the Drag & drop editor. Any campaign or automation email you are already drafting can be saved as a template through the Actions menu (creating your own template (https://www.mailerlite.com/help/everything-about-email-templates)). We set up a small house set early: a newsletter layout, a plain letter style for personal notes and a product layout for stores. After that, every automation email starts from a design you already approved.
+
+Pick the template before you write. For a campaign, MailerLite says there is no way to swap the template once you have started on the content. For an automation email built in the Drag & drop or Simple editor you can change it, though the content and settings of that email are lost when you do (automations FAQ (https://www.mailerlite.com/help/automations-faq)).
+
+## Confirmation email and thank you page templates
+
+New forms in MailerLite come with double opt-in switched on by default. Each form has its own confirmation email and its own confirmation thank you page, which you edit from the Double opt-in tab of that form. Editing the confirmation email is limited to paid plans (MailerLite on double opt-in (https://www.mailerlite.com/help/how-to-use-double-opt-in-when-collecting-subscribers)).
+
+If you would rather send new subscribers to a page on your own site after they confirm, the thank you page settings let you enter your own landing page URL instead (custom thank you page (https://www.mailerlite.com/help/how-to-use-double-opt-in-when-collecting-subscribers)). Because every form carries a separate confirmation email, a site with several forms needs each one edited on its own. We keep a short checklist so none of them ship with default wording.
+
+## Mistakes that break a template workflow
+
+- No delay between emails. Steps run one after another right away, so several Email steps with no Delay between them all go out together (how workflows run (https://www.mailerlite.com/help/how-to-create-an-automation-workflow)).
+
+- Editing a live workflow without a plan. A workflow has to be turned off before you edit it. A step inserted in the middle only runs for people who have not yet passed the step before it (inserting steps (https://www.mailerlite.com/help/automations-faq)).
+
+- Leaving a store's own reminders on. MailerLite asks you to disable the abandoned cart or checkout emails inside your store platform when its own version is running. Its docs also note that on Shopify the abandoned checkout trigger only fires for returning customers with an earlier order (store trigger notes (https://www.mailerlite.com/help/e-commerce-automation-triggers)).
+
+- Exclusions on only one trigger. If a workflow has more than one trigger, a group you want kept out has to be excluded on every trigger. Multiple triggers are listed as a feature of a specific paid plan (multiple triggers (https://www.mailerlite.com/help/how-use-multiple-automation-triggers)).
+
+- Importing straight into a trigger group. When you import a list, MailerLite asks whether the new people should start any workflow connected to a group (import settings (https://www.mailerlite.com/help/how-to-import-subscribers)). Say no unless you really want an old list to get a welcome series.
+
+- A workflow stuck in Drafts. The Drafts tab holds incomplete workflows, including ones whose connected group or form was deleted (the Automation page (https://www.mailerlite.com/help/how-to-create-an-automation-workflow)).
+
+## Worked example: a welcome series that opens with an AI drafted line a person approves
+
+This is the build pattern we use when a welcome series should read as if someone looked at the reader's business first. It runs on Make. The same shape works on n8n or Zapier. Everything here is method. No customer is named and no result is claimed.
+
+- Prepare the data. Create two text custom fields (https://www.mailerlite.com/help/how-to-create-and-use-custom-fields) in MailerLite, one for the reader's website and one for the opening line. Ask for the website on the signup form, because answers collected through form fields are saved to the subscriber's profile (how variables work (https://www.mailerlite.com/help/how-to-use-variables-in-mailerlite)). Create two groups (https://www.mailerlite.com/help/how-to-create-and-use-groups), one for lines waiting on review and one for approved lines. If you work through the API, values are set by each field's key rather than its display name (fields API (https://developers.mailerlite.com/docs/fields.html)).
+
+- Choose the trigger. Add a MailerLite webhook for the subscriber.active event, which fires when a subscriber's status becomes active, so the scenario only runs for people who have confirmed (webhooks (https://developers.mailerlite.com/docs/webhooks.html)). The webhook posts to an address that a Make scenario listens on. MailerLite's own page presents Make as the route for moving data between your account and a very wide range of other apps (MailerLite and Make (https://www.mailerlite.com/integrations/make)).
+
+- Add the AI step. Inside the scenario, one module reads the text of the website field's page and a second module asks an AI model for a single plain sentence about what the business does. The instruction forbids praise, forbids claims about the reader's results and says to return nothing if the page cannot be read. An empty answer ends the run for that person.
+
+- Write the draft back. The scenario calls the MailerLite API with the reader's email, the draft line in the opening line field and the review group. Creating a subscriber through the API is an upsert, so posting an existing email updates that person and leaves other fields as they were (subscribers API (https://developers.mailerlite.com/docs/subscribers.html)). The call is authenticated with an API key in the request header (API getting started (https://developers.mailerlite.com/getting-started)).
+
+- Hold for review. Someone on your side opens the review group, reads each line next to the reader's site, rewrites anything weak in the profile field and then adds the reader to the approved group. Nobody receives the email before that happens, because the welcome workflow does not start at signup.
+
+- Send the action. Build the workflow from one of MailerLite's automation templates (https://www.mailerlite.com/help/how-to-use-automation-templates), set the trigger to Joins a group and choose the approved group (automation triggers (https://www.mailerlite.com/help/how-to-set-up-automation-triggers)). In the first email, insert the opening line field with the variable button, which merges the profile value into the message (variables (https://www.mailerlite.com/help/how-to-use-variables-in-mailerlite)). Follow it with a Delay step, a Condition step on link activity and a Move to groups action at the end (automation steps (https://www.mailerlite.com/help/how-to-use-automation-steps)).
+
+- Plan for an empty field. Condition steps can test custom field values, so a reader whose opening line is blank gets a plain version of the email rather than a broken merge tag (automation steps (https://www.mailerlite.com/help/how-to-use-automation-steps)).
+
+- Test before switching on. The MailerLite MCP server (https://developers.mailerlite.com/mcp/) lists a dry run tool that shows the steps in running order with warnings plus a separate tool for test emails. Neither one mails your list. A workflow must be turned off while you edit it (automations FAQ (https://www.mailerlite.com/help/automations-faq)).
+
+What you end up with is a template workflow carrying one personal touch, with a person standing between the model and the subscriber.
+
+## When to hand templates to a MailerLite agency
+
+Templates save clicks. They do not decide your segments, your offer sequence or your copy. If your team has a list but no one with the hours to plan triggers, write the emails and test every branch, that is the part our MailerLite agency (https://www.beleaded.com/mailerlite-agency/) service takes on. We send newsletters from MailerLite and wire AI automations into it, so we start from what your readers already do and fit the templates around that. Our MailerLite services page (https://www.beleaded.com/mailerlite-agency/) lists what setup covers.
+
+Not sure your current flows hold up? Book a call and we will go through them with you (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=mailerlite-automation-templates).
+
+New to MailerLite? Set up a MailerLite account (https://www.mailerlite.com/?linkId=lp_170762&sourceId=newsletter-experts&tenantId=mailerlite). Affiliate link: Be Leaded may earn a commission if you sign up.
+
+## Questions about MailerLite templates
+
+Q: Does MailerLite have automation templates?
+A: Yes. You choose one from the Automation page when you create a new automation, preview it, then fill in the trigger, emails and other blank steps. See MailerLite automation templates (https://www.mailerlite.com/help/how-to-use-automation-templates).
+
+Q: Are MailerLite email templates on every plan?
+A: MailerLite lists its pre-designed email templates as a paid feature on its higher plans. You can still build your own designs in My templates. Details are in its email templates guide (https://www.mailerlite.com/help/everything-about-email-templates).
+
+Q: Can I send people to my own landing page after they confirm?
+A: Yes. In the confirmation thank you page settings of a form you can enter your own page URL. See MailerLite on double opt-in (https://www.mailerlite.com/help/how-to-use-double-opt-in-when-collecting-subscribers).
+
+Q: Can I change the template of an automation email later?
+A: For Drag & drop and Simple editor emails, yes, but the content and settings of that email are lost when you switch. See the automations FAQ (https://www.mailerlite.com/help/automations-faq).
+
+Q: Will imported subscribers trigger my welcome template?
+A: Only if you choose that during import. You decide whether incoming people should enter group based workflows. See how to import subscribers (https://www.mailerlite.com/help/how-to-import-subscribers).
+
+Q: Where do we begin?
+A: Book a 30 minute slot with us (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=mailerlite-automation-templates). Bring a login or screenshots of your current flows and we will tell you plainly which templates we would set up first.
+
+## Tell us who you want to meet.
+
+Thirty minutes with the founder. You'll leave with a clear picture of your market, what a campaign would look like and what it would cost.
+
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=mailerlite-automation-templates
+
+Or email sales@beleaded.com
+
+Month to month, no long-term contract.
+
+---
+
 URL: https://www.beleaded.com/guides/how-business-brokers-find-buyers/
 
 - Home (https://www.beleaded.com/)
