@@ -41,66 +41,14 @@
 <script>(function(d,w){var c=d.documentElement.classList,mm=function(q){return !!(w.matchMedia&&w.matchMedia(q).matches);},r=mm("(prefers-reduced-motion: reduce)");c.add("js");if("IntersectionObserver" in w)c.add("motion");if(r)c.add("reduce");if(!(w.CSS&&CSS.supports&&CSS.supports("animation-timeline: view()"))||r||mm("(max-width: 768px)"))c.add("jsreveal");})(document,window);</script>
 <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=20261216d">
+<link rel="stylesheet" href="/assets/site.css?v=20261216c">
+<link rel="preconnect" href="https://cloudflare-dns.com" crossorigin>
+<link rel="stylesheet" href="/tools/assets/tools.css?v=20261217a">
 <style>
-.checker{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(24px,4vw,56px);align-items:start}
-.checker-in{display:grid;gap:18px;padding:clamp(22px,3vw,32px);border-radius:var(--r-lg);background:var(--card);border:1px solid var(--line)}
-.checker-in input[type="text"]{width:100%;font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink)}
-.checker-in input[type="text"]:focus{border-color:var(--signal);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--lime) 55%,transparent)}
-.checker-opt{font-weight:500;color:var(--ink-3)}
-.checker-error{color:#8A2E16;font-size:14.5px;font-weight:600}
-.checker-note{font-size:13.5px;color:var(--ink-3)}
-.checker-summary{font-size:14.5px;color:var(--ink-2);margin-bottom:12px}
-.check-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.check-card{padding:20px 22px;border-radius:var(--r);background:var(--card);border:1px solid var(--line);display:grid;gap:8px;align-content:start}
-.check-card header{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.check-card h3{font-family:var(--display);font-size:1.35rem;font-weight:620;letter-spacing:-.03em;line-height:1}
-.check-card p{font-size:15px;line-height:1.45;color:var(--ink-2)}
-.check-status{margin:0;font-size:12.5px;font-weight:600;line-height:1;padding:6px 10px;border-radius:999px;background:var(--paper-2);color:var(--ink);white-space:nowrap}
-.is-pass{border-color:color-mix(in srgb,var(--lime-3) 70%,var(--line))}
-.is-pass .check-status{background:var(--lime);color:var(--on-lime)}
-.is-work .check-status{background:#F3E7B0;color:#3A3208}
-.is-miss .check-status{background:var(--night);color:var(--night-ink)}
-.is-fail{border-color:#8A2E16;background:#FDF6F3}
-.is-fail .check-status{background:#8A2E16;color:#fff}
-.checker-cta{margin-top:22px;padding:22px 24px;border-radius:var(--r-lg);background:var(--lime);color:var(--on-lime);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 18px}
-.checker-cta p{font-weight:600;font-size:1.05rem;max-width:40rem}
-@media (max-width:900px){.checker,.check-grid{grid-template-columns:1fr}}
-
-.is-warn{border-color:#C4A15A}
-.is-warn .check-status{background:#F3E7B0;color:#3A3208}
-.is-opt .check-status{background:var(--paper-2);color:var(--ink)}
-.check-fix{font-size:14.5px;line-height:1.45;color:var(--ink)}
 .auth-copy{display:grid;gap:16px;max-width:46rem}
 .auth-copy h2{font-size:clamp(1.8rem,1.3rem + 1.4vw,2.4rem)}
 .auth-copy p{font-size:17px;line-height:1.6;color:var(--ink-2)}
 
-.checker-in textarea,.checker-in select{width:100%;font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink)}
-.checker-in textarea{min-height:140px;line-height:1.45;resize:vertical}
-.checker-in textarea:focus,.checker-in select:focus{border-color:var(--signal);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--lime) 55%,transparent)}
-.tool-tabs{display:flex;flex-wrap:wrap;gap:8px}
-.tool-tabs button{font:inherit;font-size:14.5px;font-weight:600;padding:8px 14px;border-radius:999px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink);cursor:pointer}
-.tool-tabs button[aria-selected="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.chk-grid{display:grid;gap:8px 14px}
-.chk-grid label{display:flex;gap:8px;align-items:flex-start;font-size:14.5px;line-height:1.35}
-.seg{display:flex;flex-wrap:wrap;gap:12px 16px;font-size:14.5px}
-.seg label{display:flex;gap:8px;align-items:center}
-.tool-out{display:grid;gap:12px}
-.tool-out pre.rec{margin:0;padding:16px 18px;border-radius:var(--r-sm);background:var(--night);color:var(--lime);font-family:var(--mono);font-size:13.5px;line-height:1.5;overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere}
-.tool-out pre.rec code{background:none;border:0;padding:0;color:inherit;font-size:inherit}
-.tool-out textarea{width:100%;min-height:140px;font-family:var(--mono);font-size:12.5px;line-height:1.45;padding:12px 14px;border-radius:12px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink)}
-.hl-copy{white-space:pre-wrap;font-size:15px;line-height:1.5;overflow-wrap:anywhere}
-mark.hit{background:#F3E7B0;color:inherit;padding:0 .15em;border-radius:3px}
-.fact-list{display:grid;gap:8px;margin:0;padding:0;list-style:none}
-.fact-list li{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:15px;line-height:1.45}
-.mock{padding:16px 18px;border-radius:var(--r);border:1px solid var(--line);background:var(--card)}
-.mock .cut{color:var(--ink-3)}
-.meter{height:8px;border-radius:999px;background:var(--line);overflow:hidden}
-.meter span{display:block;height:100%;background:var(--lime-3)}
-.meter.is-over span{background:#8A2E16}
-.idea-list{display:grid;gap:10px;margin:16px 0 0;padding:0;list-style:none}
-.idea-list li{display:grid;gap:2px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
-.idea-list code{font-size:14.5px}
 </style>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.beleaded.com/#org","name":"Be Leaded","legalName":"Be Leaded Group LLC","foundingDate":"2023","numberOfEmployees":{"@type":"QuantitativeValue","minValue":2,"maxValue":9},"disambiguatingDescription":"Be Leaded (www.beleaded.com) is a US B2B outbound and email marketing agency founded by Ahmad Khan. It is not BeLead, a separate company in Belgium.","identifier":{"@type":"PropertyValue","propertyID":"URL","value":"https://www.beleaded.com/"},"brand":{"@type":"Brand","name":"Be Leaded","logo":"https://www.beleaded.com/assets/logo-mark-512.png"},"foundingLocation":{"@type":"Place","name":"New York, NY","address":{"@type":"PostalAddress","addressLocality":"New York","addressRegion":"NY","addressCountry":"US"}},"alternateName":["BeLeaded","Be Leaded Agency","Be Leaded cold email agency"],"url":"https://www.beleaded.com/","sameAs":["https://www.linkedin.com/company/beleaded","https://www.facebook.com/people/Be-Leaded/61550359872702/","https://clutch.co/profile/be-leaded","https://www.goodfirms.co/company/be-leaded","https://weezly.com/lead-generation-agencies/be-leaded/","https://agencyfieldguide.com/agency/be-leaded"],"logo":{"@type":"ImageObject","url":"https://www.beleaded.com/assets/logo-mark-512.png","contentUrl":"https://www.beleaded.com/assets/logo-mark-512.png","width":512,"height":512,"caption":"Be Leaded logo","encodingFormat":"image/png"},"image":"https://www.beleaded.com/assets/og-image-20261001c.png","description":"Be Leaded is a B2B marketing agency based in the US, founded by Ahmad Khan. It runs cold email and appointment setting, LinkedIn outreach, paid social and search, newsletter, email and SMS programs, AI voice follow-up, and off-market deal flow for M&A advisors and business brokers.","slogan":"Meetings on your calendar. Emails in their inbox.","email":"sales@beleaded.com","address":{"@type":"PostalAddress","streetAddress":"30 N Gould St #69992","addressLocality":"Sheridan","addressRegion":"WY","postalCode":"82801","addressCountry":"US"},"areaServed":"Worldwide","founder":{"@id":"https://www.beleaded.com/about/#ahmad-khan"},"knowsAbout":["Cold email","B2B lead generation","Appointment setting","Demo booking","Outbound sales","Email deliverability","SPF, DKIM and DMARC","LinkedIn outreach","Off-market deal sourcing","M&A deal flow","Business broker lead generation","Newsletter design","Email marketing","Lifecycle email","SMS marketing","AI voice agents","Paid social advertising","Meta Ads","Google Ads","LinkedIn Ads","Lead generation","Speed to lead","Pharma paid social advertising","Buy-side deal sourcing","Paid search advertising"],"contactPoint":{"@type":"ContactPoint","contactType":"sales","email":"sales@beleaded.com","url":"https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_content=tools-dmarc-spf-dkim-generator","availableLanguage":["English"]},"location":{"@id":"https://www.beleaded.com/#localbusiness"}},{"@type":["ProfessionalService","LocalBusiness"],"@id":"https://www.beleaded.com/#localbusiness","name":"Be Leaded","legalName":"Be Leaded Group LLC","foundingDate":"2023","numberOfEmployees":{"@type":"QuantitativeValue","minValue":2,"maxValue":9},"disambiguatingDescription":"Be Leaded (www.beleaded.com) is a US B2B outbound and email marketing agency founded by Ahmad Khan. It is not BeLead, a separate company in Belgium.","url":"https://www.beleaded.com/","image":"https://www.beleaded.com/assets/og-image-20261001c.png","logo":{"@type":"ImageObject","url":"https://www.beleaded.com/assets/logo-mark-512.png","contentUrl":"https://www.beleaded.com/assets/logo-mark-512.png","width":512,"height":512,"caption":"Be Leaded logo","encodingFormat":"image/png"},"email":"sales@beleaded.com","priceRange":"$2000+","currenciesAccepted":"USD","address":{"@type":"PostalAddress","streetAddress":"30 N Gould St #69992","addressLocality":"Sheridan","addressRegion":"WY","postalCode":"82801","addressCountry":"US"},"areaServed":[{"@type":"Country","name":"United States"},{"@type":"State","name":"New York"},{"@type":"City","name":"New York"}],"openingHours":"Mo-Fr 09:00-17:00","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"17:00"}],"sameAs":["https://www.linkedin.com/company/beleaded","https://www.facebook.com/people/Be-Leaded/61550359872702/","https://clutch.co/profile/be-leaded","https://www.goodfirms.co/company/be-leaded","https://weezly.com/lead-generation-agencies/be-leaded/"],"parentOrganization":{"@id":"https://www.beleaded.com/#org"},"founder":{"@id":"https://www.beleaded.com/about/#ahmad-khan"},"contactPoint":{"@type":"ContactPoint","contactType":"sales","email":"sales@beleaded.com","url":"https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_content=tools-dmarc-spf-dkim-generator","availableLanguage":["English"]}},{"@type":"Person","@id":"https://www.beleaded.com/about/#ahmad-khan","name":"Ahmad Khan","jobTitle":"Founder","worksFor":{"@id":"https://www.beleaded.com/#org"},"url":"https://www.beleaded.com/about/","knowsAbout":["Cold email","B2B lead generation","Appointment setting","Demo booking","Outbound sales","Email deliverability","SPF, DKIM and DMARC","LinkedIn outreach","Off-market deal sourcing","M&A deal flow","Business broker lead generation","Newsletter design","Email marketing","Lifecycle email","SMS marketing","AI voice agents","Paid social advertising","Meta Ads","Google Ads","LinkedIn Ads","Lead generation","Speed to lead","Pharma paid social advertising","Buy-side deal sourcing","Paid search advertising"]},{"@type":"WebSite","@id":"https://www.beleaded.com/#website","url":"https://www.beleaded.com/","name":"Be Leaded","publisher":{"@id":"https://www.beleaded.com/#org"},"inLanguage":"en-US"},{"@type":"WebPage","@id":"https://www.beleaded.com/tools/dmarc-spf-dkim-generator/#webpage","url":"https://www.beleaded.com/tools/dmarc-spf-dkim-generator/","name":"DMARC, SPF and DKIM Record Generator (Free) | Be Leaded","description":"Build a DMARC, SPF or DKIM DNS record for your domain, check what is published now, and copy the record to your DNS host.","isPartOf":{"@id":"https://www.beleaded.com/#website"},"inLanguage":"en-US","dateModified":"2026-12-16","primaryImageOfPage":{"@type":"ImageObject","url":"https://www.beleaded.com/assets/og-image-20261001c.png"},"breadcrumb":{"@id":"https://www.beleaded.com/tools/dmarc-spf-dkim-generator/#breadcrumb"},"mainEntity":{"@id":"https://www.beleaded.com/tools/dmarc-spf-dkim-generator/#app"}},{"@type":"BreadcrumbList","@id":"https://www.beleaded.com/tools/dmarc-spf-dkim-generator/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.beleaded.com/"},{"@type":"ListItem","position":2,"name":"DMARC, SPF and DKIM generator","item":"https://www.beleaded.com/tools/dmarc-spf-dkim-generator/"}]},{"@type":"WebApplication","@id":"https://www.beleaded.com/tools/dmarc-spf-dkim-generator/#app","name":"DMARC, SPF and DKIM record generator","url":"https://www.beleaded.com/tools/dmarc-spf-dkim-generator/","applicationCategory":"BrowserApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"provider":{"@id":"https://www.beleaded.com/#org"},"description":"Build a DMARC, SPF or DKIM DNS record for your domain, check what is published now, and copy the record to your DNS host."},{"@type":"FAQPage","@id":"https://www.beleaded.com/tools/dmarc-spf-dkim-generator/#faq","url":"https://www.beleaded.com/tools/dmarc-spf-dkim-generator/","isPartOf":{"@id":"https://www.beleaded.com/#website"},"mainEntity":[{"@type":"Question","name":"What is a DMARC record?","acceptedAnswer":{"@type":"Answer","text":"A DMARC record is one TXT record at _dmarc on the domain. It tells receivers what to do when a message fails SPF or DKIM alignment: p=none monitors, p=quarantine treats the failure as spam, and p=reject asks them to refuse it. rua is the mailbox that receives aggregate reports."}},{"@type":"Question","name":"Why can a domain have only one SPF record?","acceptedAnswer":{"@type":"Answer","text":"Receivers look for TXT records that start with v=spf1. Two of them can make the check return a permerror, so the record is ignored. Add a sending service by editing the existing record."}},{"@type":"Question","name":"Where do I publish the record?","acceptedAnswer":{"@type":"Answer","text":"At the DNS host for the domain, as a TXT record. SPF goes on the domain itself, often entered as @. DMARC goes on the host _dmarc. DKIM goes on selector._domainkey. If a box is limited to 255 characters, split a long DKIM value into adjacent quoted strings. They are still one record."}},{"@type":"Question","name":"Does the DKIM private key leave the browser?","acceptedAnswer":{"@type":"Answer","text":"No. The key pair is created with the browser's WebCrypto API and stays on this computer. Copy the private key into the mail server, then leave the page. This site does not receive it. Google Workspace and Microsoft 365 create DKIM keys in their own admin consoles."}}]}]}</script>
@@ -214,106 +162,100 @@ mark.hit{background:#F3E7B0;color:inherit;padding:0 .15em;border-radius:3px}
 </header>
 
 <main id="content">
-<section class="page-hero" aria-labelledby="h-gen">
+<section class="page-hero t-center" aria-labelledby="h-gen">
   <div class="aura aura-a" aria-hidden="true"></div>
   <div class="wrap">
-    <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="/">Home</a></li><li><span>Tools</span></li><li><span aria-current="page">DMARC, SPF and DKIM generator</span></li></ol></nav>
+    <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="/">Home</a></li><li><a href="/tools/">Tools</a></li><li><span aria-current="page">DMARC, SPF and DKIM generator</span></li></ol></nav>
     <p class="kicker">Free tool</p>
     <h1 id="h-gen" style="margin-top:14px">Free DMARC, SPF and DKIM record generator</h1>
-    <p class="lead">Build a DMARC, SPF, or DKIM TXT record, look up what is published on a domain, and copy the value into your DNS host. The DKIM key pair is created with WebCrypto in this browser and is not sent anywhere. Nothing you type is stored.</p>
+    <p class="lead">Type your domain and press Generate. We read what it publishes now and give you the SPF and DMARC records it should have, plus the steps to turn on DKIM, ready to copy into your DNS host. Nothing is sent to Be Leaded.</p>
+  <div class="tl t-app" id="gn"><form id="gn-form" novalidate aria-label="Generate records for a domain"><label class="t-sr" for="gn-domain">Your domain</label><div class="t-bar"><svg class="t-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><input id="gn-domain" name="d" type="text" inputmode="url" enterkeyhint="go" autocapitalize="off" autocorrect="off" spellcheck="false" autocomplete="off" placeholder="Enter your domain, like yourcompany.com"><button type="button" class="t-i" data-tip="Your domain, such as yourcompany.com. Optional. With it, we load what you publish now, show full host names and check when your new record is live." aria-label="About the domain box">i</button><button class="t-btn" type="submit" id="gn-go">Generate</button></div><p class="t-err" id="gn-err" role="alert" hidden></p><p class="t-under"><span>Try <button type="button" class="t-lnk" data-try="github.com">github.com</button>, or <button type="button" class="t-lnk" data-act="hand">build a record by hand</button>.</span><span>Free, no signup.</span></p><div class="t-recent" id="gn-recent" hidden></div></form></div>
   </div>
 </section>
-<section class="section" style="padding-top:0" aria-label="DMARC, SPF and DKIM record generator">
-  <div class="wrap">
-    <div class="checker">
-      <div class="checker-in">
-        <h2 class="h3-look">Build a record</h2>
-        <div class="fld">
-          <label class="fld-l" for="gen-domain">Domain <span class="checker-opt">(optional)</span></label>
-          <input id="gen-domain" type="text" inputmode="url" autocapitalize="off" autocorrect="off" spellcheck="false" autocomplete="off" placeholder="example.com">
-          <small>Used to name the host and to look up the record that is published now. A URL or an email is reduced to the domain.</small>
-        </div>
-        <div class="tool-tabs" role="tablist" aria-label="Record type">
-          <button type="button" role="tab" id="tab-dmarc" data-gen-tab="dmarc" aria-selected="true" aria-controls="panel-dmarc">DMARC</button>
-          <button type="button" role="tab" id="tab-spf" data-gen-tab="spf" aria-selected="false" aria-controls="panel-spf">SPF</button>
-          <button type="button" role="tab" id="tab-dkim" data-gen-tab="dkim" aria-selected="false" aria-controls="panel-dkim">DKIM</button>
-        </div>
-        <div id="panel-dmarc" data-gen-panel="dmarc" role="tabpanel" aria-labelledby="tab-dmarc">
-          <div class="fld"><label class="fld-l" for="dmarc-p">Policy (p)</label>
-            <select id="dmarc-p"><option value="none">none (monitor)</option><option value="quarantine">quarantine</option><option value="reject">reject</option></select>
-          </div>
-          <div class="fld"><label class="fld-l" for="dmarc-sp">Subdomain policy (sp)</label>
-            <select id="dmarc-sp"><option value="same">Same as p</option><option value="none">none</option><option value="quarantine">quarantine</option><option value="reject">reject</option></select>
-          </div>
-          <div class="fld"><label class="fld-l" for="dmarc-rua">Aggregate reports (rua) <span class="checker-opt">(optional)</span></label>
-            <input id="dmarc-rua" type="text" autocapitalize="off" spellcheck="false" placeholder="dmarc@example.com">
-          </div>
-          <div class="fld"><label class="fld-l" for="dmarc-ruf">Forensic reports (ruf) <span class="checker-opt">(optional)</span></label>
-            <input id="dmarc-ruf" type="text" autocapitalize="off" spellcheck="false" placeholder="dmarc-forensic@example.com">
-          </div>
-          <div class="fld"><label class="fld-l" for="dmarc-adkim">DKIM alignment (adkim)</label>
-            <select id="dmarc-adkim"><option value="r">relaxed</option><option value="s">strict</option></select>
-          </div>
-          <div class="fld"><label class="fld-l" for="dmarc-aspf">SPF alignment (aspf)</label>
-            <select id="dmarc-aspf"><option value="r">relaxed</option><option value="s">strict</option></select>
-          </div>
-          <div class="fld"><label class="fld-l" for="dmarc-pct">Percent (pct)</label>
-            <input id="dmarc-pct" type="number" min="0" max="100" step="1" value="100">
-            <small>100 is omitted from the record. A lower number tells receivers to apply the policy to that percent of failing mail.</small>
-          </div>
-          <div class="fld"><label class="fld-l" for="dmarc-fo">Failure reporting (fo) <span class="checker-opt">(optional)</span></label>
-            <select id="dmarc-fo"><option value="">Omit</option><option value="0">0, report if every check fails</option><option value="1">1, report if any check fails</option><option value="d">d, DKIM failed</option><option value="s">s, SPF failed</option></select>
-          </div>
-        </div>
-        <div id="panel-spf" data-gen-panel="spf" role="tabpanel" aria-labelledby="tab-spf" hidden>
-          <div class="chk-grid">
-            <label><input type="checkbox" name="spf-svc" value="google"> Google Workspace <span class="checker-opt">include:_spf.google.com</span></label>
-            <label><input type="checkbox" name="spf-svc" value="microsoft"> Microsoft 365 <span class="checker-opt">include:spf.protection.outlook.com</span></label>
-            <label><input type="checkbox" name="spf-svc" value="zoho"> Zoho Mail <span class="checker-opt">include:zohomail.com</span></label>
-            <label><input type="checkbox" name="spf-svc" value="ses"> Amazon SES <span class="checker-opt">include:amazonses.com</span></label>
-            <label><input type="checkbox" name="spf-svc" value="mailgun"> Mailgun <span class="checker-opt">include:mailgun.org</span></label>
-            <label><input type="checkbox" name="spf-svc" value="sendgrid"> SendGrid <span class="checker-opt">include:sendgrid.net</span></label>
-            <label><input type="checkbox" name="spf-svc" value="mailchimp"> Mailchimp <span class="checker-opt">include:servers.mcsv.net</span></label>
-            <label><input type="checkbox" name="spf-svc" value="mandrill"> Mandrill <span class="checker-opt">include:spf.mandrillapp.com</span></label>
-            <label><input type="checkbox" id="spf-hubspot"> HubSpot <span class="checker-opt">account-specific include</span></label>
-          </div>
-          <div class="fld" id="spf-hubspot-wrap" hidden>
-            <label class="fld-l" for="spf-hubspot-host">HubSpot include host</label>
-            <input id="spf-hubspot-host" type="text" autocapitalize="off" spellcheck="false" placeholder="123456.spf03.hubspotemail.net">
-            <small>HubSpot does not publish one shared include. Copy the host from Settings, Content, Domains and URLs, Email Sending. <a href="https://knowledge.hubspot.com/marketing-email/manage-email-authentication-in-hubspot" target="_blank" rel="noopener">HubSpot's guide</a> uses <code>123456.spf03.hubspotemail.net</code> as the example.</small>
-          </div>
-          <div class="fld"><label class="fld-l" for="spf-custom">Other include domains <span class="checker-opt">(optional)</span></label>
-            <textarea id="spf-custom" rows="3" spellcheck="false" placeholder="one.zoho.com"></textarea>
-            <small>One domain per line. For several Zoho products, Zoho's help says include:one.zoho.com.</small>
-          </div>
-          <div class="fld"><label class="fld-l" for="spf-ips">IP addresses <span class="checker-opt">(optional)</span></label>
-            <textarea id="spf-ips" rows="3" spellcheck="false" placeholder="192.0.2.1&#10;2001:db8::/32"></textarea>
-          </div>
-          <div class="seg">
-            <label><input type="checkbox" id="spf-a"> a</label>
-            <label><input type="checkbox" id="spf-mx"> mx</label>
-          </div>
-          <div class="seg">
-            <label><input type="radio" name="spf-all" value="~all" checked> ~all</label>
-            <label><input type="radio" name="spf-all" value="-all"> -all</label>
-          </div>
-        </div>
-        <div id="panel-dkim" data-gen-panel="dkim" role="tabpanel" aria-labelledby="tab-dkim" hidden>
-          <div class="fld"><label class="fld-l" for="dkim-selector">Selector</label>
-            <input id="dkim-selector" type="text" autocapitalize="off" spellcheck="false" placeholder="e.g. google, selector1">
-            <small>Leave this blank to use google.</small>
-          </div>
-          <div class="seg">
-            <label><input type="radio" name="dkim-bits" value="2048" checked> 2048-bit</label>
-            <label><input type="radio" name="dkim-bits" value="1024"> 1024-bit</label>
-          </div>
-        </div>
-        <p class="checker-error" id="gen-error" hidden role="alert"></p>
-        <div><button class="btn" type="button" id="gen-build">Build record</button></div>
-        <p class="checker-note">Lookups use Cloudflare DNS, then Google DNS if Cloudflare does not answer. A DKIM private key never leaves this browser.</p>
-      </div>
-      <div id="gen-results" class="tool-out" aria-live="polite"></div>
+<section class="section t-sec" style="padding-top:0" aria-labelledby="gn-h">
+  <div class="wrap tl" id="gn-app" style="scroll-margin-top:88px">
+    <h2 class="t-sr" id="gn-h">Records</h2>
+    <div class="t-res" id="gn-auto" hidden><div id="gn-stage"></div>
+      <div class="t-res-h"><div><h2 id="gn-auto-h">Records</h2><p class="t-res-sub" id="gn-auto-sub"></p></div></div>
+      <div class="t-recs" id="gn-recs"></div>
     </div>
+    <div class="t-res" id="gn-more" hidden><details class="t-opt t-custom" id="gn-custom"><summary>Customize, or build a record by hand <svg class="t-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 9.5l5.5 5.5 5.5-5.5"/></svg></summary><div style="margin-top:18px">
+    <div class="t-tabs" role="tablist" aria-label="Record type" id="gn-tabs">
+      <button type="button" class="t-tab" role="tab" id="gn-tab-dmarc" aria-controls="gn-p-dmarc" aria-selected="true">DMARC</button>
+      <button type="button" class="t-tab" role="tab" id="gn-tab-spf" aria-controls="gn-p-spf" aria-selected="false" tabindex="-1">SPF</button>
+      <button type="button" class="t-tab" role="tab" id="gn-tab-dkim" aria-controls="gn-p-dkim" aria-selected="false" tabindex="-1">DKIM</button>
+    </div>
+    <div class="t-split">
+      <div class="t-panel">
+        <div class="t-fields" role="tabpanel" id="gn-p-dmarc" aria-labelledby="gn-tab-dmarc">
+          <div class="t-field"><fieldset class="t-radios"><legend>Policy <button type="button" class="t-i" data-tip="What receivers do with mail that fails DMARC. Start with none to collect reports, then move to quarantine and reject." aria-label="About the DMARC policy">i</button></legend><label><input type="radio" name="dm-p" value="none" checked><span>none</span></label><label><input type="radio" name="dm-p" value="quarantine"><span>quarantine</span></label><label><input type="radio" name="dm-p" value="reject"><span>reject</span></label></fieldset><p class="t-help" id="dm-p-h">Start here. Mail is delivered as usual and receivers send you reports, so you can see every service that sends as your domain.</p></div>
+          <div class="t-field"><div class="t-lbl"><label for="dm-rua">Send reports to <small>(rua)</small></label><button type="button" class="t-i" data-tip="Where receivers send daily reports about mail that uses your domain. Use a mailbox you read, or an address from a DMARC report service." aria-label="About report addresses">i</button></div><input class="t-input" id="dm-rua" type="text" inputmode="email" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="dmarc@yourcompany.com"></div>
+          <details class="t-opt" id="dm-opt"><summary>More options <svg class="t-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 9.5l5.5 5.5 5.5-5.5"/></svg></summary>
+            <div class="t-opt-in">
+              <div class="t-two">
+                <div class="t-field"><div class="t-lbl"><label for="dm-sp">Subdomain policy <small>(sp)</small></label><button type="button" class="t-i" data-tip="The policy for subdomains such as mail.yourcompany.com. Leave it the same as the main domain unless subdomains need different handling." aria-label="About the subdomain policy">i</button></div><select class="t-select" id="dm-sp"><option value="">Same as main domain</option><option value="none">none</option><option value="quarantine">quarantine</option><option value="reject">reject</option></select></div>
+                <div class="t-field"><div class="t-flr"><div class="t-lbl"><label for="dm-pct">Apply to <small>(pct)</small></label><button type="button" class="t-i" data-tip="The share of failing mail the policy applies to. Lower it to roll out quarantine or reject step by step." aria-label="About the percentage">i</button></div><output id="dm-pct-o" for="dm-pct">100%</output></div><input class="t-range" id="dm-pct" type="range" min="0" max="100" step="1" value="100" disabled><p class="t-help" id="dm-pct-h">Only applies to quarantine and reject.</p></div>
+              </div>
+              <div class="t-field"><div class="t-lbl"><label for="dm-ruf">Failure reports to <small>(ruf)</small></label><button type="button" class="t-i" data-tip="Where receivers send reports about single failed messages. Few receivers send them, and they can include message details." aria-label="About failure reports">i</button></div><input class="t-input" id="dm-ruf" type="text" inputmode="email" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Leave empty unless you need them"></div>
+              <div class="t-field"><div class="t-lbl"><label for="dm-fo">Send failure reports when <small>(fo)</small></label><button type="button" class="t-i" data-tip="Which failures trigger a failure report. It only matters when you add a ruf address." aria-label="About failure report options">i</button></div><select class="t-select" id="dm-fo"><option value="">SPF and DKIM both fail (default)</option><option value="1">SPF or DKIM fails</option><option value="d">DKIM fails</option><option value="s">SPF fails</option></select></div>
+              <div class="t-two"><fieldset class="t-radios"><legend>DKIM alignment <button type="button" class="t-i" data-tip="Relaxed lets a DKIM signature from a subdomain count for your main domain. Strict needs an exact match." aria-label="About DKIM alignment">i</button></legend><label><input type="radio" name="dm-adkim" value="r" checked><span>Relaxed</span></label><label><input type="radio" name="dm-adkim" value="s"><span>Strict</span></label></fieldset><fieldset class="t-radios"><legend>SPF alignment <button type="button" class="t-i" data-tip="Relaxed lets SPF on a subdomain count for your main domain. Strict needs an exact match." aria-label="About SPF alignment">i</button></legend><label><input type="radio" name="dm-aspf" value="r" checked><span>Relaxed</span></label><label><input type="radio" name="dm-aspf" value="s"><span>Strict</span></label></fieldset></div>
+            </div>
+          </details>
+        </div>
+        <div class="t-fields" role="tabpanel" id="gn-p-spf" aria-labelledby="gn-tab-spf" hidden>
+          <fieldset class="t-group"><legend>Services that send email for you <button type="button" class="t-i" data-tip="Every service that sends email with your address in the From line. Each one adds an include to the record." aria-label="About sending services">i</button></legend>
+            <div class="t-checks"><label class="t-check"><input type="checkbox" name="sp-inc" value="google"><span>Google Workspace</span></label><label class="t-check"><input type="checkbox" name="sp-inc" value="microsoft"><span>Microsoft 365</span></label><label class="t-check"><input type="checkbox" name="sp-inc" value="zoho"><span>Zoho Mail</span></label><label class="t-check"><input type="checkbox" name="sp-inc" value="ses"><span>Amazon SES</span></label><label class="t-check"><input type="checkbox" name="sp-inc" value="sendgrid"><span>SendGrid</span></label><label class="t-check"><input type="checkbox" name="sp-inc" value="mailgun"><span>Mailgun</span></label><label class="t-check"><input type="checkbox" name="sp-inc" value="mailchimp"><span>Mailchimp</span></label><label class="t-check"><input type="checkbox" name="sp-inc" value="hubspot"><span>HubSpot</span></label></div>
+            <details class="t-opt" id="sp-more"><summary>More services <svg class="t-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 9.5l5.5 5.5 5.5-5.5"/></svg></summary><div class="t-checks" style="margin-top:8px"><label class="t-check"><input type="checkbox" name="sp-inc" value="proton"><span>Proton Mail</span></label><label class="t-check"><input type="checkbox" name="sp-inc" value="fastmail"><span>Fastmail</span></label><label class="t-check"><input type="checkbox" name="sp-inc" value="godaddy"><span>GoDaddy email</span></label><label class="t-check"><input type="checkbox" name="sp-inc" value="postmark"><span>Postmark</span></label><label class="t-check"><input type="checkbox" name="sp-inc" value="brevo"><span>Brevo</span></label><label class="t-check"><input type="checkbox" name="sp-inc" value="mailjet"><span>Mailjet</span></label><label class="t-check"><input type="checkbox" name="sp-inc" value="sparkpost"><span>SparkPost</span></label><label class="t-check"><input type="checkbox" name="sp-inc" value="mandrill"><span>Mandrill</span></label><label class="t-check"><input type="checkbox" name="sp-inc" value="mailerlite"><span>MailerLite</span></label><label class="t-check"><input type="checkbox" name="sp-inc" value="salesforce"><span>Salesforce</span></label><label class="t-check"><input type="checkbox" name="sp-inc" value="zendesk"><span>Zendesk</span></label><label class="t-check"><input type="checkbox" name="sp-inc" value="freshdesk"><span>Freshdesk</span></label></div></details>
+          </fieldset>
+          <div class="t-field" id="sp-hub-f" hidden><div class="t-lbl"><label for="sp-hub">Your HubSpot include</label><button type="button" class="t-i" data-tip="HubSpot gives each account its own include, such as 1234567.spf03.hubspotemail.net. It is on HubSpot’s email sending domain settings page." aria-label="About the HubSpot include">i</button></div><input class="t-input" id="sp-hub" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="1234567.spf03.hubspotemail.net"></div>
+          <details class="t-opt" id="sp-opt"><summary>More options <svg class="t-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 9.5l5.5 5.5 5.5-5.5"/></svg></summary>
+            <div class="t-opt-in">
+              <div class="t-two">
+                <div class="t-field"><div class="t-lbl"><label for="sp-ip">Your server IPs</label><button type="button" class="t-i" data-tip="IP addresses of your own mail servers, one per line. IPv4 or IPv6, with or without a range." aria-label="About server IPs">i</button></div><textarea class="t-area" id="sp-ip" rows="3" spellcheck="false" placeholder="203.0.113.10"></textarea></div>
+                <div class="t-field"><div class="t-lbl"><label for="sp-other">Other includes</label><button type="button" class="t-i" data-tip="Includes from tools not listed here, such as spf.yourtool.com. The tool’s setup page shows the one to use." aria-label="About other includes">i</button></div><textarea class="t-area" id="sp-other" rows="3" spellcheck="false" placeholder="spf.yourtool.com"></textarea></div>
+              </div>
+              <div class="t-checks">
+                <div class="t-check" style="cursor:default"><input type="checkbox" id="sp-a"><label for="sp-a">Your web server (a)</label><button type="button" class="t-i" data-tip="Allows the IP addresses in your domain’s A record. Use it only if your web server sends email." aria-label="About the a mechanism">i</button></div>
+                <div class="t-check" style="cursor:default"><input type="checkbox" id="sp-mx"><label for="sp-mx">Your mail servers (mx)</label><button type="button" class="t-i" data-tip="Allows the servers in your MX records. Rarely needed with Google Workspace or Microsoft 365." aria-label="About the mx mechanism">i</button></div>
+              </div>
+              <fieldset class="t-radios"><legend>Mail from other servers <button type="button" class="t-i" data-tip="What receivers do with mail from servers not in the list. ~all marks it as suspicious. -all asks receivers to reject it, which can also block forwarded mail." aria-label="About the ending">i</button></legend><label><input type="radio" name="sp-all" value="~" checked><span>~all</span></label><label><input type="radio" name="sp-all" value="-"><span>-all</span></label></fieldset>
+            </div>
+          </details>
+        </div>
+        <div class="t-fields" role="tabpanel" id="gn-p-dkim" aria-labelledby="gn-tab-dkim" hidden>
+          <p class="t-note"><svg class="t-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5"/><path d="M12 8v.1"/></svg><span>Google Workspace and Microsoft 365 make the DKIM key for you, so copy the record from their admin console. Use this when a server or tool asks you to bring your own key.</span></p>
+          <div class="t-two">
+            <div class="t-field"><div class="t-lbl"><label for="dk-sel">Selector</label><button type="button" class="t-i" data-tip="A short name for this key, such as s1. It becomes part of the DNS host, as in s1._domainkey.yourcompany.com." aria-label="About the DKIM selector">i</button></div><input class="t-input" id="dk-sel" type="text" value="s1" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+            <fieldset class="t-radios"><legend>Key size <button type="button" class="t-i" data-tip="2048-bit is the current standard. Use 1024-bit only if your DNS host cannot store long records." aria-label="About the key size">i</button></legend><label><input type="radio" name="dk-bits" value="2048" checked><span>2048-bit</span></label><label><input type="radio" name="dk-bits" value="1024"><span>1024-bit</span></label></fieldset>
+          </div>
+          <div><button type="button" class="t-btn" id="dk-gen"><span class="t-go-l">Generate key pair</span></button></div>
+          <div class="t-key" id="dk-priv" hidden>
+            <p><b>This is your private key.</b> Anyone who has it can sign mail as your domain. Paste it only into the server or tool that signs your mail. We keep no copy, so save it before you leave this page.</p>
+            <label class="t-sr" for="dk-pem">Private key</label>
+            <textarea class="t-area" id="dk-pem" rows="6" readonly spellcheck="false"></textarea>
+            <div class="t-row2"><button type="button" class="t-btn t-btn-sm t-btn-light" id="dk-pem-copy" data-t-copy="" data-t-done="Private key copied"><svg class="t-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8.5" y="8.5" width="11" height="11" rx="2.5"/><path d="M15.5 8.5V6.5a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2"/></svg>Copy private key</button><button type="button" class="t-btn t-btn-sm t-btn-light" id="dk-pem-dl"><svg class="t-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4.5v11"/><path d="M7.5 11l4.5 4.5 4.5-4.5"/><path d="M5 19.5h14"/></svg>Download .pem</button></div>
+          </div>
+        </div>
+      </div>
+      <div class="t-card" aria-labelledby="gn-prev-t">
+        <div class="t-card-h"><h3 id="gn-prev-t">Your DMARC record</h3><span id="gn-prev-s"></span></div>
+        <div class="t-kv" id="gn-kv"></div>
+        <p class="t-say" id="gn-say"></p>
+        <div class="t-lk" id="gn-lk" hidden><span id="gn-lk-t">Counting DNS lookups…</span><div class="t-meter" id="gn-meter" data-s="pass" aria-hidden="true"><span></span></div></div>
+        <div class="t-notes" id="gn-notes"></div>
+        <div id="gn-pub"></div>
+        <div class="t-tb-row">
+          <button type="button" class="t-btn t-btn-sm" data-act="copy" id="gn-copy"><svg class="t-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8.5" y="8.5" width="11" height="11" rx="2.5"/><path d="M15.5 8.5V6.5a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2"/></svg>Copy record</button>
+          <button type="button" class="t-tb" data-act="verify"><svg class="t-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span id="gn-verify-l">Check if it’s live</span></button>
+          <button type="button" class="t-tb" data-act="share"><svg class="t-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>Share</button>
+          <button type="button" class="t-tb" data-act="download"><svg class="t-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4.5v11"/><path d="M7.5 11l4.5 4.5 4.5-4.5"/><path d="M5 19.5h14"/></svg>Download</button>
+        </div>
+      </div>
+    </div>
+    </div></details>
+    <div class="t-cta"><p id="gn-cta-t">Moving past p=none? We run cold email on separate, warmed domains, so your main domain can go to reject safely.</p><a class="t-btn t-btn-sm" href="https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&amp;utm_medium=tool&amp;utm_content=tools-dmarc-spf-dkim-generator" target="_blank" rel="noopener">Book a 30-minute call</a></div>
+    <p class="t-privacy">Records are built in this browser. Lookups go to Cloudflare DNS, or Google DNS if Cloudflare doesn’t answer. DKIM keys never leave your browser. Nothing is sent to Be Leaded.</p></div>
+    <p class="t-sr" id="gn-live" role="status" aria-live="polite"></p>
   </div>
 </section>
 <section class="section" style="padding-top:0" aria-labelledby="h-gen-copy">
@@ -459,7 +401,7 @@ mark.hit{background:#F3E7B0;color:inherit;padding:0 .15em;border-radius:3px}
 </footer>
 <a class="book-bar" hidden href="https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&amp;utm_medium=site&amp;utm_campaign=bookbar&amp;utm_content=tools-dmarc-spf-dkim-generator" target="_blank" rel="noopener" data-cta="bookbar">Book a 30-minute call.</a>
 <p class="sr-only" role="status" id="copy-status"></p>
-
-<script src="/tools/dmarc-spf-dkim-generator/generator.js?v=20261216b"></script>
+<script src="/tools/assets/tools-core.js?v=20261217a" defer></script>
+<script src="/tools/dmarc-spf-dkim-generator/app.js?v=20261217a" defer></script>
 </body>
 </html>
