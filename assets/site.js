@@ -948,15 +948,12 @@
           lab.textContent = (unit === "%" ? val + "%" : fmt(val) + (unit ? " " + unit : ""));
           r.style.setProperty("--p", ((val - r.min) / (r.max - r.min) * 100).toFixed(1) + "%");
         });
-        var P = v("prospects"), T = v("touches"), D = v("days"), E = v("perinbox"), I = v("perdomain"), R = v("reply") / 100, PS = v("positive") / 100, M = v("meet") / 100;
-        var emails = P * T, perDay = emails / D, inboxes = Math.max(1, Math.ceil(perDay / E)), domains = Math.max(1, Math.ceil(inboxes / I));
-        var replies = emails * R, positive = replies * PS, meetings = positive * M;
+        var P = v("prospects"), T = v("touches"), D = v("days"), E = v("perinbox"), I = v("perdomain");
+        var emails = P * T, perDay = D ? emails / D : 0, inboxes = Math.max(1, Math.ceil(perDay / Math.max(E, 1))), domains = Math.max(1, Math.ceil(inboxes / Math.max(I, 1)));
         var cost = inboxes * 3 + domains * 1.2;
         var set = function (k, val) { if (outs[k]) outs[k].textContent = val; };
         set("emails", fmt(emails)); set("perday", fmt(perDay)); set("inboxes", fmt(inboxes)); set("domains", fmt(domains));
-        set("replies", fmt(replies)); set("positive", fmt(positive)); set("meetings", fmt(meetings));
-        set("per1000", (meetings / Math.max(1, emails) * 1000).toFixed(1)); set("cost", "$" + fmt(cost));
-        set("prospects-echo", fmt(P));
+        set("cost", "$" + fmt(cost));
         if (grid) {
           var html = "", shown = Math.min(domains, 40), per = Math.min(I, 4);
           for (var d = 0; d < shown; d++) { html += '<span class="dom">'; for (var k = 0; k < per; k++) html += "<i></i>"; html += "</span>"; }

@@ -3091,7 +3091,7 @@ Risk: Outsourced team: Whether the firm works to your definition and lets you re
 
 A general comparison of the three models, not a ranking of any firm.
 
-Sales lead generation outsourcing sits in the outsourced column: a monthly program that books meetings for your sales team, rather than a hire or a fee for each lead. An in-house rep does things an outside team does not, such as live discovery calls inside your company and deep product knowledge built over years. The comparison above is about cost type, time to first meetings and who carries the risk. If you are weighing a hire, our guide on whether to hire an SDR or outsource (https://www.beleaded.com/blog/hire-sdr-or-outsource/) walks through that decision, and the outbound calculator (https://www.beleaded.com/tools/outbound-calculator/) sizes the inboxes, domains and meetings for a program before you start.
+Sales lead generation outsourcing sits in the outsourced column: a monthly program that books meetings for your sales team, rather than a hire or a fee for each lead. An in-house rep does things an outside team does not, such as live discovery calls inside your company and deep product knowledge built over years. The comparison above is about cost type, time to first meetings and who carries the risk. If you are weighing a hire, our guide on whether to hire an SDR or outsource (https://www.beleaded.com/blog/hire-sdr-or-outsource/) walks through that decision, and the outbound calculator (https://www.beleaded.com/tools/outbound-calculator/) sizes the inboxes and domains for a program before you start.
 
 ## How outsourced lead generation is priced
 
@@ -6681,7 +6681,9 @@ URL: https://www.beleaded.com/tools/
 
 # Free tools for cold email
 
-Two free tools. The inbox setup checker reads public DNS for SPF, DKIM, DMARC and MX. The outbound calculator sizes inboxes and domains for a program. Nothing you type into the checker is stored.
+Three free tools. The email deliverability checker and the inbox setup checker read public DNS for SPF, DKIM, DMARC and MX. The outbound calculator sizes inboxes and domains for a program. Nothing you type into a checker is stored.
+
+Open the deliverability checker (https://www.beleaded.com/tools/email-deliverability-checker/)
 
 Open the inbox setup checker (https://www.beleaded.com/tools/inbox-setup-checker/)
 
@@ -6725,7 +6727,7 @@ Free tool
 
 # Outbound calculator
 
-Move the sliders. The calculator sizes the sending infrastructure a cold email program needs and estimates the meetings it should produce, using the same rules we use to plan client programs: 25 to 50 emails per inbox a day, two or three inboxes per domain, and the reply-rate bands from the 2026 benchmark reports.
+Move the sliders. The calculator sizes the sending infrastructure a cold email program needs: emails, inboxes, domains, and a rough infrastructure cost. We plan client programs at 25 to 50 emails per inbox a day, with two or three inboxes per domain.
 
 ## Your program
 
@@ -6735,7 +6737,7 @@ Move the sliders. The calculator sizes the sending infrastructure a cold email p
 
 Each box is a sending domain. Each bar inside it is an inbox.
 
-Estimates. Replies and bounces remove people from the sequence, so real send counts run 15% to 25% under these figures. Every market is different, and we'll give you a range for yours on a call.
+These figures size the sending infrastructure. People drop out of a sequence as it runs, so live send volume is lower than this plan.
 
 ## How the math works
 
@@ -6748,10 +6750,6 @@ Hunter's 2025 data found inboxes sending 20 to 49 emails a day replied 27% above
 **Why two or three inboxes per domain?**
 
 Domain reputation is shared by every inbox on it. Keeping each domain at 100 to 150 cold emails a day limits the damage if one has a bad week, and stays far below Gmail's 5,000-a-day bulk sender line.
-
-**Where do the reply and meeting rates come from?**
-
-Instantly's 2026 benchmark report puts the average reply rate at 3.43% of emails sent, with the top quartile above 5.5%. See the cold email benchmarks guide.
 
 **What isn't in the cost?**
 
@@ -16445,7 +16443,7 @@ A count of booked conversations is not written down until the market has been re
 
 
 Programs start from $2,000 a month. See pricing (https://www.beleaded.com/pricing/).
-Estimate the plan in the calculator (https://www.beleaded.com/tools/outbound-calculator/)
+Size the inboxes and domains (https://www.beleaded.com/tools/outbound-calculator/)
 
 What is the difference between demand generation and lead generation?
 Demand generation builds interest with your market. Lead generation turns that interest into conversations. We run both toward booked calls.
