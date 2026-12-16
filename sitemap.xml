@@ -279,7 +279,7 @@
   </url>
   <url>
     <loc>https://www.beleaded.com/tools/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -294,6 +294,31 @@
   </url>
   <url>
     <loc>https://www.beleaded.com/tools/email-deliverability-checker/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.beleaded.com/tools/dmarc-spf-dkim-generator/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.beleaded.com/tools/spam-word-checker/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.beleaded.com/tools/email-header-analyzer/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.beleaded.com/tools/subject-line-tester/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.beleaded.com/tools/linkedin-sms-character-counter/</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
