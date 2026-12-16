@@ -2456,7 +2456,29 @@
     });
   }
 
+  /* Headline sheen and button shine start when the closing band is on screen. */
+  function setupCtaSheen(scope) {
+    var reduce = document.documentElement.classList.contains("reduce");
+    scope.querySelectorAll(".cta-band .cta-card:not([data-sheen])").forEach(function (card) {
+      card.setAttribute("data-sheen", "");
+      if (reduce || !("IntersectionObserver" in window)) {
+        card.classList.add("is-seen");
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        var i;
+        for (i = 0; i < entries.length; i++) {
+          if (!entries[i].isIntersecting) continue;
+          entries[i].target.classList.add("is-seen");
+          io.unobserve(entries[i].target);
+        }
+      }, { threshold: 0.4, rootMargin: "0px 0px -6% 0px" });
+      io.observe(card);
+    });
+  }
+
   function initPage(scope) {
+    setupCtaSheen(scope);
     setupRotator(scope);
     setupClock(scope);
     setupReveals(scope);
