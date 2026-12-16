@@ -166,10 +166,15 @@
             <div class="drop-item"><a href="/guides/martal-group-alternatives/" data-nav="martal-alt"><strong>Martal Group alternatives</strong></a><span>When you need meetings, not a closer</span></div>
             <div class="drop-item"><a href="/guides/best-appointment-setting-companies/" data-nav="appt-co"><strong>Appointment setting companies</strong></a><span>Seven companies, with a best-for line</span></div>
             <div class="drop-item"><a href="/guides/cold-email-agency-pricing/" data-nav="pricing-guide"><strong>Cold email agency pricing</strong></a><span>What $2,000 a month includes</span></div>
-            <div class="drop-item"><a href="/tools/" data-nav="tools"><strong>All tools</strong></a><span>Deliverability checker, inbox setup, and calculator</span></div>
+            <div class="drop-item"><a href="/tools/" data-nav="tools"><strong>All tools</strong></a><span>Checkers, generators, and a calculator</span></div>
             <div class="drop-item"><a href="/tools/outbound-calculator/" data-nav="calculator"><strong>Outbound calculator</strong></a><span>Size the inboxes and domains</span></div>
             <div class="drop-item"><a href="/tools/inbox-setup-checker/" data-nav="inbox-checker"><strong>Inbox setup checker</strong></a><span>Check SPF, DKIM, DMARC and MX</span></div>
             <div class="drop-item"><a href="/tools/email-deliverability-checker/" data-nav="deliverability-checker" aria-current="page"><strong>Email deliverability checker</strong></a><span>SPF, DKIM, DMARC, MX and BIMI</span></div>
+            <div class="drop-item"><a href="/tools/dmarc-spf-dkim-generator/" data-nav="dmarc-generator"><strong>DMARC, SPF and DKIM generator</strong></a><span>Build the DNS records</span></div>
+            <div class="drop-item"><a href="/tools/spam-word-checker/" data-nav="spam-checker"><strong>Spam word checker</strong></a><span>Phrases in cold email copy</span></div>
+            <div class="drop-item"><a href="/tools/email-header-analyzer/" data-nav="header-analyzer"><strong>Email header analyzer</strong></a><span>SPF, DKIM and DMARC results</span></div>
+            <div class="drop-item"><a href="/tools/subject-line-tester/" data-nav="subject-tester"><strong>Subject line tester</strong></a><span>Length, preview, and phrase checks</span></div>
+            <div class="drop-item"><a href="/tools/linkedin-sms-character-counter/" data-nav="char-counter"><strong>LinkedIn and SMS counter</strong></a><span>Character limits and SMS segments</span></div>
             <div class="drop-item"><a href="/glossary/" data-nav="glossary"><strong>Glossary</strong></a><span>35 terms, defined plainly</span></div>
             <div class="drop-item"><a href="/faq/" data-nav="faq"><strong>FAQ</strong></a><span>The questions we hear on first calls</span></div>
           </div>
@@ -217,7 +222,7 @@
     <p>SPF is a TXT record on the domain that lists the servers allowed to send mail for it. Publish one record, and end it with ~all or -all. More than one SPF record, or more than 10 DNS lookups inside it, can make receivers ignore the check.</p>
     <p>DKIM is a public key in DNS. The sender signs each message, and the receiver checks that signature against the key at selector._domainkey.yourdomain. This checker tries common selector names. A provider can use a name that is not on that list.</p>
     <p>DMARC is a TXT record at _dmarc. A DMARC lookup shows the policy: p=none only monitors, p=quarantine treats failing mail as spam, and p=reject blocks it. rua is where aggregate reports go. The From domain still has to align with the domain that passes SPF or DKIM.</p>
-    <p>BIMI can show a logo beside authenticated mail. It is optional, and it does not fix SPF, DKIM, or DMARC. The setup steps, alignment, and the mistakes that fail an otherwise careful record are in the <a href="/blog/spf-dkim-dmarc-for-cold-email/">SPF, DKIM and DMARC guide</a> and the <a href="/cold-email-deliverability/">cold email deliverability guide</a>.</p>
+    <p>BIMI can show a logo beside authenticated mail. It is optional, and it does not fix SPF, DKIM, or DMARC. If a record is missing, the <a href="/tools/dmarc-spf-dkim-generator/">DMARC, SPF and DKIM generator</a> builds a replacement in the browser. After a test send, <a href="/tools/email-header-analyzer/">paste the headers</a> to read the result the receiving server wrote. The setup steps are in the <a href="/blog/spf-dkim-dmarc-for-cold-email/">SPF, DKIM and DMARC guide</a> and the <a href="/cold-email-deliverability/">cold email deliverability guide</a>.</p>
   </div>
 </section>
 
@@ -324,6 +329,11 @@
           <li><a href="/tools/outbound-calculator/">Outbound calculator</a></li>
           <li><a href="/tools/inbox-setup-checker/">Inbox setup checker</a></li>
           <li><a href="/tools/email-deliverability-checker/">Email deliverability checker</a></li>
+          <li><a href="/tools/dmarc-spf-dkim-generator/">DMARC, SPF and DKIM generator</a></li>
+          <li><a href="/tools/spam-word-checker/">Spam word checker</a></li>
+          <li><a href="/tools/email-header-analyzer/">Email header analyzer</a></li>
+          <li><a href="/tools/subject-line-tester/">Subject line tester</a></li>
+          <li><a href="/tools/linkedin-sms-character-counter/">LinkedIn and SMS counter</a></li>
           <li><a href="/glossary/">Glossary</a></li>
           <li><a href="/faq/">FAQ</a></li>
           <li><a href="/privacy/">Privacy policy</a></li>
@@ -353,6 +363,6 @@
 <a class="book-bar" hidden href="https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&amp;utm_medium=site&amp;utm_campaign=bookbar&amp;utm_content=tools-email-deliverability-checker" target="_blank" rel="noopener" data-cta="bookbar">Book a 30-minute call.</a>
 <p class="sr-only" role="status" id="copy-status"></p>
 
-<script src="/tools/email-deliverability-checker/check.js?v=20261216a"></script>
+<script src="/tools/email-deliverability-checker/check.js?v=20261216b"></script>
 </body>
 </html>

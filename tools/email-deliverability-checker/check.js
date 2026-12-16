@@ -416,6 +416,19 @@
       grid.appendChild(art);
     }
     root.appendChild(grid);
+    var next = document.createElement("p");
+    next.className = "checker-note";
+    var genLink = document.createElement("a");
+    genLink.href = "/tools/dmarc-spf-dkim-generator/";
+    genLink.textContent = "Generate the missing record";
+    var headerLink = document.createElement("a");
+    headerLink.href = "/tools/email-header-analyzer/";
+    headerLink.textContent = "Paste your headers to see what the receiving server decided";
+    next.appendChild(genLink);
+    next.appendChild(document.createTextNode(". "));
+    next.appendChild(headerLink);
+    next.appendChild(document.createTextNode("."));
+    root.appendChild(next);
     var cta = document.createElement("div");
     cta.className = "checker-cta";
     cta.setAttribute("data-cta-kind", kind);
