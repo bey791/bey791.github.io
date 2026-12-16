@@ -1912,8 +1912,8 @@ html .calendly-overlay button.calendly-popup-close:focus-visible{outline:2px sol
   box-shadow:0 1px 0 rgba(255,255,255,.55) inset,0 22px 44px -30px rgba(17,18,4,.38);
 }
 .cta-band .cta-card > h2{
-  grid-column:1;grid-row:1;align-self:center;
-  max-width:none;margin:0;
+  grid-column:1;grid-row:1;align-self:center;justify-self:start;
+  width:fit-content;max-width:100%;margin:0;
   font-family:var(--display);font-weight:620;
   font-size:clamp(1.45rem,1.05rem + .9vw,1.85rem);
   line-height:1.12;letter-spacing:-.03em;
@@ -1990,7 +1990,7 @@ html .calendly-overlay button.calendly-popup-close:focus-visible{outline:2px sol
   color:var(--paper);border:0;white-space:nowrap;
   background-color:#111204;
   background-image:linear-gradient(105deg,transparent 0%,transparent 46%,rgba(255,255,255,.3) 50%,transparent 54%,transparent 100%);
-  background-size:200% 100%;background-repeat:no-repeat;background-position:100% 0;
+  background-size:300% 100%;background-repeat:no-repeat;background-position:100% 0;
   box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 10px 22px -14px rgba(17,18,4,.55);
   transition:box-shadow .2s ease,background-color .2s ease;
 }
@@ -2024,13 +2024,13 @@ html .calendly-overlay button.calendly-popup-close:focus-visible{outline:2px sol
   @supports ((background-clip:text) or (-webkit-background-clip:text)){
     .cta-band .cta-card > h2{
       background-image:linear-gradient(105deg,#111204 0%,#111204 46%,#F4FFE0 50%,#111204 54%,#111204 100%);
-      background-size:200% 100%;background-repeat:no-repeat;background-position:100% 50%;
+      background-size:300% 100%;background-repeat:no-repeat;background-position:100% 50%;
       -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;
-      animation:ctaSheen 4.2s cubic-bezier(.45,0,.2,1) infinite;
+      animation:ctaSheen 4.4s linear infinite;
     }
   }
   .cta-band .cta-card .btn,
-  .cta-band .cta-card .btn-dark{animation:ctaBtnShine 4.2s cubic-bezier(.45,0,.2,1) infinite}
+  .cta-band .cta-card .btn-dark{animation:ctaBtnShine 4.4s linear infinite}
   html.js .cta-band .cta-card:not(.is-seen) > h2,
   html.js .cta-band .cta-card:not(.is-seen) .btn{animation-play-state:paused}
 }
@@ -2043,8 +2043,11 @@ html .calendly-overlay button.calendly-popup-close:focus-visible{outline:2px sol
   .cta-band .cta-card .cta-mark{animation:ctaMarkDrift 18s ease-in-out infinite alternate}
 }
 .cta-band .cta-card:focus-within{box-shadow:0 1px 0 rgba(255,255,255,.55) inset,0 0 0 3px color-mix(in srgb,var(--on-lime) 18%,transparent),0 22px 44px -30px rgba(17,18,4,.38)}
-@keyframes ctaSheen{0%,16%{background-position:100% 50%}48%,100%{background-position:0% 50%}}
-@keyframes ctaBtnShine{0%,16%{background-position:100% 0}48%,100%{background-position:0% 0}}
+/* 300% image, band centred at 50%. 100% sits fully left of the text and 0% fully right,
+   so the hold and the loop reset both show plain ink. The move is ~3.4s; the band crosses
+   the letters in ~1.8s and is gone for ~2.6s. */
+@keyframes ctaSheen{0%{background-position:100% 50%}78%{background-position:0% 50%}100%{background-position:0% 50%}}
+@keyframes ctaBtnShine{0%{background-position:100% 0}78%{background-position:0% 0}100%{background-position:0% 0}}
 @keyframes ctaMarkDrift{from{translate:0 0}to{translate:-10px 8px}}
 .cta-band .cta-card[data-light]::after{
   background:radial-gradient(300px circle at var(--sx,50%) var(--sy,50%),rgba(255,255,255,.55),transparent 70%);
@@ -2060,7 +2063,7 @@ html .calendly-overlay button.calendly-popup-close:focus-visible{outline:2px sol
   .cta-band .cta-card > p:not(.cta-note),
   .cta-band .cta-card > p.cta-note,
   .cta-band .cta-card > .btn{grid-column:1;grid-row:auto;max-width:none;justify-self:stretch}
-  .cta-band .cta-card > h2{font-size:clamp(1.4rem,1.15rem + 1.6vw,1.7rem)}
+  .cta-band .cta-card > h2{width:fit-content;max-width:100%;justify-self:start;font-size:clamp(1.4rem,1.15rem + 1.6vw,1.7rem)}
   .cta-band .cta-card > .cta-row,
   .cta-band .cta-card .cta-primary{
     display:flex;flex-direction:column;align-items:stretch;gap:10px;
