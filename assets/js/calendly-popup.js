@@ -31,7 +31,6 @@ var calendlyWaiters = [];
 var calendlyScrollY = 0;
 var calendlyHtmlOverflow = "";
 var calendlyOpener = null;
-var calendlyCursorState = null;
 var calendlySawOverlay = false;
 var calendlyCloseReady = false;
 var calendlyObserver = null;
@@ -153,26 +152,6 @@ function setCalendlyInert(on) {
   }
 }
 
-function holdCalendlyCursor() {
-  calendlyCursorState = {
-    has: root.classList.contains("has-cursor"),
-    on: root.classList.contains("cur-on")
-  };
-    window.blCur = true;
-  root.classList.remove("has-cursor");
-  root.classList.remove("cur-on");
-}
-
-function restoreCalendlyCursor() {
-  var state = calendlyCursorState;
-  if (state) {
-    root.classList.toggle("has-cursor", !!state.has);
-    root.classList.toggle("cur-on", !!state.on);
-  }
-  calendlyCursorState = null;
-    window.blCur = false;
-}
-
 function pinCalendlyBody(y) {
   var body = document.body;
   var sw = window.innerWidth - document.documentElement.clientWidth;
@@ -205,7 +184,6 @@ function beginCalendlyUi(opener) {
   if (root.classList.contains("bl-cal-open")) return;
   y = window.scrollY || window.pageYOffset || 0;
   calendlyScrollY = y;
-  holdCalendlyCursor();
   pinCalendlyBody(y);
   setCalendlyInert(true);
   ensureCalendlyObserver();
@@ -230,7 +208,6 @@ function endCalendlyUi() {
   });
   window.scrollTo({ top: y, left: 0, behavior: "instant" });
   setCalendlyInert(false);
-  restoreCalendlyCursor();
   opener = calendlyOpener;
   calendlyOpener = null;
   calendlyCloseReady = false;

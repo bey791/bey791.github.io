@@ -785,61 +785,6 @@
   }
 
 
-  /* ---------------- Custom cursor ---------------- */
-  function setupCursor() {
-    if (reduce || isSmall() || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
-    var dot = document.createElement("div"); dot.className = "cur";
-    var ring = document.createElement("div"); ring.className = "cur-ring";
-    var viz = document.createElement("div"); viz.className = "cur-viz";
-    var label = document.createElement("span"); label.className = "cur-label";
-    viz.appendChild(label); ring.appendChild(viz);
-    document.body.appendChild(dot); document.body.appendChild(ring);
-    root.classList.add("has-cursor");
-    var x = -100, y = -100, rx = -100, ry = -100, raf = 0, seen = false;
-    function loop() {
-      raf = 0; rx += (x - rx) * 0.34; ry += (y - ry) * 0.34;
-      dot.style.transform = "translate(" + x + "px," + y + "px)";
-      ring.style.transform = "translate(" + rx.toFixed(1) + "px," + ry.toFixed(1) + "px)";
-      if (Math.abs(x - rx) > 0.2 || Math.abs(y - ry) > 0.2) raf = requestAnimationFrame(loop);
-    }
-    document.addEventListener("pointermove", function (e) {
-      if (window.blCur) return;
-      if (!seen) {
-        x = e.clientX; y = e.clientY; rx = e.clientX; ry = e.clientY;
-        dot.style.transform = "translate(" + x + "px," + y + "px)";
-        ring.style.transform = "translate(" + rx.toFixed(1) + "px," + ry.toFixed(1) + "px)";
-        seen = true;
-      } else {
-        x = e.clientX; y = e.clientY;
-      }
-      root.classList.add("cur-on");
-      var t = e.target;
-      var hot = t.closest ? t.closest("a, button, [role=tab], summary, label.sw, input[type=range], [data-cursor]") : null;
-      var lab = "";
-      if (hot) { var lh = hot.closest("[data-cursor]"); if (lh) lab = lh.getAttribute("data-cursor") || ""; }
-      ring.classList.toggle("on", !!hot);
-      ring.classList.toggle("lbl", !!lab);
-      if (label.textContent !== lab) label.textContent = lab;
-      var dark = t.closest ? t.closest(".on-night, .machine, .call, .board, .btn-dark, .li-msg.out, .bubble.out, .t-agent, .mini-bub.out, .monogram") : null;
-      ring.classList.toggle("dark", !!dark); dot.classList.toggle("dark", !!dark);
-      if (!raf) raf = requestAnimationFrame(loop);
-    });
-    document.addEventListener("pointerdown", function () { ring.classList.add("down"); });
-    document.addEventListener("pointerup", function () { ring.classList.remove("down"); });
-    document.documentElement.addEventListener("mouseleave", function () { root.classList.remove("cur-on"); });
-    document.documentElement.addEventListener("mouseenter", function (e) {
-      if (window.blCur) return;
-      if (!seen) return;
-      x = e.clientX; y = e.clientY; rx = e.clientX; ry = e.clientY;
-      dot.style.transform = "translate(" + x + "px," + y + "px)";
-      ring.style.transform = "translate(" + rx.toFixed(1) + "px," + ry.toFixed(1) + "px)";
-      root.classList.add("cur-on");
-    });
-    window.addEventListener("pageshow", function (event) {
-      if (event.persisted) { seen = false; root.classList.remove("cur-on"); }
-    });
-  }
-
   /* ---------------- Cursor light on dark surfaces, shine on lime ---------------- */
   function setupLights(scope) {
     if (holdMotion() || !window.matchMedia("(hover: hover)").matches) return;
@@ -2503,7 +2448,7 @@
     onScroll();
   }
 
-  /* Let the headline paint before canvas setup, reveal measurements, and the cursor. */
+  /* Let the headline paint before canvas setup and reveal measurements. */
   function afterFirstPaint(fn) {
     if (window.requestAnimationFrame) requestAnimationFrame(function () { requestAnimationFrame(fn); });
     else setTimeout(fn, 16);
@@ -2539,14 +2484,12 @@
     };
     window.addEventListener("hashchange", route);
     afterFirstPaint(function () {
-      setupCursor();
       setupLights(document);
       setupCopy(document);
       route();
     });
   } else {
     afterFirstPaint(function () {
-      setupCursor();
       setupLights(document);
       initPage(document);
     });
@@ -3260,7 +3203,7 @@
     if (window.blCalendlyOpen) return fn && fn();
     if (!blS) {
       blS = document.createElement("script");
-      blS.src = "/assets/js/calendly-popup.js?v=20261021c";
+      blS.src = "/assets/js/calendly-popup.js?v=20261216c";
       blS.addEventListener("error", function () { blBad = 1; });
       document.head.appendChild(blS);
     }
