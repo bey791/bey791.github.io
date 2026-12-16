@@ -216,9 +216,10 @@ Be Leaded offers MailerLite setup, migration to MailerLite, newsletters in Maile
 - [Agencies, white label](https://www.beleaded.com/industries/marketing-agencies-white-label/): outbound and newsletter production under the agency's brand
 
 ## Tools and reference
-- [Tools](https://www.beleaded.com/tools/): free cold email tools, including the inbox setup checker and the outbound calculator
-- [Outbound calculator](https://www.beleaded.com/tools/outbound-calculator/): free tool that sizes inboxes, domains and expected meetings for a cold email program
+- [Tools](https://www.beleaded.com/tools/): free cold email tools, including the email deliverability checker, the inbox setup checker and the outbound calculator
+- [Outbound calculator](https://www.beleaded.com/tools/outbound-calculator/): free tool that sizes emails, inboxes, domains and infrastructure cost for a cold email program. It does not estimate replies or meetings.
 - [Inbox setup checker](https://www.beleaded.com/tools/inbox-setup-checker/): free browser check of SPF, DKIM, DMARC and MX for a domain. Nothing is stored.
+- [Email deliverability checker](https://www.beleaded.com/tools/email-deliverability-checker/): free browser check of MX, SPF, DKIM, DMARC and BIMI. SPF, DKIM and DMARC checker with a DMARC lookup. Nothing is stored.
 - [Glossary](https://www.beleaded.com/glossary/): 35 outbound and email marketing terms defined plainly
 - [FAQ](https://www.beleaded.com/faq/): answers to the questions we hear on first calls
 - [Contact](https://www.beleaded.com/contact/): book a 30-minute call or email sales@beleaded.com
