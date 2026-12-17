@@ -1293,6 +1293,9 @@ input[type="range"].rng:focus-visible{outline:3px solid var(--signal);outline-of
 
 /* Nav spacing at mid widths */
 @media (min-width:1021px) and (max-width:1200px){.nav-link,.nav-drop>button{padding:9px 9px;font-size:14.5px}.nav-cta .btn{padding:10px 16px}}
+/* Keep the Free Tools nav link on one line at desktop widths */
+@media (min-width:1021px){.nav-link,.nav-drop>button{white-space:nowrap}}
+@media (min-width:1021px) and (max-width:1100px){.nav-link,.nav-drop>button{padding-left:6px;padding-right:6px}}
 .h3-look{font-family:var(--text);font-size:1.05rem;font-weight:600;letter-spacing:-.01em;line-height:1.3}
 
 /* ==========================================================================
