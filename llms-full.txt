@@ -6791,6 +6791,472 @@ Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=bel
 
 ---
 
+URL: https://www.beleaded.com/tools/email-deliverability-checker/
+
+- Home
+- Tools
+- Email deliverability checker
+
+Free tool
+
+# Email deliverability checker
+
+Free SPF, DKIM and DMARC checker. Type your domain and press Check. You get every DNS record on the domain, a pass or fail on each email record, and the fix in plain English. It runs in your browser, and nothing is sent to Be Leaded.
+
+Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=hero&utm_content=tools-email-deliverability-checker)
+
+## A free email deliverability checker from Be Leaded
+
+The Be Leaded email deliverability checker is a free tool that looks up the SPF, DKIM and DMARC records for any domain, plus MX and BIMI, and explains each fix in plain English. Type a domain or an email address and press Check. There is no signup and no account.
+
+SPF is followed through every include, so you see how many of the 10 allowed DNS lookups the record uses. DMARC shows the published policy and the address that gets reports. DKIM is tried against a list of selectors that common mail providers use. Every record is marked pass, warning or fail and the domain is then placed in one of four lanes: inbox, inbox at risk, spam or rejected, judged from those DNS records alone.
+
+If you are comparing free deliverability tools, this one answers the DNS part of the question: are SPF, DKIM and DMARC published and valid for the domain? It does not send a test message or measure where mail lands. When a record is missing, the Be Leaded record generator (https://www.beleaded.com/tools/dmarc-spf-dkim-generator/) writes one, and the header analyzer (https://www.beleaded.com/tools/email-header-analyzer/) reads the verdict a receiver stamped on a test send.
+
+## What SPF, DKIM and DMARC are
+
+SPF is a TXT record on the domain that lists the servers allowed to send mail for it. Publish one record, and end it with ~all or -all. More than one SPF record, or more than 10 DNS lookups inside it, can make receivers ignore the check.
+
+DKIM is a public key in DNS. The sender signs each message, and the receiver checks that signature against the key at selector._domainkey.yourdomain. This checker tries common selector names. A provider can use a name that is not on that list.
+
+DMARC is a TXT record at _dmarc. A DMARC lookup shows the policy: p=none only monitors, p=quarantine treats failing mail as spam, and p=reject blocks it. rua is where aggregate reports go. The From domain still has to align with the domain that passes SPF or DKIM.
+
+BIMI can show a logo beside authenticated mail. It is optional, and it does not fix SPF, DKIM, or DMARC. If a record is missing, the DMARC, SPF and DKIM generator (https://www.beleaded.com/tools/dmarc-spf-dkim-generator/) builds a replacement in the browser. After a test send, paste the headers (https://www.beleaded.com/tools/email-header-analyzer/) to read the result the receiving server wrote. The setup steps are in the SPF, DKIM and DMARC guide (https://www.beleaded.com/blog/spf-dkim-dmarc-for-cold-email/) and the cold email deliverability guide (https://www.beleaded.com/cold-email-deliverability/).
+
+## FAQ
+
+**What does this email deliverability checker look at?**
+
+It reads public DNS for MX, SPF, DMARC, common DKIM selectors, and BIMI. The lookup runs in your browser. Nothing is sent to Be Leaded.
+
+**What is a DMARC lookup?**
+
+A DMARC lookup reads the TXT record at _dmarc on the domain. The policy is p=none, which only monitors, p=quarantine, or p=reject. rua is the address that receives aggregate reports.
+
+**Does a pass mean mail will reach the inbox?**
+
+A pass means these DNS records look right. Inbox placement still depends on the list, the copy, the volume, and the domain's reputation.
+
+**Why does DKIM say not found when mail is signed?**
+
+The checker tries a list of common selectors. A provider can use a custom selector this list does not include. That result is a warning, not proof that DKIM is missing.
+
+**Is BIMI required for cold email?**
+
+No. BIMI displays a logo in some inboxes. It does not make SPF, DKIM, or DMARC pass, and a missing BIMI record is not treated as a failure here.
+
+**Is this email deliverability checker free to use?**
+
+Yes. Be Leaded offers it free with no signup, no account and no email address asked for. You enter a domain and the check runs in your browser against public DNS through the Cloudflare and Google resolvers.
+
+**How do I check SPF, DKIM and DMARC records for my domain for free?**
+
+Enter the domain, or any email address on it, in the box above and press Check. The checker reads the SPF record and counts its DNS lookups, reads the DMARC policy at _dmarc and tries common DKIM selectors. Each record gets a pass, warning or fail with the fix written out.
+
+**Which free email deliverability tools should a cold email team use?**
+
+A practical free set covers three jobs: a DNS check of the sending domain's SPF, DKIM and DMARC records, a read of the headers on a delivered message and a review of the copy. Be Leaded offers one free browser tool for each job: this checker, the email header analyzer and the spam word checker.
+
+**Does this checker test inbox placement or blocklists?**
+
+No. It reads DNS records only. It does not send a message, query blocklists or report which folder a test email reached. Use it to confirm authentication is in place, then watch bounces and replies from real sends.
+
+## Want these records set up for you?
+
+Thirty minutes with the founder. You'll leave with a clear picture of your market, what a campaign would look like and what it would cost.
+
+Or email sales@beleaded.com
+
+Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=bookbar&utm_content=tools-email-deliverability-checker)
+
+---
+
+URL: https://www.beleaded.com/tools/dmarc-spf-dkim-generator/
+
+- Home
+- Tools
+- DMARC, SPF and DKIM generator
+
+Free tool
+
+# Free DMARC, SPF and DKIM record generator
+
+Type your domain and press Generate. We read what it publishes now and give you the SPF and DMARC records it should have, plus the steps to turn on DKIM, ready to copy into your DNS host. Nothing is sent to Be Leaded.
+
+Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=hero&utm_content=tools-dmarc-spf-dkim-generator)
+
+## Be Leaded's free generator for DMARC, SPF and DKIM records
+
+Be Leaded built this free record generator for teams setting up a sending domain, including a new cold email domain. It reads what the domain publishes today, writes the SPF and DMARC TXT records it should carry and compares them with the live record. There is no signup.
+
+For SPF, tick each service that sends mail with your address and the include list is built for you. For DMARC, pick a policy of none, quarantine or reject and add the mailbox for aggregate reports. For DKIM, the page makes a 2048 bit or 1024 bit RSA key pair with WebCrypto, so the private key never leaves your computer and only the public half goes into DNS.
+
+Once the records are published, paste the domain into our email deliverability checker (https://www.beleaded.com/tools/email-deliverability-checker/) to confirm that receivers can read them.
+
+## What to publish, and where
+
+A domain is allowed one SPF record: one TXT record that starts with v=spf1. Adding a second record, instead of editing the first, makes receivers return a permerror. Mechanisms that cause a DNS lookup are include, a, mx, exists, and redirect. Nested includes count toward the same limit of 10. ip4 and ip6 do not. This page counts the nested includes through public DNS and stops at a depth of 5.
+
+DMARC is a TXT record on the host _dmarc. p=none asks receivers to keep delivering mail and, when rua is set, to send aggregate reports. p=quarantine and p=reject ask them to treat or refuse failures. Start at p=none until the reports show that your own mail aligns.
+
+The DKIM public key is the p= value, published at selector._domainkey. The private key signs mail. Google Workspace and Microsoft 365 create that pair in their admin consoles, so this generator is for a mail server you run or a sender that asks you to paste a key. 2048 bits is the default. Google's sender guidelines ask for at least 1024.
+
+HubSpot's email authentication guide (https://knowledge.hubspot.com/marketing-email/manage-email-authentication-in-hubspot) (updated November 17, 2026) does not publish one include for every account. The value on the connection screen looks like include:123456.spf03.hubspotemail.net. Zoho Mail's SPF help (https://www.zoho.com/mail/help/adminconsole/spf-configuration.html) (updated October 1, 2026) says include:zohomail.com, and include:one.zoho.com when several Zoho services send. include:zoho.com is the older, broader name.
+
+Check the published records with the email deliverability checker (https://www.beleaded.com/tools/email-deliverability-checker/). After a test message, read the receiver's decision in the email header analyzer (https://www.beleaded.com/tools/email-header-analyzer/). The setup steps are in the SPF, DKIM and DMARC guide (https://www.beleaded.com/blog/spf-dkim-dmarc-for-cold-email/) and the deliverability guide (https://www.beleaded.com/cold-email-deliverability/).
+
+## FAQ
+
+**What is a DMARC record?**
+
+A DMARC record is one TXT record at _dmarc on the domain. It tells receivers what to do when a message fails SPF or DKIM alignment: p=none monitors, p=quarantine treats the failure as spam, and p=reject asks them to refuse it. rua is the mailbox that receives aggregate reports.
+
+**Why can a domain have only one SPF record?**
+
+Receivers look for TXT records that start with v=spf1. Two of them can make the check return a permerror, so the record is ignored. Add a sending service by editing the existing record.
+
+**Where do I publish the record?**
+
+At the DNS host for the domain, as a TXT record. SPF goes on the domain itself, often entered as @. DMARC goes on the host _dmarc. DKIM goes on selector._domainkey. If a box is limited to 255 characters, split a long DKIM value into adjacent quoted strings. They are still one record.
+
+**Does the DKIM private key leave the browser?**
+
+No. The key pair is created with the browser's WebCrypto API and stays on this computer. Copy the private key into the mail server, then leave the page. This site does not receive it. Google Workspace and Microsoft 365 create DKIM keys in their own admin consoles.
+
+**Is the DMARC record generator free?**
+
+Yes. It is free with no signup and no account. Records are built in your browser, and nothing you type is sent to Be Leaded.
+
+**Can I generate SPF and DKIM records for a new cold email domain?**
+
+Yes. Tick the services that will send for the domain to build the SPF include list, then generate a DKIM key pair and publish the public key at the selector you chose. A brand new domain still needs its inboxes warmed up before it sends cold email at volume.
+
+**Which DMARC policy should a new domain start with?**
+
+Many senders start at p=none, which only collects reports, and move to quarantine or reject once those reports show their real mail passing. The generator writes any of the three policies along with the address where aggregate reports should go.
+
+**How do I confirm the new records are working?**
+
+Publish them at your DNS host, give the change time to spread and then check the domain with the Be Leaded email deliverability checker. It reads SPF, DKIM and DMARC from public DNS and flags any record that is still missing or broken.
+
+## Want these records set up and checked for you?
+
+Thirty minutes with the founder. You'll leave with a clear picture of your market, what a campaign would look like and what it would cost.
+
+Or email sales@beleaded.com
+
+Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=bookbar&utm_content=tools-dmarc-spf-dkim-generator)
+
+---
+
+URL: https://www.beleaded.com/tools/email-header-analyzer/
+
+- Home
+- Tools
+- Email header analyzer
+
+Free tool
+
+# Free email header analyzer
+
+Paste the headers from any email and press Analyze. You see whether SPF, DKIM and DMARC passed and every server the email went through, in plain English. Nothing is uploaded.
+
+Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=hero&utm_content=tools-email-header-analyzer)
+
+## A free email header analyzer from Be Leaded
+
+The Be Leaded email header analyzer is free and needs no signup. Paste the full headers of a message you received and it lays out the SPF, DKIM and DMARC results the receiving server recorded, whether SPF and DKIM align with the From domain and every server hop the message took on its way in.
+
+All parsing happens in your browser. The headers are not uploaded and the tool makes no DNS lookups, so it reports the verdict the receiver already reached instead of testing the records again. To test the records themselves, run the sending domain through the Be Leaded email deliverability checker (https://www.beleaded.com/tools/email-deliverability-checker/).
+
+## How to read the result
+
+The line that matters is Authentication-Results, added by the server that received the mail. It records spf=, dkim=, and dmarc= as that server decided them. If that header is missing, the page uses ARC-Authentication-Results, and for SPF it can fall back to Received-SPF.
+
+Relaxed alignment compares the organizational domain, the registrable domain plus a short list of two-part suffixes such as co.uk and com.au. SPF aligns when the Return-Path domain and the From domain share that domain. DKIM aligns when d= on the signature does. A pass on SPF or DKIM can still sit next to a failed alignment, and DMARC fails in that case.
+
+Received lines are listed newest first, which is the order they appear in the header. The gap between timestamps is the delay from the hop below. A clock that runs behind shows a negative gap. X-Spam-Status, X-Spam-Flag, and X-MS-Exchange-Organization-SCL are shown as written, with no score attached.
+
+Folded lines, the ones that start with a space or a tab, are joined to the header above them before anything is read. A blank line is treated as the end of the headers, so a pasted body is ignored. If a check failed, build a replacement in the record generator (https://www.beleaded.com/tools/dmarc-spf-dkim-generator/) and compare the domain in the deliverability checker (https://www.beleaded.com/tools/email-deliverability-checker/). The field guide is SPF, DKIM and DMARC for cold email (https://www.beleaded.com/blog/spf-dkim-dmarc-for-cold-email/).
+
+## FAQ
+
+**What should I paste?**
+
+The full original headers. In Gmail, open the message, choose the three-dot menu, and choose Show original. In Outlook on the web, open the message and choose View, then View message details. The headers are the lines before the blank line that starts the body.
+
+**Does this upload the email?**
+
+No. The text stays in the browser. Nothing is sent to Be Leaded, and this tool does not look up DNS.
+
+**Which result is the receiver's decision?**
+
+The first Authentication-Results header that names SPF, DKIM, or DMARC. That is the check the receiving server wrote. A signature can still be present in DKIM-Signature when that header has no dkim result, and the page says the result is missing.
+
+**What does alignment mean here?**
+
+Relaxed alignment. SPF aligns when the Return-Path domain and the From domain share an organizational domain. DKIM aligns when d= does. A subdomain of the From domain still aligns. DMARC needs at least one of SPF or DKIM to pass and align.
+
+**Is this email header analyzer free?**
+
+Yes. You do not sign up or log in to use it. Parsing runs in the browser, so the header text stays on your device.
+
+**Can it show SPF, DKIM and DMARC results from a Gmail or Outlook message?**
+
+Yes, as long as you paste the original headers. In Gmail that is Show original, and in Outlook on the web it is message details. The analyzer reads the Authentication-Results header the receiver added and lists pass or fail for SPF, DKIM and DMARC.
+
+**Why can DMARC fail when SPF passes?**
+
+DMARC also needs alignment. SPF can pass for a Return-Path domain that does not share an organizational domain with the From address, and if DKIM does not align either, DMARC fails. The analyzer marks alignment for SPF and DKIM so you can see which one broke.
+
+**Does the header analyzer check blocklists or sender reputation?**
+
+No. It only reads the header text you paste. It does not query DNS, blocklists or any reputation service.
+
+## Header showing failures?
+
+Thirty minutes with the founder. You'll leave with a clear picture of your market, what a campaign would look like and what it would cost.
+
+Or email sales@beleaded.com
+
+Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=bookbar&utm_content=tools-email-header-analyzer)
+
+---
+
+URL: https://www.beleaded.com/tools/spam-word-checker/
+
+- Home
+- Tools
+- Spam word checker
+
+Free tool
+
+# Free spam word checker for cold email
+
+Paste your email and press Check. Words from public spam-word lists light up, with a tip on what to write instead, plus a count of capitals, links and merge tags. It doesn't give a spam score or predict inbox placement.
+
+Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=hero&utm_content=tools-spam-word-checker)
+
+## Be Leaded's free spam word checker, built for cold email
+
+Be Leaded's spam word checker is a free tool for cold email copy, with no signup. Paste a subject and body and it highlights phrases that public spam word lists from HubSpot and Mailmeteor flag, gives a tip on plainer wording for each one and counts capitals, links and merge tags.
+
+It also shows a Flesch-Kincaid reading grade, and drafts stay in your browser. It gives no spam score and no inbox prediction, because filters weigh authentication, list quality, volume and sender reputation as well as wording. For the sending domain, use the deliverability checker (https://www.beleaded.com/tools/email-deliverability-checker/) from the same free toolset.
+
+## What the list is, and what it is not
+
+Filters used to lean on words. They now weigh authentication, the list, volume, complaints, and whether anyone replies. A phrase on this list is not a verdict. The phrases are the ones public lists still group as commonly associated with spam filtering, drawn from HubSpot's spam trigger words (https://blog.hubspot.com/marketing/email-spam-trigger-words) and Mailmeteor's spam word list (https://mailmeteor.com/blog/spam-words). The list here is a short categorized set, not those articles, and it is not exhaustive.
+
+"Quick question" is not on the list. It is ordinary cold-email language, even when it is a weak subject. Words such as order, click, and sale are left off too, because a normal business email uses them. "Free", "guarantee", "act now", and "buy now" are on the list because those lists call them out.
+
+The other lines are facts about the draft: ALL-CAPS words, exclamation marks, links, public URL shorteners (bit.ly, tinyurl.com, t.co, and a few others), an empty body, a body that is only a link, subject length, unfilled merge tags, word count, and a Flesch-Kincaid grade computed from sentences, words, and syllables. The grade describes the text. It is not a score.
+
+Authentication still decides whether the receiver will trust the message at all. Check the domain with the email deliverability checker (https://www.beleaded.com/tools/email-deliverability-checker/). Copy patterns are in why cold emails go to spam (https://www.beleaded.com/blog/cold-emails-going-to-spam/) and the cold email templates (https://www.beleaded.com/blog/cold-email-templates/).
+
+## FAQ
+
+**Does this tell me if the email will land in spam?**
+
+No. It highlights phrases public lists have associated with spam filtering, and it counts facts such as links and capitalization. Inbox placement also depends on authentication, the list, volume, and reputation. This page does not turn any of that into a score.
+
+**Where does the phrase list come from?**
+
+From public lists published by HubSpot and Mailmeteor, grouped into urgency, money and offers, hype, pressure, finance and medical claims, and bulk-mail phrasing. It is not a copy of either article, it is not exhaustive, and it is not a description of how Gmail or Outlook filters mail today.
+
+**Should the word free come out?**
+
+If it is doing the work of a pitch, say what the reader gets instead. A short cold email often does not need the word. The highlight is a prompt to rewrite, not a rule that the word is forbidden.
+
+**What is the reading grade?**
+
+A Flesch-Kincaid grade level computed in the browser. Short text makes the number unstable. It describes how dense the sentences are. It is not a spam score.
+
+**How can I check a cold email for spam trigger words for free?**
+
+Paste the subject and body into the subject and body boxes near the top and press Check my email. Flagged phrases light up where they sit, with a tip for each one. The check is free, runs in your browser and needs no signup.
+
+**Is this spam word checker made for cold email?**
+
+Yes. It takes the subject and the body as separate fields, counts links and merge tags such as {{first_name}} and flags phrasing that public lists tie to bulk mail.
+
+**Does the checker save my email?**
+
+Drafts are kept in this browser's local storage so you can come back to them. They are not sent to Be Leaded.
+
+**What other free tools help a cold email land?**
+
+Be Leaded also offers a free subject line tester for the line readers see first and a free email deliverability checker that reads the authentication records of the sending domain. Used with this checker, they cover the copy and the setup.
+
+## Want copy and a sending setup that land in the inbox?
+
+Thirty minutes with the founder. You'll leave with a clear picture of your market, what a campaign would look like and what it would cost.
+
+Or email sales@beleaded.com
+
+Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=bookbar&utm_content=tools-spam-word-checker)
+
+---
+
+URL: https://www.beleaded.com/tools/subject-line-tester/
+
+- Home
+- Tools
+- Subject line tester
+
+Free tool
+
+# Free email subject line tester
+
+Type a subject line and press Test. You see it in Gmail, Outlook and iPhone Mail, with a pass or check on length, capitals, punctuation, emoji, spam-list phrases and merge tags. It doesn't predict open rates.
+
+Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=hero&utm_content=tools-subject-line-tester)
+
+## A free cold email subject line tester from Be Leaded
+
+The Be Leaded subject line tester is free with no signup. Type a subject, add preview text and a sender name if you want them, and see how the line looks in Gmail, Outlook and iPhone Mail mockups before a campaign goes out.
+
+Every test reviews length, capital letters, punctuation, emoji, phrases from public spam word lists and unfilled merge tags and marks each rule as a pass or a check. It does not score the line or forecast opens. Run the body copy through the Be Leaded spam word checker (https://www.beleaded.com/tools/spam-word-checker/) as well.
+
+## Cold email subject line ideas
+
+These are static templates, not a generated list. Fill the blanks with something that is true of that recipient. A bracket left in the subject is an unfilled merge tag, and the tester flags it.
+
+- Their company: {{company}} and outbound
+
+- A detail you can point at: the {{detail}} on your site
+
+- A question with a name in it: {{first_name}}, who owns {{topic}}?
+
+- A peer: how {{peer}} handles {{topic}}
+
+- A real event: {{company}}'s {{event}}
+
+- Short: {{company}}
+
+The phone mockup keeps about 35 characters and the desktop mockup about 60, then an ellipsis. Preview text is placed after the subject, which is how many inboxes show a preheader. A newsletter can skip a personalization tag. A cold email subject usually names the company or one detail.
+
+The phrase check uses the same list as the spam word checker (https://www.beleaded.com/tools/spam-word-checker/). Length, personalization, and the lines that have stopped working are discussed in cold email subject lines (https://www.beleaded.com/blog/cold-email-subject-lines/) and the templates (https://www.beleaded.com/blog/cold-email-templates/). Newsletter programs are on the newsletter agency (https://www.beleaded.com/newsletter-agency/) page.
+
+## FAQ
+
+**Does this predict an open rate?**
+
+No. It shows the character count, the word count, two approximate inbox cutoffs, and a pass or check on each rule. It does not estimate opens, replies, or inbox placement.
+
+**Why do the mockups cut the text off?**
+
+A phone lock screen shows about 35 characters and a desktop inbox about 60. Those numbers are approximate and vary by app, font, and whether the preview text is sharing the line.
+
+**What is preview text?**
+
+The snippet some inboxes show after the subject. Paste the preheader you set in the sending tool. The mockup places it after the subject and then truncates the combined line.
+
+**Are the subject ideas generated?**
+
+No. They are six static templates with blanks. Replace each blank with a fact you could show someone. Leave a bracket in and the tester flags it as an unfilled merge tag.
+
+**How do I test a cold email subject line for free?**
+
+Type it into the box at the top and press Test. You see the line in three inbox mockups with a character count and a word count and each rule is marked so you can fix it before the campaign goes out. No account is needed.
+
+**What subject line length works for cold email?**
+
+There is no single right number. The tester shows roughly where a phone lock screen and a desktop inbox cut the line, at about 35 and 60 characters, so you can keep the point of the subject ahead of the cutoff.
+
+**Does the tester flag spam words in a subject line?**
+
+Yes. It checks the subject against the same public phrase list the Be Leaded spam word checker uses, which draws on lists from HubSpot and Mailmeteor.
+
+**Can I preview the subject with preview text and a sender name?**
+
+Yes. Open Add preview text and sender name under the box. The mockups then show the sender, the subject and the preheader together, trimmed where each inbox would trim them.
+
+## Want subject lines and copy written and sent for you?
+
+Thirty minutes with the founder. You'll leave with a clear picture of your market, what a campaign would look like and what it would cost.
+
+Or email sales@beleaded.com
+
+Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=bookbar&utm_content=tools-subject-line-tester)
+
+---
+
+URL: https://www.beleaded.com/tools/linkedin-sms-character-counter/
+
+- Home
+- Tools
+- LinkedIn and SMS counter
+
+Free tool
+
+# Free LinkedIn and SMS character counter
+
+Type or paste your message. It checks the length against LinkedIn's connection note, InMail and post limits and shows how many SMS parts it takes, as you type. Limits were checked on LinkedIn's help pages on December 16, 2026.
+
+Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=hero&utm_content=tools-linkedin-sms-character-counter)
+
+## A free LinkedIn character counter and SMS segment calculator from Be Leaded
+
+Be Leaded's LinkedIn and SMS character counter is free and needs no signup. Type a message once and it measures the length against the LinkedIn connection note, InMail subject, InMail body and post limits, and it works out how many SMS segments the text needs in GSM-7 or UCS-2.
+
+Counts update as you type, and the text stays in your browser. The LinkedIn limits come from LinkedIn Help, and the SMS math follows the 3GPP rules for GSM-7 and UCS-2, including extension characters that take two places.
+
+## The limits, and where they are written
+
+Connection notes: Personalize invitations to connect (https://www.linkedin.com/help/linkedin/answer/a563153) says each message can be up to 200 characters. That page gives Premium members more invitations, not a longer note. An older page, Differences between InMail and personalized invitations (https://www.linkedin.com/help/linkedin/answer/a6239760), still says Premium notes can be 300 characters. This counter uses 200, from the page LinkedIn updated more recently.
+
+InMail: Send an InMail Message (https://www.linkedin.com/help/linkedin/answer/a546814/send-an-inmail-message) says 200 characters in the subject and 2,000 in the body. InMail character limits (https://www.linkedin.com/help/linkedin/answer/a411986) still says 1,900 in the body. This counter uses 2,000. Posts: Post and share updates (https://www.linkedin.com/help/linkedin/answer/a528176) says 3,000 characters. Messages to connections (https://www.linkedin.com/help/linkedin/answer/a541865) does not publish a character limit, so the message field counts characters and does not draw an over-limit line.
+
+LinkedIn fields count Unicode code points, so one emoji is one character here. A family emoji joined with zero-width joiners is several code points. LinkedIn's own box can differ if it counts UTF-16 units or graphemes.
+
+SMS follows 3GPP TS 23.040 (https://www.etsi.org/deliver/etsi_ts/123000_123099/123040/19.00.00_60/ts_123040v190000p.pdf) clause 9.2.3.24.1. One GSM-7 message holds 160 characters, because 140 octets is 160 septets. A concatenated message uses a 6-octet header, which leaves 153 septets per segment. UCS-2 holds 70 characters, then 67 per segment. The GSM 7-bit alphabet and its extension table are in 3GPP TS 23.038. Extension characters, including €, [, ], {, }, \, ^, ~, and |, count as two septets. One character outside that alphabet, including an emoji, switches the whole message to UCS-2, and an emoji outside the Basic Multilingual Plane counts as two UCS-2 characters.
+
+Notes and message length are part of LinkedIn outreach messages (https://www.beleaded.com/blog/linkedin-outreach-messages/). Segment length and shorteners are part of SMS compliance (https://www.beleaded.com/blog/sms-marketing-compliance/).
+
+## FAQ
+
+**How are characters counted?**
+
+LinkedIn fields count Unicode code points, so one emoji is one character. SMS counts GSM-7 septets or UCS-2 characters. An emoji outside the GSM alphabet switches the whole message to UCS-2, and many emoji count as two UCS-2 characters.
+
+**What are the LinkedIn limits on this page?**
+
+Connection notes 200, InMail subject 200, InMail body 2,000, and posts 3,000, from LinkedIn Help pages checked on December 16, 2026. An older InMail page says 1,900 for the body, and an older invitation page says Premium notes can be 300. LinkedIn's messaging help does not publish a limit for messages to connections.
+
+**How many characters fit in one SMS?**
+
+160 in GSM-7, or 70 in UCS-2. After the first segment, GSM-7 segments hold 153 and UCS-2 segments hold 67. Square brackets, braces, the euro sign, and a few other characters are in the GSM extension table and count as two even though the message stays GSM-7.
+
+**Will a message over one segment be blocked?**
+
+This page does not know that. It counts segments and characters. Carriers and LinkedIn apply their own rules on top of the length.
+
+**What is the character limit for a LinkedIn connection request note?**
+
+This counter uses 200 characters for a connection note, the figure LinkedIn Help gave when the limits were checked. Type the note into the box above to see its length against that limit.
+
+**How do I calculate how many SMS segments a message uses?**
+
+Paste the text into the counter. It detects whether the message fits GSM-7 or needs UCS-2, counts characters under the 3GPP rules for that encoding and shows the segment count. A single emoji outside the GSM alphabet can move the whole message to UCS-2, which makes each segment shorter.
+
+**Is this LinkedIn and SMS counter free?**
+
+Yes. There is nothing to install and no signup. The count runs in your browser as you type, and the message is not sent to Be Leaded.
+
+**Does the counter cover LinkedIn messages to existing connections?**
+
+It shows a row for LinkedIn messages. LinkedIn does not publish a limit for them, so the counter reports the length without judging it against a limit.
+
+## Want LinkedIn and SMS outreach run for you?
+
+Thirty minutes with the founder. You'll leave with a clear picture of your market, what a campaign would look like and what it would cost.
+
+Or email sales@beleaded.com
+
+Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=bookbar&utm_content=tools-linkedin-sms-character-counter)
+
+---
+
 URL: https://www.beleaded.com/faq/
 
 - Home
