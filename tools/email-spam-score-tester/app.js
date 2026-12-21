@@ -46,9 +46,14 @@
   function formatRemaining(ms){
     if (ms <= 0) return 'Expired';
     const sec = Math.floor(ms / 1000);
-    const m = Math.floor(sec / 60);
+    const totalMin = Math.floor(sec / 60);
+    if (totalMin >= 60) {
+      const h = Math.floor(totalMin / 60);
+      const m = totalMin % 60;
+      return h + 'h ' + m + 'm';
+    }
     const s = sec % 60;
-    return m + ':' + String(s).padStart(2, '0');
+    return totalMin + ':' + String(s).padStart(2, '0');
   }
 
   function buildSummaryText(data){
