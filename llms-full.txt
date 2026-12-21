@@ -7367,6 +7367,86 @@ Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=bel
 
 ---
 
+URL: https://www.beleaded.com/tools/ai-search-readiness-grader/
+
+- Home
+- Tools
+- AI search readiness grader
+
+# AI search readiness grader
+
+See if GPTBot, PerplexityBot and ClaudeBot can read your site. Grades robots.txt, llms.txt and JSON-LD schema from A to F and compares a rival head to head.
+
+Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=hero&utm_content=tools-ai-search-readiness-grader)
+
+## How this AI search readiness grader works
+
+Queries public robots.txt, /llms.txt, homepage JSON-LD schema and crawl hygiene signals on our live lookup server, grades the domain from 0 to 100 (A to F) and generates a shareable scorecard and dev fix checklist.
+
+Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=bookbar&utm_content=tools-ai-search-readiness-grader)
+
+---
+
+URL: https://www.beleaded.com/tools/outbound-stack-spy/
+
+- Home
+- Tools
+- Outbound stack spy
+
+# Outbound stack spy
+
+Detect any domain's email provider, CRM, marketing automation, website platform and DNS deliverability risk from public DNS and homepage signals.
+
+Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=hero&utm_content=tools-outbound-stack-spy)
+
+## How this outbound stack spy works
+
+Inspects live MX, SPF, DMARC, verification TXT records, CNAMEs and public homepage signals on our lookup server, groups detected tools into six categories and exports a prospect brief or Stack X-Ray PNG card.
+
+Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=bookbar&utm_content=tools-outbound-stack-spy)
+
+---
+
+URL: https://www.beleaded.com/tools/dmarc-lookup/
+
+- Home
+- Tools
+- DMARC lookup
+
+# DMARC lookup
+
+Look up the live _dmarc TXT record for any domain. Inspect policy, subdomain policy, DKIM and SPF alignment, reporting addresses, syntax errors and organizational domain fallback.
+
+Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=hero&utm_content=tools-dmarc-lookup)
+
+## How this DMARC lookup works
+
+Runs a live DNS TXT query against _dmarc.<domain>, parses all 11 RFC 7489 tags, flags missing records, monitoring-only policies and syntax errors, and builds a shareable DMARC scorecard.
+
+Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=bookbar&utm_content=tools-dmarc-lookup)
+
+---
+
+URL: https://www.beleaded.com/tools/spf-lookup/
+
+- Home
+- Tools
+- SPF lookup
+
+# SPF lookup
+
+Check the live SPF TXT record for any domain. Expand recursive includes, count DNS lookups and void lookups against the 10 lookup RFC 7208 limit and spot PermErrors.
+
+Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=hero&utm_content=tools-spf-lookup)
+
+## How this SPF lookup works
+
+Queries live TXT records for v=spf1, recursively resolves every include, a, mx and redirect mechanism, checks lookup and void-lookup limits and exports a shareable SPF scorecard.
+
+Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=bookbar&utm_content=tools-spf-lookup)
+
+---
+
 URL: https://www.beleaded.com/faq/
 
 - Home

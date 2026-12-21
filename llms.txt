@@ -238,6 +238,10 @@ Be Leaded offers MailerLite setup, migration to MailerLite, newsletters in Maile
 - [Reverse DNS and FCrDNS checker](https://www.beleaded.com/tools/reverse-dns-checker/): free live PTR and forward-confirmed reverse DNS check for any IP or domain, with a plain-English deliverability assessment. No signup.
 - [Domain age checker](https://www.beleaded.com/tools/domain-age-checker/): free live RDAP and WHOIS domain age check showing creation date, expiry, registrar, nameservers and cold email readiness. No signup.
 - [Email spam score tester](https://www.beleaded.com/tools/email-spam-score-tester/): free live SpamAssassin email tester that generates a unique test address, checks real SPF, DKIM and DMARC auth and returns a rule-by-rule score and fix list. No signup.
+- [AI search readiness grader](https://www.beleaded.com/tools/ai-search-readiness-grader/): free live check of robots.txt AI crawler access (GPTBot, OAI-SearchBot, PerplexityBot, ClaudeBot), llms.txt, JSON-LD schema and crawl hygiene with A to F grading and head-to-head competitor comparison. No signup.
+- [Outbound stack spy](https://www.beleaded.com/tools/outbound-stack-spy/): free live X-ray of any domain's email provider, CRM, marketing automation, website and DNS deliverability risk from public DNS and homepage signals. No signup.
+- [DMARC lookup](https://www.beleaded.com/tools/dmarc-lookup/): free live _dmarc TXT lookup showing policy, subdomain policy, DKIM and SPF alignment, reporting addresses, syntax errors and organizational domain fallback. No signup.
+- [SPF lookup](https://www.beleaded.com/tools/spf-lookup/): free live SPF lookup that expands recursive includes and counts DNS lookups and void lookups against the 10 lookup RFC 7208 limit. No signup.
 - [Glossary](https://www.beleaded.com/glossary/): 35 outbound and email marketing terms defined plainly
 - [FAQ](https://www.beleaded.com/faq/): answers to the questions we hear on first calls
 - [Contact](https://www.beleaded.com/contact/): book a 30-minute call or email sales@beleaded.com
