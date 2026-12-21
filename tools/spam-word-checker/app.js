@@ -151,12 +151,12 @@
   }
   function cta(A) {
     var t;
-    if (A.empty) t = "We write and send cold email for B2B teams, from the first draft to warmed inboxes.";
-    else if (A.tags.length) t = "Sending sequences with merge fields? We set up, test and send outbound for B2B teams, so nothing goes out half-filled.";
-    else if (A.n >= 4) t = "Rewriting a lot of these? We write and send cold email for B2B teams, from copy to warmed inboxes.";
-    else if (A.n) t = "Want a second pair of eyes on your cold email? We write and send outbound for B2B teams.";
-    else t = "No trigger words. The other half is sending: we set up domains, inboxes and warmup for B2B outreach.";
-    $("sw-cta-t").textContent = t;
+    if (A.empty) t = "Paste a draft to check it. After the scan, book a spam-trigger rewrite review of these results.";
+    else if (A.tags.length) t = "This draft still has unfilled merge tags. Book a spam-trigger rewrite review of these results before the sequence goes out.";
+    else if (A.n >= 4) t = "Several spam-list phrases lit up in this draft. Book a spam-trigger rewrite review of these results.";
+    else if (A.n) t = "A few phrases sit on public spam-word lists. Book a spam-trigger rewrite review of these results.";
+    else t = "No trigger words in this draft. Book a spam-trigger rewrite review of these results if you want a second read on the copy and the send.";
+    B.paintCta($("sw-cta"), SLUG, t, "results");
   }
   function schedule() { if (!rafId) rafId = (w.requestAnimationFrame || setTimeout)(render); }
 
@@ -248,7 +248,7 @@
     }
     var a = t.getAttribute("data-act");
     if (a === "check") { runCheck(); return; }
-    if (a === "example") { load(EXAMPLE.s, EXAMPLE.b, "since the example loaded"); runCheck(); B.track("tool_use", { tool_name: SLUG, action: "example" }); }
+    if (a === "example") { load(EXAMPLE.s, EXAMPLE.b, "since the example loaded"); runCheck(); }
     else if (a === "new") { snapshot(false); checked = false; load("", ""); sub.focus(); }
     else if (a === "clear") { H.clear(); paintRecent(); B.toast("Drafts cleared from this browser"); }
     else if (a === "copy" && cur && !cur.empty) { B.copy(report()).then(function (ok) { B.toast(ok ? "Report copied" : "Copy failed"); }); snapshot(true); }
@@ -282,7 +282,7 @@
       box.classList.remove("is-scan");
     }, B.reduced() ? 0 : 1100);
     snapshot(true);
-    B.track("tool_check", { tool_name: SLUG, action: "check" });
+    B.ran(SLUG, { action: "check" });
   }
 
   /* ---------- start ---------- */

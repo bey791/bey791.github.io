@@ -4,7 +4,7 @@
   var B = w.BLT, C = w.CharCounter, $ = function (id) { return d.getElementById(id); };
   var inp = $("ct-in"), out = $("ct-out"), live = $("ct-live");
   if (!B || !C || !inp) return;
-  var SLUG = "linkedin-sms-character-counter", e = B.esc, H = B.hist("counter"), lastSeg = 0, saveT, liveT;
+  var SLUG = "linkedin-sms-character-counter", e = B.esc, H = B.hist("counter"), lastSeg = 0, saveT, liveT, used = false;
   var ORDER = ["connection", "inmail-subject", "inmail-body", "post", "message", "sms"];
   var EXAMPLE = "Hi Priya, saw your team is hiring two SDRs. We help B2B teams book meetings with cold email, so your new reps start with a warm pipeline. Worth a quick chat next week?";
   function shell() {
@@ -13,7 +13,7 @@
       return '<div class="t-trow" id="ct-r-' + k + '"><div class="t-tsum"><span class="t-b"></span><span><span class="t-tname">' + e(f.label) + " " + B.tip(f.note, f.label) + '</span><span class="t-cnt"><b></b><span></span><span class="t-meter"><span></span></span></span>' + (k === "sms" ? '<span class="t-segs" aria-hidden="true"></span>' : "") + "</span><span></span></div></div>";
     }).join("") + "</div>" +
       '<div class="t-tb-row" style="margin-top:10px"><button type="button" class="t-tb" data-act="copy">' + B.icon("copy") + 'Copy text</button><button type="button" class="t-tb" data-act="clear-text">' + B.icon("again") + "Clear</button></div>" +
-      '<div class="t-cta"><p>Writing LinkedIn notes and SMS at volume? We run LinkedIn and email outreach for B2B teams.</p><a class="t-btn t-btn-sm" href="' + B.cta(SLUG) + '" target="_blank" rel="noopener">Book a 30-minute call</a></div>' +
+      B.resultCta(SLUG, "Counts are in. Book an outbound pipeline review of these results.", { id: "ct-cta", hidden: true }) +
       '<p class="t-privacy">LinkedIn counts are Unicode characters. SMS counts follow GSM-7 and UCS-2 segment rules. The count runs in this browser and nothing is sent to Be Leaded.</p></div>';
   }
   function paint() {
@@ -47,6 +47,12 @@
     });
     var cp = Array.from(text).length, wd = text.trim() ? text.trim().split(/\s+/).length : 0;
     $("ct-stat").textContent = cp + (cp === 1 ? " character, " : " characters, ") + wd + (wd === 1 ? " word" : " words");
+    var box = $("ct-cta") || out.querySelector(".t-cta");
+    if (box) {
+      if (any) B.paintCta(box, SLUG, "Counts are in. Book an outbound pipeline review of these results.", "results");
+      else box.hidden = true;
+    }
+    if (any && !used) { used = true; B.ran(SLUG, { action: "count" }); }
     clearTimeout(liveT); liveT = setTimeout(function () { if (any) live.textContent = cp + " characters."; }, 1200);
     clearTimeout(saveT); saveT = setTimeout(function () { if (text.trim()) { H.add({ k: "last", t: Date.now(), v: text.slice(0, 5000) }); } }, 1500);
   }
@@ -57,7 +63,7 @@
     var t = ev.target.closest && ev.target.closest("[data-act]");
     if (!t || !($("ct").contains(t) || out.contains(t))) return;
     var a = t.getAttribute("data-act");
-    if (a === "example") { inp.value = EXAMPLE; paint(); inp.focus(); B.track("tool_use", { tool_name: SLUG, action: "example" }); }
+    if (a === "example") { inp.value = EXAMPLE; paint(); inp.focus(); }
     else if (a === "last") { var x = H.all()[0]; if (x) { inp.value = x.v; paint(); } }
     else if (a === "copy") B.copy(inp.value).then(function (ok) { B.toast(ok ? "Text copied" : "Copy failed"); });
     else if (a === "clear-text") { inp.value = ""; lastSeg = 0; paint(); inp.focus(); }

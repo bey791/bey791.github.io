@@ -79,7 +79,7 @@
       '<div class="t-table t-dns"><div class="t-dr is-h"><span>Hop</span><span>From</span><span>To server</span><span>Delay</span></div>' +
       (hops.length ? hops.map(function (h, i) { return '<div class="t-dr"><span class="t-dt">' + (i + 1) + '</span><span class="t-dn">' + e(h.from || "Unknown") + '</span><span class="t-dv">' + e(h.by || "Unknown") + '</span><span class="t-dl">' + e(h.delay ? "+" + h.delay : i ? "" : "Start") + "</span></div>"; }).join("") : '<div class="t-dr"><span class="t-dv">No Received lines found.</span></div>') + "</div>" +
       '<h3 class="t-h2">Sender details</h3><div class="t-kv">' + kv("From", r.from) + kv("Return-Path", r.returnPath) + kv("Reply-To", r.replyTo) + kv("Message-ID", r.messageId) + (r.markers.length ? r.markers.map(function (m) { return kv(m.name, m.value); }).join("") : "") + "</div>" +
-      '<div class="t-cta"><p>' + e(dm === "pass" ? "Authentication passed. If this still lands in spam, volume and sending reputation are the usual cause. We run warmed, separate domains for B2B outreach." : "Authentication failed or is missing on this email. We set up SPF, DKIM and DMARC on outreach domains before anything sends.") + '</p><a class="t-btn t-btn-sm" href="' + B.cta(SLUG) + '" target="_blank" rel="noopener">Book a 30-minute call</a></div>' +
+      B.resultCta(SLUG, dm === "pass" ? "Authentication passed on this email. Book a DNS teardown of these results if it still lands in spam." : "Authentication failed or is missing on this email. Book a DNS teardown of these results.") +
       '<p class="t-privacy">Headers are read in this browser and never uploaded. Recent analyses stay in this browser.</p></div>';
     cur = r;
     var res = out.firstChild;
@@ -94,7 +94,7 @@
     H.add({ k: (r.messageId || r.subject || "x") + "|" + (r.date || ""), t: Date.now(), s: r.subject || "", raw: raw.slice(0, 30000) });
     paintRecent();
     live.textContent = "SPF " + (r.spf.label || "missing") + ". DKIM " + (r.dkim.label || "missing") + ". DMARC " + (r.dmarc.label || "missing") + ". " + hops.length + " hops.";
-    B.track("tool_check", { tool_name: SLUG, outcome: r.dmarc.result || "none" });
+    B.ran(SLUG, { outcome: r.dmarc.result || "none" });
   }
   go.addEventListener("click", function () { analyze(inp.value); });
   inp.addEventListener("focus", function () { B.load(JPATH); }, { once: true });
@@ -104,7 +104,7 @@
     if (!t || !($("hd").contains(t) || out.contains(t))) return;
     if (t.hasAttribute("data-restore")) { var x = H.all().filter(function (y) { return y.k === t.getAttribute("data-restore"); })[0]; if (x && x.raw) { inp.value = x.raw; analyze(x.raw); } return; }
     var a = t.getAttribute("data-act");
-    if (a === "sample") { inp.value = SAMPLE; analyze(SAMPLE); B.track("tool_use", { tool_name: SLUG, action: "sample" }); }
+    if (a === "sample") { inp.value = SAMPLE; analyze(SAMPLE); }
     else if (a === "clear") { H.clear(); paintRecent(); B.toast("History cleared"); }
     else if (a === "copy" && cur) B.copy(report(cur)).then(function (ok) { B.toast(ok ? "Report copied" : "Copy failed"); });
     else if (a === "download" && cur) B.download("email-header-analysis.txt", report(cur));

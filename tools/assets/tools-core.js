@@ -166,8 +166,41 @@
   function when(t) {
     try { return new Date(t).toLocaleString(undefined, { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" }); } catch (e) { return new Date(t).toISOString(); }
   }
-  function cta(slug) { return "https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=tool&utm_content=tools-" + slug; }
+  function cta(slug, position) {
+    position = position || "results";
+    return "https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=tool&utm_campaign=" + encodeURIComponent(position) + "&utm_content=tools-" + encodeURIComponent(slug);
+  }
   function track(name, p) { try { if (typeof w.gtag === "function") w.gtag("event", name, p || {}); } catch (e) {} }
+  /* A completed tool run. tool_check stays for existing reports; tool_use is the funnel event. */
+  function ran(slug, extra) {
+    extra = extra || {};
+    extra.tool_name = extra.tool_name || slug;
+    track("tool_check", extra);
+    track("tool_use", extra);
+  }
+  function resultCta(slug, text, opt) {
+    opt = opt || {};
+    var pos = opt.position || "results";
+    var id = opt.id ? ' id="' + esc(opt.id) + '"' : "";
+    var hid = opt.hidden ? " hidden" : "";
+    var pid = opt.textId ? ' id="' + esc(opt.textId) + '"' : "";
+    return '<div class="t-cta"' + id + hid + "><p" + pid + ">" + esc(text) + '</p><a class="t-btn t-btn-sm" href="' + cta(slug, pos) + '" target="_blank" rel="noopener" data-cta="' + esc(pos) + '" data-tool="' + esc(slug) + '" data-cta-position="' + esc(pos) + '">Book a 15-min teardown of these results</a></div>';
+  }
+  function paintCta(el, slug, text, position) {
+    if (!el) return;
+    position = position || "results";
+    var p = el.querySelector("p");
+    if (p && text != null) p.textContent = text;
+    var a = el.querySelector("a");
+    if (a) {
+      a.href = cta(slug, position);
+      a.setAttribute("data-cta", position);
+      a.setAttribute("data-tool", slug);
+      a.setAttribute("data-cta-position", position);
+      a.textContent = "Book a 15-min teardown of these results";
+    }
+    el.hidden = false;
+  }
 
   var ICONS = {
     check: '<path d="M5 12.5l4.2 4.2L19 7"/>',
@@ -242,6 +275,6 @@
   w.BLT = {
     dns: dns, txt: txt, txtJoin: txtJoin, pool: pool, hist: hist, params: params, setParams: setParams,
     copy: copy, toast: toast, download: download, load: load, reduced: reduced, esc: esc, ago: ago, when: when,
-    cta: cta, track: track, icon: icon, tip: tip, badge: badge, tipHide: tipHide
+    cta: cta, track: track, ran: ran, resultCta: resultCta, paintCta: paintCta, icon: icon, tip: tip, badge: badge, tipHide: tipHide
   };
 })(window, document);
