@@ -3091,6 +3091,20 @@
         if (audience) clickParams.audience = audience;
       }
       if (slot) clickParams.cta_slot = slot;
+      try {
+        var toolNameClick = a.getAttribute("data-tool") || "";
+        if (!toolNameClick) {
+          var pathClick = location.pathname || "";
+          if (pathClick === "/tools/" || pathClick === "/tools") toolNameClick = "tools";
+          else {
+            var toolMatch = pathClick.match(/^\/tools\/([^/]+)\/?$/);
+            if (toolMatch) toolNameClick = toolMatch[1];
+          }
+        }
+        if (toolNameClick) clickParams.tool_name = toolNameClick;
+        var ctaPosClick = a.getAttribute("data-cta-position") || cta || campaignOf(a.getAttribute("href") || a.href) || "";
+        if (ctaPosClick) clickParams.cta_position = ctaPosClick;
+      } catch (errToolClick) {}
       gtag("event", isCal ? "book_call_click" : "email_click", clickParams);
     }
     if (!isCal) return;
@@ -3100,6 +3114,18 @@
       var fields = { position: position, page_path: pagePath };
       if (cta) fields.cta = cta;
       if (slot) fields.cta_slot = slot;
+      try {
+        var toolNameCta = a.getAttribute("data-tool") || "";
+        if (!toolNameCta) {
+          if (pagePath === "/tools/" || pagePath === "/tools") toolNameCta = "tools";
+          else {
+            var toolMatchCta = String(pagePath || "").match(/^\/tools\/([^/]+)\/?$/);
+            if (toolMatchCta) toolNameCta = toolMatchCta[1];
+          }
+        }
+        if (toolNameCta) fields.tool_name = toolNameCta;
+        fields.cta_position = a.getAttribute("data-cta-position") || cta || position;
+      } catch (errToolCta) {}
       try {
         var ftCta = blReadFirstTouch();
         if (ftCta && ftCta.traffic_class) fields.traffic_class = ftCta.traffic_class;

@@ -248,13 +248,13 @@
   }
   function ctaFor(R, dom) {
     var t;
-    if (R.mx.nx) t = "Setting up a new sending domain? We build the full mail setup for outreach: MX, SPF, DKIM and DMARC.";
-    else if (R.spf.s === "fail") t = "SPF is broken on " + dom + ". We fix authentication and set up warmed sending inboxes, so your main domain stays safe.";
-    else if (R.dkim.s === "fail" || R.dkim.unknown) t = "No working DKIM key on " + dom + "? We set up signing on every inbox and warm them before anything sends.";
-    else if (R.dmarc.s === "fail") t = "Missing DMARC? We set up SPF, DKIM and DMARC and warm your inboxes for you.";
-    else if (R.mx.s === "fail") t = "No MX records means replies bounce. We set up the full mail stack for outreach domains.";
-    else if (R.dmarc.policy === "none") t = "DMARC is still monitor-only on " + dom + ". We set up separate outreach domains so you can tighten this one safely.";
-    else t = "Records look right. Planning cold email? We send from separate domains so " + dom + " stays clean.";
+    if (R.mx.nx) t = "No mail setup showed up for " + dom + ". Book a DNS teardown of these results to walk through MX, SPF, DKIM and DMARC.";
+    else if (R.spf.s === "fail") t = "SPF is broken on " + dom + ". Book a DNS teardown of these results.";
+    else if (R.dkim.s === "fail" || R.dkim.unknown) t = "No working DKIM key showed up on " + dom + ". Book a DNS teardown of these results.";
+    else if (R.dmarc.s === "fail") t = "DMARC is missing on " + dom + ". Book a DNS teardown of these results.";
+    else if (R.mx.s === "fail") t = "No MX records on " + dom + ", so replies have nowhere to land. Book a DNS teardown of these results.";
+    else if (R.dmarc.policy === "none") t = "DMARC is still monitor-only on " + dom + ". Book a DNS teardown of these results.";
+    else t = "The core records on " + dom + " look in place. Book a DNS teardown of these results if you want the sending setup reviewed.";
     return t;
   }
 
@@ -307,7 +307,7 @@
       '<div class="t-table">' + ORDER.map(function (id) { return '<details class="t-trow" id="dc-r-' + id + '"><summary>' + rowSum(id) + '</summary><div class="t-tbody"></div></details>'; }).join("") + "</div>" +
       '<h3 class="t-h2">About this domain</h3><div class="t-facts" id="dc-facts"><div class="t-fact"><small>Looking up</small><b>' + B.badge("wait", "Checking") + "</b></div></div>" +
       '<h3 class="t-h2" id="dc-dns-h">All DNS records</h3><div class="t-table t-dns" id="dc-dns"><div class="t-dr"><span class="t-dt">' + B.badge("wait", "Reading") + "</span></div></div>" +
-      '<div class="t-cta" hidden id="dc-cta"><p id="dc-cta-t"></p><a class="t-btn t-btn-sm" href="' + B.cta(SLUG) + '" target="_blank" rel="noopener">Book a 30-minute call</a></div>' +
+      B.resultCta(SLUG, "Book a DNS teardown of these results.", { id: "dc-cta", textId: "dc-cta-t", hidden: true }) +
       '<p class="t-privacy" id="dc-priv"></p></div>';
     stageP = B.load(JPATH).then(function () {
       if (!w.BLTJourney || !$("dc-stage")) return null;
@@ -465,8 +465,7 @@
       cur = { dom: dom, sel: sel, R: R, L: L, rows: rows };
       $("dc-sub").textContent = verdictText(c) + "." + changes(prev, R);
       $("dc-tools").hidden = false;
-      $("dc-cta-t").textContent = ctaFor(R, dom);
-      $("dc-cta").hidden = false;
+      B.paintCta($("dc-cta"), SLUG, ctaFor(R, dom), "results");
       $("dc-priv").textContent = "Lookups ran in your browser through " + (R.src || "Cloudflare DNS") + (info ? " and the public RDAP registry" : "") + ". Nothing was sent to Be Leaded. Recent checks stay in this browser.";
       var first = ORDER.filter(function (k) { return R[k].s === "fail"; })[0];
       if (first) $("dc-r-" + first).open = true;
@@ -481,7 +480,7 @@
       H.add({ k: dom, d: dom, sel: sel, t: t, s: { spf: R.spf.s, dkim: R.dkim.s, dmarc: R.dmarc.s, mx: R.mx.s }, lane: L.lane });
       paintRecent();
       live.textContent = dom + ": " + verdictText(c) + ". " + (MODE === "setup" ? "Verdict: " : "Likely landing: ") + L.head + ".";
-      B.track("tool_check", { tool_name: SLUG, outcome: L.lane });
+      B.ran(SLUG, { outcome: L.lane });
     });
   }
 

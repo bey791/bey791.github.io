@@ -34,13 +34,13 @@
       '<div class="t-mid"><h3 class="t-h2">Your sending setup</h3><div class="t-farm" aria-hidden="true">' + farm + "</div>" +
       '<p class="t-say">Each box is a sending domain and each bar is an inbox. Warm up new inboxes for 2 to 3 weeks before they send at full volume, and keep your main domain out of cold email.</p>' +
       '<div class="t-tb-row"><button type="button" class="t-tb" data-act="share">' + B.icon("link") + 'Share</button><button type="button" class="t-tb" data-act="copy">' + B.icon("copy") + "Copy plan</button></div></div>" +
-      '<div class="t-cta"><p>Want this setup built and warmed for you? We buy the domains, set up the inboxes and handle warmup before anything sends.</p><a class="t-btn t-btn-sm" href="' + B.cta(SLUG) + '" target="_blank" rel="noopener">Book a 30-minute call</a></div>' +
+      B.resultCta(SLUG, "This plan needs " + fmt(inboxes) + " inboxes on " + fmt(domains) + " domains. Book an outbound pipeline review of these results.") +
       '<p class="t-privacy">These numbers size the sending setup only. They are not a forecast of replies or meetings. Nothing is sent to Be Leaded.</p></div>';
     cards.forEach(function (c, i) { countUp($("oc-c" + i), c[1], c[2]); });
     if (!auto) { var res = out.firstChild, top = res.getBoundingClientRect().top; if (top > w.innerHeight * 0.55 || top < 0) res.scrollIntoView({ behavior: B.reduced() ? "auto" : "smooth", block: "start" }); }
     B.setParams({ n: n, t: touches !== 3 ? touches : null, dd: days !== 22 ? days : null, p: per !== 35 ? per : null, pd: pd !== 3 ? pd : null });
     live.textContent = fmt(month) + " emails a month needs " + fmt(inboxes) + " inboxes on " + fmt(domains) + " domains.";
-    B.track("tool_check", { tool_name: SLUG, inboxes: inboxes });
+    B.ran(SLUG, { inboxes: inboxes });
   }
   function plan(c) { return ["Outbound sending plan", fmt(c.n) + " new people a month, " + c.touches + " emails each, " + c.days + " sending days", "Emails a month: " + fmt(c.month), "Emails a day: " + fmt(c.day), "Inboxes: " + fmt(c.inboxes) + " at " + c.per + " a day", "Domains: " + fmt(c.domains) + " at " + c.pd + " inboxes each", "Rough cost a month: " + money(c.cost) + " (about $3 an inbox and $1.20 a domain)", "", "Made with the free Be Leaded outbound calculator: " + PAGE].join("\n"); }
   form.addEventListener("submit", function (ev) { ev.preventDefault(); calc(); });

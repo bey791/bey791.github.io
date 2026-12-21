@@ -60,14 +60,14 @@
       '<div class="t-res-h"><div><h2 tabindex="-1">' + e(sub) + '</h2><p class="t-res-sub">' + (bad ? bad + (bad === 1 ? " thing" : " things") + " to review." : "Every check passes.") + " " + cps(sub).length + " characters.</p></div>" +
       '<div class="t-tb-row"><button type="button" class="t-tb" data-act="share">' + B.icon("link") + 'Share</button><button type="button" class="t-tb" data-act="copy">' + B.icon("copy") + 'Copy report</button><button type="button" class="t-tb" data-act="download">' + B.icon("down") + "Download</button></div></div>" +
       '<div class="t-table">' + checks.map(function (c) { return '<div class="t-trow"><div class="t-tsum">' + B.badge(c.s, LBL[c.s]) + '<span><span class="t-tname">' + e(c.l) + '</span><span class="t-tline">' + e(c.v) + (c.n ? ". " + e(c.n) : "") + "</span></span><span></span></div></div>"; }).join("") + "</div>" +
-      '<div class="t-cta"><p>Testing subjects for a cold campaign? We write, test and send outbound for B2B teams.</p><a class="t-btn t-btn-sm" href="' + B.cta(SLUG) + '" target="_blank" rel="noopener">Book a 30-minute call</a></div>' +
+      B.resultCta(SLUG, bad ? "This subject has " + bad + (bad === 1 ? " item" : " items") + " to review. Book a spam-trigger rewrite review of these results." : "Every check on this subject passes. Book a spam-trigger rewrite review of these results if you want the line and the body read together.") +
       '<p class="t-privacy">Inbox views are close approximations. Screen width, zoom and settings change where text gets cut. The test runs in this browser and nothing is sent to Be Leaded.</p></div>';
     if (!auto) { var res = out.firstChild, top = res.getBoundingClientRect().top; if (top > w.innerHeight * 0.55 || top < 0) res.scrollIntoView({ behavior: B.reduced() ? "auto" : "smooth", block: "start" }); }
     B.setParams({ s: sub, p: pre || null, f: fromIn.value.trim() || null });
     H.add({ k: sub.toLowerCase(), t: Date.now(), s: sub, p: pre, f: fromIn.value.trim() });
     paintRecent();
     live.textContent = (bad ? bad + " things to review." : "Every check passes.");
-    B.track("tool_check", { tool_name: SLUG, outcome: bad ? "review" : "pass" });
+    B.ran(SLUG, { outcome: bad ? "review" : "pass" });
   }
   form.addEventListener("submit", function (ev) { ev.preventDefault(); test(); });
   d.addEventListener("click", function (ev) {

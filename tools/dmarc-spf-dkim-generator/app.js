@@ -314,10 +314,10 @@
   }
   function cta(n) {
     var s = readState(tab), t;
-    if (tab === "dmarc") t = s.p === "none" ? "Moving past p=none? We run cold email on separate, warmed domains, so your main domain can go to reject safely." : "Sending cold email too? We run it on separate, warmed domains, so this policy keeps your main domain protected.";
-    else if (tab === "spf") t = n > 10 ? "Over the 10-lookup limit? We move cold email to separate domains, so each SPF record stays short." : "Adding a cold email tool to this list? We set up separate outreach domains with SPF, DKIM and DMARC done right.";
-    else t = "Need DKIM on dozens of inboxes? We set up signing and warmup for every outreach inbox before it sends a single email.";
-    $("gn-cta-t").textContent = t;
+    if (tab === "dmarc") t = s.p === "none" ? "This DMARC record is still on p=none. Book a DNS teardown of these results." : "This DMARC policy is " + s.p + ". Book a DNS teardown of these results.";
+    else if (tab === "spf") t = n > 10 ? "This SPF record is over the 10-lookup limit. Book a DNS teardown of these results." : "Book a DNS teardown of these SPF, DKIM and DMARC results.";
+    else t = "Book a DNS teardown of these DKIM results.";
+    B.paintCta($("gn-cta"), SLUG, t, "results");
   }
   function render(anim) {
     sync();
@@ -415,7 +415,7 @@
       render(false);
       H.add({ k: tab + "|" + dom, tab: tab, d: dom, t: Date.now(), c: enc(readState(tab)), live: ok });
       paintRecent();
-      B.track("tool_check", { tool_name: SLUG, action: "verify_" + tab, result: ok ? "match" : found.length ? "different" : "missing" });
+      B.ran(SLUG, { action: "verify_" + tab, result: ok ? "match" : found.length ? "different" : "missing" });
     }, function () { lbl.textContent = "Check if it’s live"; B.toast("DNS lookup failed. Try again."); });
   }
   function dkimLookup() {
@@ -448,7 +448,7 @@
         $("dk-priv").hidden = false; $("dk-pem").value = pem; $("dk-pem-copy").setAttribute("data-t-copy", pem);
         render(true); scramble();
         live.textContent = bits + "-bit key pair generated. The public key is in the record. The private key is below the button.";
-        B.track("tool_use", { tool_name: SLUG, action: "dkim_key", bits: bits });
+        B.ran(SLUG, { action: "dkim_key", bits: bits });
       }, function () { btn.removeAttribute("aria-busy"); l.textContent = "Generate key pair"; B.toast("Key generation failed. Try again."); });
   }
   function scramble() {
@@ -508,7 +508,7 @@
       prefill(); render(false);
       var got = ["dmarc", "spf"].filter(function (k) { return PUB[k] && PUB[k].value; }).map(function (k) { return NAME[k]; });
       live.textContent = got.length ? "Loaded the " + got.join(" and ") + " records published on " + v + "." : "No DMARC or SPF record is published on " + v + " yet.";
-      B.track("tool_check", { tool_name: SLUG, action: "load" });
+      B.ran(SLUG, { action: "load" });
       reveal();
     });
   }
@@ -627,7 +627,7 @@
       stageP.then(function (st) { if (st && me === autoRun) st.play(states, lane); });
       remember();
       live.textContent = $("gn-auto-sub").textContent;
-      B.track("tool_check", { tool_name: SLUG, action: "auto", outcome: lane });
+      B.ran(SLUG, { action: "auto", outcome: lane });
     });
   }
 
@@ -653,6 +653,7 @@
     if (a === "hand") {
       $("gn-more").hidden = false; $("gn-custom").open = true; render(false);
       $("gn-custom").scrollIntoView({ behavior: B.reduced() ? "auto" : "smooth", block: "start" });
+      B.ran(SLUG, { action: "hand" });
       return;
     }
     r = build();
