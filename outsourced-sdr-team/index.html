@@ -46,6 +46,10 @@
 <style>
   /* Page scoped. site.css stays untouched. Four proof figures. */
   main .proof-strip{grid-template-columns:repeat(4,minmax(0,1fr))}
+  main .section>.wrap>p{max-width:68ch;margin-top:1em;font-size:18px;line-height:1.7;color:var(--ink-2)}
+  main .section>.wrap>h3{margin-top:1.5em}
+  main .section>.wrap>.section-head+p,
+  main .section>.wrap>.section-head+h3{margin-top:22px}
   @media (max-width:720px){
     main .proof-strip{grid-template-columns:1fr 1fr}
     main .proof-strip div:nth-child(n){border-right:0;border-bottom:1px solid var(--line)}
@@ -213,7 +217,7 @@
       <h2 id="h-sdr-vs">Outsourced SDR team vs hiring in-house</h2>
       <p class="lead">Same prospecting job. Different ramp, cost shape, and who runs the sending setup.</p>
     </div>
-    <div class="split-2">
+    <div class="split-2" style="margin-top:28px">
       <div class="panel">
         <h3>Outsourced SDR team</h3>
         <ul class="ticks">
@@ -413,7 +417,7 @@
       <h2 id="h-sdr-tools">Size the program and check deliverability</h2>
       <p class="lead">Use these tools before you hire a seat, or before cold volume goes on a new domain.</p>
     </div>
-    <p>The <a href="/tools/outbound-calculator/">outbound calculator</a> estimates emails, inboxes, domains and infrastructure for a monthly contact target. The <a href="/tools/inbox-setup-checker/">inbox setup checker</a> and the <a href="/tools/email-deliverability-checker/">email deliverability checker</a> look up SPF, DKIM, DMARC and MX. If the job is booked meetings rather than a full SDR seat, read <a href="/appointment-setting/">B2B appointment setting</a>.</p>
+    <p style="margin-top:22px">The <a href="/tools/outbound-calculator/">outbound calculator</a> estimates emails, inboxes, domains and infrastructure for a monthly contact target. The <a href="/tools/inbox-setup-checker/">inbox setup checker</a> and the <a href="/tools/email-deliverability-checker/">email deliverability checker</a> look up SPF, DKIM, DMARC and MX. If the job is booked meetings rather than a full SDR seat, read <a href="/appointment-setting/">B2B appointment setting</a>.</p>
   </div>
 </section>
 <section class="section" style="padding-top:0" aria-labelledby="h-sdr-faq">
