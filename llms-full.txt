@@ -3272,7 +3272,7 @@ We write every issue, or shape what your team sends us. Subject lines are writte
 
 ### Sending and deliverability
 
-An authenticated sending domain, one-click unsubscribe and bounce handling, so issues land in the inbox.
+An authenticated sending domain, one-click unsubscribe and bounce handling, so issues land in the inbox. The sending setup can handle large-scale volume, such as up to 1 million newsletters a day.
 
 ### Lists and segments
 
@@ -3403,7 +3403,7 @@ This page is for B2C brands that already have a customer list and want to text i
 
 ## How the SMS program is set up
 
-Five things are in place before a customer gets a text.
+Five things are in place before a customer gets a text. The same high-volume infrastructure can handle large-scale SMS, such as up to 50,000 messages a day, for lists that opted in.
 
 Before the first text
 
@@ -26498,7 +26498,7 @@ URL: https://www.beleaded.com/ecommerce-newsletter-agency/
 
 Your newsletter goes out every Thursday. It looks nice. It has a hero image, three products and a discount code. And every week a few more people unsubscribe, the clicks shrink, and the email that used to bring in a good day of orders now barely moves the needle.
 
-The direct answer: a newsletter that sells is one people want to open. That means a real reason to read it, a design that works on a phone, and a list that is cared for. This guide shows what good looks like, a simple way to plan issues, how to design them, how to keep landing in the inbox even at very large volume, and how we run it if you would rather hand it off.
+The direct answer: a newsletter that sells is one people want to open. That means a real reason to read it, a design that works on a phone, and a list that is cared for. This guide shows what good looks like, a simple way to plan issues, how to design them, how to keep landing in the inbox even at very large volume, and how we run it if you would rather hand it off. Sending infrastructure can handle large-scale volume, such as up to 1 million newsletters a day.
 
 Sections: What good looks like; Plan a month of issues in one hour; Design that works on a phone; Staying in the inbox, especially at volume; How to measure it; How Be Leaded runs newsletter design and marketing; Want a newsletter people actually open?
 
@@ -26531,6 +26531,46 @@ The direct answer: Be Leaded runs newsletters in MailerLite and builds AI automa
 Related pages: Ecommerce newsletter design and marketing, https://www.beleaded.com/ecommerce-newsletter-agency/. Newsletters, email and SMS, https://www.beleaded.com/newsletter-agency/. AI automation for businesses, https://www.beleaded.com/ai-automation-agency/.
 
 Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=mailerlite-agency
+
+---
+
+URL: https://www.beleaded.com/ai-appointment-booking-agent-medical-practices/
+
+# AI appointment booking agent for medical practices
+
+Be Leaded builds and manages a custom AI voice agent for doctors, clinics and hospitals. When patients call, including nights and weekends, the agent answers, books or reschedules under the practice rules, and hands anything clinical or urgent to a person. Buyer pains covered: patients hanging up on hold, new patient calls missed after hours, front-desk overflow, and instant callback plus calendar booking. Hospitals and multi-location clinics get a dedicated section on high-volume front-desk reception, after-hours triage routing and appointment scheduling. The page does not claim HIPAA certification or named EHR integrations.
+
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=ai-appointment-booking-agent-medical-practices
+
+---
+
+URL: https://www.beleaded.com/ai-voice-agent-for-restaurants/
+
+# AI voice agent for restaurants
+
+Be Leaded builds and runs an AI voice agent for restaurants so Friday and Saturday dinner-rush calls get answered. The agent books reservations, handles takeout and catering inquiries, answers hours, parking and menu FAQs, and can cover multi-location restaurant groups with each location's own hours and rules.
+
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=ai-voice-agent-for-restaurants
+
+---
+
+URL: https://www.beleaded.com/use-cases/
+
+# Use cases: find the problem, then the program
+
+Ten buyer scenarios, each with the problem, how Be Leaded solves it, and the matching service page: underperforming in-house outbound; ecommerce newsletter as a weekly coupon blast; huge email list with falling inbox placement; paid ads stopped working and rising CAC; medical patients hanging up on hold; new patient calls missed after hours; restaurant Friday night calls unanswered; inbound demo requests waiting a day; quote requests sitting overnight; outbound died and cold email stopped booking meetings. Categories: Outbound and pipeline; Email and SMS growth; Paid social and creative; AI voice and reception; AI workflows and automation.
+
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=use-cases
+
+---
+
+URL: https://www.beleaded.com/ai-implementation-small-business/
+
+# AI implementation for small business
+
+Practical AI workflow implementation for small businesses, including Claude for small business and custom workflows across finance, HR, sales and marketing, plus websites and custom business dashboards. No invented pricing tiers, case-study numbers or predicted ROI percentages. Programs start from $2,000 a month.
+
+Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=ai-implementation-small-business
 
 ---
 
