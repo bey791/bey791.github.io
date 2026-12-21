@@ -26422,7 +26422,7 @@ A: A picture of your best clients, the services you want to sell, the regions yo
 ## Related
 
 - /cold-calling-services/ (Cold calling): Calls that follow an email or LinkedIn touch so the buyer already knows the name.
-- /b2b-appointment-setting/ (B2B appointment setting): How meetings get booked against criteria you approve, with context passed to your seller.
+- /appointment-setting/ (B2B appointment setting): How meetings get booked against criteria you approve, with context passed to your seller.
 - /services/ (All services): Every program Be Leaded runs, from outbound to paid campaigns, in one place.
 
 ## Which IT buyers should your team meet next?
@@ -26739,7 +26739,7 @@ Ahmad Khan started Be Leaded to run outbound for B2B companies in the US. Our pr
 
 Why teams pick us for a 2027 outbound plan: we start from your sales capacity and your accounts, not from a volume target. Month to month, no long-term contract.
 
-See how the stages run on our full cycle outbound lead generation (https://www.beleaded.com/full-cycle-outbound-lead-generation/) page or how meetings get booked on our B2B appointment setting (https://www.beleaded.com/b2b-appointment-setting/) page.
+See how the stages run on our full cycle outbound lead generation (https://www.beleaded.com/full-cycle-outbound-lead-generation/) page or how meetings get booked on our B2B appointment setting (https://www.beleaded.com/appointment-setting/) page.
 
 ## Questions
 
@@ -26917,7 +26917,7 @@ These ads add air cover. When the target list is defined, ads on Meta, LinkedIn 
 
 ### Meeting booking
 
-Every channel leads to the same place: a qualified meeting with a seller on your side. We answer replies quickly, confirm the buyer fits the criteria you approved and book the meeting with notes on the account, the contact and what prompted their interest. Our B2B appointment setting page (https://www.beleaded.com/b2b-appointment-setting/) explains how that step runs.
+Every channel leads to the same place: a qualified meeting with a seller on your side. We answer replies quickly, confirm the buyer fits the criteria you approved and book the meeting with notes on the account, the contact and what prompted their interest. Our B2B appointment setting page (https://www.beleaded.com/appointment-setting/) explains how that step runs.
 
 ### Coordinating the channels
 
@@ -27483,7 +27483,7 @@ Outbound for firms that sell hardware, software and services into technology buy
 
 Related
 
-### B2B appointment setting (https://www.beleaded.com/b2b-appointment-setting/)
+### B2B appointment setting (https://www.beleaded.com/appointment-setting/)
 
 The booking step on its own: qualified buyers placed on your calendar with a written brief.
 
