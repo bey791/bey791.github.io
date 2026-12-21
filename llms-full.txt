@@ -7257,6 +7257,116 @@ Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=bel
 
 ---
 
+URL: https://www.beleaded.com/tools/blacklist-checker/
+
+- Home
+- Tools
+- Email blacklist checker
+
+Free tool
+
+# Email blacklist checker
+
+Enter a domain or IPv4 address to query 100+ public DNSBLs live. Every list is shown by name, zone, category, status, return code and reason. Spamhaus is excluded because of their query policy.
+
+Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=hero&utm_content=tools-blacklist-checker)
+
+## How this live DNSBL blacklist checker works
+
+When you submit a domain or IPv4 address, this tool resolves the target IP and runs live DNS queries against more than 100 public DNS-based blocklists. Every single DNSBL checked is displayed in the table with its exact name, zone, category, return code and reason. Spamhaus zones are excluded because Spamhaus blocks queries routed through public and shared cloud resolvers.
+
+Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=bookbar&utm_content=tools-blacklist-checker)
+
+---
+
+URL: https://www.beleaded.com/tools/mx-lookup/
+
+- Home
+- Tools
+- MX lookup
+
+Free tool
+
+# MX lookup tool
+
+Enter any domain to look up its live MX records, mail server priorities, resolved IP addresses and detected email provider, alongside its current SPF and DMARC records.
+
+Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=hero&utm_content=tools-mx-lookup)
+
+## What an MX lookup tells you about a domain
+
+Mail Exchanger (MX) records tell the internet which mail servers accept incoming email for a domain and in what priority order. This live MX lookup resolves each mail exchange hostname to its IP addresses, identifies the email provider and pulls the domain's SPF and DMARC records side by side.
+
+Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=bookbar&utm_content=tools-mx-lookup)
+
+---
+
+URL: https://www.beleaded.com/tools/reverse-dns-checker/
+
+- Home
+- Tools
+- Reverse DNS & FCrDNS checker
+
+Free tool
+
+# Reverse DNS and FCrDNS checker
+
+Enter an IPv4 address or domain name to check its PTR records, confirm whether forward DNS resolves back to the same IP (FCrDNS) and read a plain-English deliverability assessment.
+
+Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=hero&utm_content=tools-reverse-dns-checker)
+
+## Why Reverse DNS and FCrDNS matter for email delivery
+
+Reverse DNS maps an IP address back to a hostname using a PTR record. Forward-Confirmed Reverse DNS checks that the PTR hostname resolves back to the exact same IP address.
+
+Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=bookbar&utm_content=tools-reverse-dns-checker)
+
+---
+
+URL: https://www.beleaded.com/tools/domain-age-checker/
+
+- Home
+- Tools
+- Domain age checker
+
+Free tool
+
+# Domain age checker
+
+Enter any domain to see its registration age in years and days, creation and expiry dates, registrar, nameservers and a cold email readiness verdict from live registry data.
+
+Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=hero&utm_content=tools-domain-age-checker)
+
+## Why domain age matters for cold email
+
+This live domain age checker queries public RDAP and WHOIS registries to pull creation date, last updated date, expiration date, registrar and nameservers, calculating age in years and days with a cold email readiness assessment.
+
+Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=bookbar&utm_content=tools-domain-age-checker)
+
+---
+
+URL: https://www.beleaded.com/tools/email-spam-score-tester/
+
+- Home
+- Tools
+- Email spam score tester
+
+Free tool
+
+# Email spam score tester
+
+Generate a unique test email address, send a real message from your inbox and get a live SpamAssassin score, SPF, DKIM and DMARC authentication check, rule breakdown and fix list.
+
+Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=hero&utm_content=tools-email-spam-score-tester)
+
+## How this live email spam score tester works
+
+Generate a one-time test address on our live mail server, send an email from your real inbox and get live SPF, DKIM and DMARC verification, SpamAssassin score versus threshold, triggered rule breakdown and actionable recommendations.
+
+Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=bookbar&utm_content=tools-email-spam-score-tester)
+
+---
+
 URL: https://www.beleaded.com/faq/
 
 - Home
