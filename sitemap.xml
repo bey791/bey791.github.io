@@ -343,6 +343,26 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.beleaded.com/tools/blacklist-checker/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.beleaded.com/tools/mx-lookup/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.beleaded.com/tools/reverse-dns-checker/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.beleaded.com/tools/domain-age-checker/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.beleaded.com/tools/email-spam-score-tester/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://www.beleaded.com/faq/</loc>
     <lastmod>2026-11-24</lastmod>
     <priority>0.7</priority>
