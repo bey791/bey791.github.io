@@ -1,8 +1,8 @@
 /* Be Leaded guided chat: a short, tap-first lead capture flow. No dependencies and no AI calls.
 
    Add to every page, after site.css and site.js:
-     <link rel="stylesheet" href="/assets/bl-chat.css?v=20261222a">
-     <script src="/assets/bl-chat.js?v=20261222a" defer></script>
+     <link rel="stylesheet" href="/assets/bl-chat.css?v=20261222b">
+     <script src="/assets/bl-chat.js?v=20261222b" defer></script>
 
    Optional settings, set before this script: window.BL_CHAT = { endpoint, calendly, privacy, transport, path }
    A tool can pass its result so the chat opens on it:
@@ -346,23 +346,39 @@
   }
 
   /* ---------------- launcher manners: never sit on a button, a field or the menu ---------------- */
-  var AVOID = 'button,summary,input,select,textarea,label,[role="button"],a.btn,.t-btn,[data-cta],.gr-book-btn,.gr-related a,.lt-related a,.blc-keep-clear';
+  var AVOID = 'a[href],button,summary,input,select,textarea,label,[role="button"],.book-bar,.blc-keep-clear';
   var awayT = 0, miniAt = 160;
+  function overlaps(a, b) {
+    return !(a.right <= b.left + 1 || a.left >= b.right - 1 || a.bottom <= b.top + 1 || a.top >= b.bottom - 1);
+  }
+  function controlBox(el) {
+    if (!el || el === launch || el === scrim || launch.contains(el) || (panel && panel.contains(el))) return null;
+    if (el.closest && (el.closest("#blc-launch") || el.closest("#blc-panel") || el.closest(".blc-scrim"))) return null;
+    var cs = w.getComputedStyle(el);
+    if (cs.display === "none" || cs.visibility === "hidden" || Number(cs.opacity) === 0) return null;
+    var r = el.getBoundingClientRect();
+    if (r.width < 2 || r.height < 2) return null;
+    return r;
+  }
+  function blocks(el, rect, box) {
+    var tag = el.tagName;
+    if (tag === "BUTTON" || tag === "SUMMARY" || tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA" || tag === "LABEL") return true;
+    if (el.getAttribute("role") === "button" || el.classList.contains("book-bar") || el.classList.contains("blc-keep-clear")) return true;
+    if (tag !== "A") return false;
+    if (el.classList.contains("btn") || el.classList.contains("t-btn") || el.hasAttribute("data-cta")) return true;
+    var cx = rect.left + rect.width / 2, cy = rect.top + rect.height / 2;
+    if (cx >= box.left && cx <= box.right && cy >= box.top && cy <= box.bottom) return true;
+    return rect.width < 140 && rect.height <= 48;
+  }
   function covered() {
-    if (!d.elementsFromPoint) return false;
-    /* the resting box, worked out from the CSS position so the hide animation does not move the sample points */
+    /* the resting box, worked out from the CSS position so the hide animation does not move the sample */
     var cs = w.getComputedStyle(launch), ww = d.documentElement.clientWidth, hh = w.innerHeight, rr = parseFloat(cs.right) || 0, bb = parseFloat(cs.bottom) || 0;
-    var r = { left: ww - rr - launch.offsetWidth, right: ww - rr, top: hh - bb - launch.offsetHeight, bottom: hh - bb, width: launch.offsetWidth, height: launch.offsetHeight };
-    if (!r.width) return false;
-    var pts = [], cols = Math.max(4, Math.ceil(r.width / 12) + 1), rows = Math.max(4, Math.ceil(r.height / 12) + 1), cx, cy;
-    for (cy = 0; cy < rows; cy++) for (cx = 0; cx < cols; cx++) pts.push([r.left + 1 + (r.width - 2) * cx / (cols - 1), r.top + 1 + (r.height - 2) * cy / (rows - 1)]);
-    for (var i = 0; i < pts.length; i++) {
-      var stack = d.elementsFromPoint(pts[i][0], pts[i][1]);
-      for (var j = 0; j < stack.length; j++) {
-        var el = stack[j];
-        if (el === launch || launch.contains(el) || el.classList.contains("book-bar")) continue;
-        if (el.closest && el.closest(AVOID)) return true;
-      }
+    var box = { left: ww - rr - launch.offsetWidth, right: ww - rr, top: hh - bb - launch.offsetHeight, bottom: hh - bb };
+    if (!(box.right > box.left)) return false;
+    var nodes = d.querySelectorAll(AVOID), i, rect;
+    for (i = 0; i < nodes.length; i++) {
+      rect = controlBox(nodes[i]);
+      if (rect && overlaps(box, rect) && blocks(nodes[i], rect, box)) return true;
     }
     return false;
   }
@@ -373,7 +389,7 @@
     var hide = typing() || covered();
     clearTimeout(awayT);
     if (hide) launch.classList.add("is-away");
-    else awayT = setTimeout(function () { launch.classList.remove("is-away"); }, 220);
+    else launch.classList.remove("is-away");
   }
   var tickT = 0, lastRun = 0;
   function onScroll() {
