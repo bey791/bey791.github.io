@@ -114,6 +114,16 @@
 
     const lists = Array.isArray(data.lists) ? data.lists : [];
     const categories = Array.from(new Set(lists.map(r => String(r.category || '').trim()).filter(Boolean))).sort();
+    if (window.BeLeadedChat && typeof window.BeLeadedChat.setContext === 'function') {
+      const listed = Number(data.listedCount) || 0;
+      const total = Number(data.totalChecked) || 0;
+      window.BeLeadedChat.setContext({
+        tool: 'blacklist-checker',
+        target: data.target || '',
+        result: listed > 0 ? ('Listed on ' + listed + ' of ' + total) : ('Clean on ' + total + ' DNSBLs'),
+        needsHelp: listed > 0
+      });
+    }
     const bannerClass = data.listedCount > 0 ? 'fail' : (data.timeoutCount > 0 ? 'warn' : 'pass');
     const bannerTitle = data.listedCount > 0
       ? ('Listed on ' + data.listedCount + ' DNSBL' + (data.listedCount === 1 ? '' : 's'))
