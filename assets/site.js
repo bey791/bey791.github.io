@@ -124,7 +124,17 @@
     if (!e.target.closest || !e.target.closest(".nav-drop")) closeDrops(null);
   });
   document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape") { closeDrops(null); setNav(false); }
+    if (e.key !== "Escape") return;
+    /* Audit fix, 22 Dec 2026: put keyboard focus back on the button that opened the menu. */
+    var navWasOpen = document.body.classList.contains("nav-open");
+    var back = null;
+    drops.forEach(function (d) {
+      var b = d.querySelector("button");
+      if (b && b.getAttribute("aria-expanded") === "true" && d.contains(document.activeElement)) back = b;
+    });
+    closeDrops(null); setNav(false);
+    if (navWasOpen && navToggle) navToggle.focus();
+    else if (back) back.focus();
   });
   document.querySelectorAll(".nav-list a, .drop a").forEach(function (a) {
     a.addEventListener("click", function () { closeDrops(null); setNav(false); });
