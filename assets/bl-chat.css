@@ -14,7 +14,7 @@
 .blc-launch span{white-space:nowrap;overflow:hidden;max-width:180px;transition:max-width .22s ease,opacity .15s ease}
 .blc-launch.is-mini{padding-right:8px;gap:0}
 .blc-launch.is-mini span{max-width:0;opacity:0}
-.blc-launch.is-away,.blc-launch.is-open{opacity:0;transform:translateY(14px) scale(.96);pointer-events:none}
+.blc-launch.is-away,.blc-launch.is-open{opacity:0;transform:translateY(6px) scale(.96);pointer-events:none}
 body.nav-open .blc-launch,html.bl-cal-open .blc-launch{opacity:0;pointer-events:none}
 @media (max-width:767px){
   .blc-launch{right:max(12px,env(safe-area-inset-right,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));height:48px;padding:0 16px 0 6px;font-size:15px}
