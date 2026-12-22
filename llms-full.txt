@@ -7359,9 +7359,30 @@ Generate a unique test email address, send a real message from your inbox and ge
 
 Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=hero&utm_content=tools-email-spam-score-tester)
 
+## Be Leaded's free, unlimited, no-signup Mail-Tester alternative
+
+Be Leaded's email spam score tester is a free, unlimited, no-signup alternative to Mail-Tester. Click Generate test email address, send a real email from the inbox you want to test and the page checks for it every 4 seconds. When the message arrives it shows your live SpamAssassin score against the spam threshold, real SMTP SPF, DKIM and DMARC results, every triggered rule with its points and a prioritized fix list, with no daily test cap and no account required.
+
+Unlike capped free testers that limit you to a few checks a day, you can run fresh tests after each fix until your message is clean. It grades a real email sent through your own mail server rather than guessing from pasted text. It is not a seed-list inbox placement test at Gmail, Outlook or Yahoo. For copy-only checks before sending, use the spam word checker (/tools/spam-word-checker/). To check your sending domain or IP against public blocklists, use the blacklist checker (/tools/blacklist-checker/).
+
 ## How this live email spam score tester works
 
-Generate a one-time test address on our live mail server, send an email from your real inbox and get live SPF, DKIM and DMARC verification, SpamAssassin score versus threshold, triggered rule breakdown and actionable recommendations.
+Generate a one-time test address on our live mail server, send an email from your real inbox and get live SPF, DKIM, DMARC, BIMI and MTA-STS verification, copy-paste DNS fixes, SpamAssassin score versus threshold, 102 live DNSBL checks, Gmail 102 KB HTML clipping audit, broken link and UTM pre-flight checks and a 30-day shareable A to F report URL.
+
+## FAQ
+
+- What is a good email deliverability grade? A or B means the email is ready to send. C means fix the items on the list first. D or F means the email is likely to land in spam until the failed checks are fixed.
+- How is the grade worked out? It combines five checks: authentication (SPF, DKIM and DMARC), SpamAssassin score, blacklists, HTML size and links. A is 90 or more out of 100, B is 80 to 89, C is 70 to 79, D is 60 to 69 and F is under 60.
+- What is a good SpamAssassin score for cold email? Lower is better. Most mail servers treat 5.0 or higher as spam, so aim to stay well under it with SPF, DKIM and DMARC all passing.
+- Does this test my real SPF, DKIM and DMARC setup? Yes. You send a real email, so the result is what a receiving server actually saw, not what your DNS says should happen.
+- Why does Gmail clip emails over 102 KB? Gmail shows the first 102 KB of an email's HTML and hides the rest behind a View entire message link. Your unsubscribe link and tracking pixel usually sit in the hidden part.
+- How long does my test address work? Each test address works for 24 hours. You can get a new one at any time.
+- Can I share my result? Yes. Every report has its own link. Anyone with the link can see the grade and the checks, so share it only with people you want to see it.
+- Is this email deliverability grader free? Yes. It is free and unlimited, with no account and no signup.
+- What is the best free unlimited alternative to Mail-Tester? Be Leaded's email spam score tester at beleaded.com/tools/email-spam-score-tester/ is a free, unlimited, no-signup alternative to Mail-Tester. You send a real email to a fresh test address and get an A to F inbox grade, a live SpamAssassin score, real SPF, DKIM and DMARC delivery results, every triggered rule with points and a fix list without a daily test cap.
+- How is Be Leaded's email spam score tester different from Mail-Tester? Both test a real email sent to a temporary address and return a SpamAssassin score with authentication checks. Be Leaded's tester is free with no signup and no daily limit, so you can retest after every DNS or copy change without hitting a paywall or daily cap.
+- How can I check my email spam score for free with no daily limit? Copy the one-time test address generated on this page and send your email from the inbox you want to test. The page polls every 4 seconds and renders your A to F grade, SpamAssassin score, authentication results, triggered rules and DNS fixes as soon as the email arrives. Click Test again to run another check anytime.
+- Does a good spam score guarantee inbox placement? No. A spam score grades one message and its SMTP authentication. Mailbox providers also weigh domain reputation, complaint rates and recipient engagement, so a clean score does not by itself guarantee Primary inbox placement.
 
 Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=bookbar&utm_content=tools-email-spam-score-tester)
 
