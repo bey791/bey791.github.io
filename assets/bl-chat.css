@@ -107,3 +107,7 @@ textarea.blc-input{height:auto;min-height:104px;padding:12px 15px;line-height:1.
 @media (max-height:520px){.blc{height:calc(100vh - 16px);height:calc(100dvh - 16px)}}
 @media (prefers-reduced-motion:reduce){.blc,.blc-launch,.blc-scrim,.blc-view,.blc-bar b,.blc-launch span{transition:none!important;animation:none!important}}
 @media print{.blc,.blc-launch,.blc-scrim{display:none!important}}
+/* BL-AUDIT-FIXES:START 2026-12-22 */
+/* Landscape phones: the panel was 8px taller than the screen, so its header was cut off at the top. */
+@media (max-height:520px){.blc{bottom:max(8px,env(safe-area-inset-bottom,0px));height:calc(100vh - 16px);height:calc(100dvh - 16px)}}
+/* BL-AUDIT-FIXES:END */
