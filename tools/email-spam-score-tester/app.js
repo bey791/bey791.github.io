@@ -279,7 +279,7 @@
       gates: [{ k: "auth", label: "Auth", title: "Authentication: SPF, DKIM and DMARC" }, { k: "spam", label: "Filter", title: "Spam filter score" }, { k: "bl", label: "Lists", title: "Blacklists" }, { k: "size", label: "Size", title: "Gmail clipping" }, { k: "links", label: "Links", title: "Links and UTM tags" }],
       bins: [{ k: "inbox", label: "Inbox ready", tone: "pass", icon: "check" }, { k: "fix", label: "Needs fixes", tone: "warn", icon: "warn" }, { k: "spam", label: "Likely spam", tone: "fail", icon: "x" }]
     });
-    requestAnimationFrame(function () { if (journey) journey.wait(); });
+    requestAnimationFrame(function () { if (journey && !model) journey.wait(); });
   }
   function left(ms) {
     var min = Math.floor(ms / 60000), h = Math.floor(min / 60);
