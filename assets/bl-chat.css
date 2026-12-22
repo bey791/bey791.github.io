@@ -85,6 +85,19 @@ textarea.blc-input{height:auto;min-height:104px;padding:12px 15px;line-height:1.
 .blc-book:hover{background:#000}
 .blc-book i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--blc-lime);color:var(--blc-ink)}
 .blc-book i svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.blc-deliv{margin:16px 0 0;padding:14px 14px 12px;border:1px solid var(--blc-line);border-radius:16px;background:var(--blc-card);max-width:100%;overflow:hidden}
+.blc-deliv h4{margin:0;font:650 16.5px/1.25 var(--blc-display);letter-spacing:-.02em;color:var(--blc-ink);overflow-wrap:anywhere}
+.blc-deliv-rows{display:grid;gap:0;margin:10px 0 0;padding:0;list-style:none}
+.blc-deliv-row{display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0;min-height:34px;padding:5px 0;border-bottom:1px solid var(--blc-line)}
+.blc-deliv-row:last-child{border-bottom:0}
+.blc-deliv-row span{min-width:0;font-size:14.5px;font-weight:600;color:var(--blc-ink)}
+.blc-deliv-row b{flex:none;display:inline-flex;align-items:center;min-height:24px;padding:0 9px;border-radius:999px;font:700 12.5px/1 var(--blc-text);letter-spacing:.01em}
+.blc-deliv-row b.is-pass{background:color-mix(in srgb,var(--blc-lime) 55%,#fff);color:var(--blc-ink)}
+.blc-deliv-row b.is-check{background:#F4E7C5;color:#6A4B10}
+.blc-deliv-row b.is-issue{background:#F8D7CC;color:#8A2E16}
+.blc-deliv-fix{margin:12px 0 0;font-size:14.5px;line-height:1.45;color:var(--blc-ink2);overflow-wrap:anywhere}
+.blc-deliv-fix strong{display:block;margin-bottom:4px;font-size:13px;font-weight:700;color:var(--blc-ink)}
+.blc-deliv-mail{margin:8px 0 0;font-size:14px;line-height:1.45;color:var(--blc-ink2);overflow-wrap:anywhere}
 .blc-more{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:12px}
 .blc-more a{display:inline-flex;align-items:center;min-height:44px;font:600 15px/1.2 var(--blc-text);color:var(--blc-ink);text-underline-offset:3px;padding:8px 2px}
 .blc-foot{flex:none;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:48px;padding:4px 12px calc(4px + env(safe-area-inset-bottom,0px)) 8px;border-top:1px solid var(--blc-line);background:var(--blc-card);font-size:13px;color:var(--blc-ink3)}

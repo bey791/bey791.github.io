@@ -93,7 +93,7 @@
   };
 
   /* ---------------- state ---------------- */
-  function fresh() { return { view: "home", trail: [], topic: "", pain: "", size: "", domain: "", name: "", email: "", question: "", faq: "", saved: null, started: 0, steps: [] }; }
+  function fresh() { return { view: "home", trail: [], topic: "", pain: "", size: "", domain: "", name: "", email: "", question: "", faq: "", saved: null, started: 0, steps: [], deliv: null, emailStatus: "" }; }
   var S = store("blc:state:v1") || fresh();
   function save() { store("blc:state:v1", S); }
   var launch, panel, body, bar, backBtn, scrim, lastFocus = null, isOpen = false;
@@ -109,6 +109,36 @@
   }
   function opt(attr, label, sub, quiet) { return '<li><button type="button" class="blc-opt' + (quiet ? " is-quiet" : "") + '" ' + attr + "><span>" + esc(label) + (sub ? "<small>" + esc(sub) + "</small>" : "") + "</span>" + IC.chev + "</button></li>"; }
   function bookBtn(person) { return '<a class="blc-book" href="' + esc(bookUrl(person)) + '" target="_blank" rel="noopener" data-cta="chat" data-blc="book"><i>' + IC.cal + "</i>Book a 30-minute call</a>"; }
+  function wantsDeliv() { return !!(S.domain && (S.topic === "cold" || S.topic === "deliv")); }
+  function checkTone(st) {
+    st = String(st || "").toLowerCase();
+    if (st === "pass" || st === "ok" || st === "passed") return "pass";
+    if (st === "fail" || st === "issue" || st === "error" || st === "bad" || st === "missing") return "issue";
+    return "check";
+  }
+  function checkWord(tone) { return tone === "pass" ? "Pass" : tone === "issue" ? "Issue" : "Check"; }
+  function checkOf(d, key) {
+    var c = d && d.checks && d.checks[key];
+    if (!c && d) c = d[key] || (key === "blacklists" ? d.blacklist : null);
+    if (typeof c === "string") return { status: c };
+    return c && typeof c === "object" ? c : {};
+  }
+  function delivCard() {
+    var d = S.deliv, domain, rows, html, i, tone, fix;
+    if (!d || typeof d !== "object" || !wantsDeliv()) return "";
+    domain = d.domain || S.domain;
+    rows = [["spf", "SPF"], ["dkim", "DKIM"], ["dmarc", "DMARC"], ["mx", "MX"], ["blacklists", "Blacklists"]];
+    html = '<div class="blc-deliv"><h4>Deliverability check for ' + esc(domain) + '</h4><ul class="blc-deliv-rows">';
+    for (i = 0; i < rows.length; i++) {
+      tone = checkTone(checkOf(d, rows[i][0]).status);
+      html += '<li class="blc-deliv-row"><span>' + rows[i][1] + '</span><b class="is-' + tone + '">' + checkWord(tone) + "</b></li>";
+    }
+    html += "</ul>";
+    fix = (d.fixes && d.fixes[0]) || d.fixFirst || d.whatToFixFirst || d.summary || "";
+    html += '<p class="blc-deliv-fix"><strong>What to fix first</strong>' + esc(fix || "Nothing urgent showed up on this check.") + "</p>";
+    html += '<p class="blc-deliv-mail">' + (S.emailStatus === "sent" ? "We also emailed this check to " + esc(S.email) + "." : "Here is what we found right now. Pick a time below if you want us to fix it.") + "</p></div>";
+    return html;
+  }
   function ftUtmTerm() {
     var p = w.location && w.location.pathname || "";
     if (p === "/" || p === "/cold-email-agency/" || p === "/appointment-setting/" || p === "/guides/best-meeting-booking-company/" || p === "/paid-social-agency/") return "";
@@ -191,6 +221,7 @@
       var more = T.more && T.more[0] !== path ? '<div class="blc-more"><a href="' + esc(T.more[0]) + '">' + esc(T.more[1]) + "</a></div>" : "";
       return '<h3 class="blc-q" tabindex="-1">' + esc(ok ? "Thanks" + (first ? ", " + first : "") + ". Here's your next step." : "One more step" + (first ? ", " + first : "") + ".") + "</h3>" +
         '<p class="blc-hint">' + (ok ? "Your details are with our team. Pick a time and Ahmad, the founder, takes the call." : "We could not save your details just now. Booking still works, or email " + esc(CFG.email) + ".") + "</p>" +
+        delivCard() +
         '<div class="blc-next">' + mark("blc-next-mark") + "<p>" + esc(T.next) + "</p>" + bookBtn(true) + "</div>" + more;
     },
     faq: function () {
@@ -256,10 +287,19 @@
   }
   function submit(type, btn, then) {
     var payload = lead(type);
-    btn.setAttribute("aria-busy", "true"); btn.textContent = "Sending";
-    function fin(ok) { S.saved = ok; track(ok ? "chat_lead" : "chat_lead_failed", { type: type, topic: S.topic, page: slug }); then(); }
-    post(payload).then(function () { fin(true); }, function () {
-      setTimeout(function () { post(payload).then(function () { fin(true); }, function () { fin(false); }); }, 1200);
+    btn.setAttribute("aria-busy", "true"); btn.textContent = type === "lead" && wantsDeliv() ? "Checking domain..." : "Sending";
+    function fin(ok, res) {
+      S.saved = ok;
+      if (ok && res && typeof res === "object") {
+        S.deliv = res.deliverability && typeof res.deliverability === "object" ? res.deliverability : null;
+        S.emailStatus = res.email_status || "";
+      } else {
+        S.deliv = null; S.emailStatus = "";
+      }
+      track(ok ? "chat_lead" : "chat_lead_failed", { type: type, topic: S.topic, page: slug }); then();
+    }
+    post(payload).then(function (res) { fin(true, res); }, function () {
+      setTimeout(function () { post(payload).then(function (res) { fin(true, res); }, function () { fin(false); }); }, 1200);
     });
   }
   function fail(form, msg, field) {
