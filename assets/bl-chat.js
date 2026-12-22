@@ -345,7 +345,7 @@
     else if (!ev.shiftKey && d.activeElement === last) { ev.preventDefault(); first.focus(); }
   }
 
-  /* ---------------- launcher manners: never sit on a button, a field or the menu ---------------- */
+  /* ---------------- launcher manners: stay visible, and move off a control when needed ---------------- */
   var AVOID = 'a[href],button,summary,input,select,textarea,label,[role="button"],.book-bar,.blc-keep-clear';
   var awayT = 0, miniAt = 160;
   function overlaps(a, b) {
@@ -358,38 +358,74 @@
     if (cs.display === "none" || cs.visibility === "hidden" || Number(cs.opacity) === 0) return null;
     var r = el.getBoundingClientRect();
     if (r.width < 2 || r.height < 2) return null;
+    if (r.bottom < 0 || r.top > w.innerHeight || r.right < 0 || r.left > d.documentElement.clientWidth) return null;
     return r;
   }
-  function blocks(el, rect, box) {
-    var tag = el.tagName;
-    if (tag === "BUTTON" || tag === "SUMMARY" || tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA" || tag === "LABEL") return true;
-    if (el.getAttribute("role") === "button" || el.classList.contains("book-bar") || el.classList.contains("blc-keep-clear")) return true;
-    if (tag !== "A") return false;
-    if (el.classList.contains("btn") || el.classList.contains("t-btn") || el.hasAttribute("data-cta")) return true;
-    var cx = rect.left + rect.width / 2, cy = rect.top + rect.height / 2;
-    if (cx >= box.left && cx <= box.right && cy >= box.top && cy <= box.bottom) return true;
-    return rect.width < 140 && rect.height <= 48;
-  }
-  function covered() {
-    /* the resting box, worked out from the CSS position so the hide animation does not move the sample */
-    var cs = w.getComputedStyle(launch), ww = d.documentElement.clientWidth, hh = w.innerHeight, rr = parseFloat(cs.right) || 0, bb = parseFloat(cs.bottom) || 0;
-    var box = { left: ww - rr - launch.offsetWidth, right: ww - rr, top: hh - bb - launch.offsetHeight, bottom: hh - bb };
-    if (!(box.right > box.left)) return false;
-    var nodes = d.querySelectorAll(AVOID), i, rect;
+  function controlRects() {
+    var nodes = d.querySelectorAll(AVOID), out = [], i, rect;
     for (i = 0; i < nodes.length; i++) {
       rect = controlBox(nodes[i]);
-      if (rect && overlaps(box, rect) && blocks(nodes[i], rect, box)) return true;
+      if (rect) out.push(rect);
     }
+    return out;
+  }
+  function hits(box, rects) {
+    for (var i = 0; i < rects.length; i++) if (overlaps(box, rects[i])) return true;
     return false;
+  }
+  function clearNudge() {
+    launch.style.left = "";
+    launch.style.right = "";
+    launch.style.bottom = "";
+  }
+  function placeAt(side, inset, bottom) {
+    if (side === "left") {
+      launch.style.left = inset + "px";
+      launch.style.right = "auto";
+    } else {
+      launch.style.left = "auto";
+      launch.style.right = inset + "px";
+    }
+    launch.style.bottom = bottom + "px";
+  }
+  function boxFor(side, inset, bottom, width, height) {
+    var ww = d.documentElement.clientWidth, hh = w.innerHeight;
+    var left = side === "left" ? inset : ww - inset - width;
+    return { left: left, right: left + width, top: hh - bottom - height, bottom: hh - bottom };
+  }
+  function nudgeClear() {
+    var mobile = w.matchMedia("(max-width: 767px)").matches;
+    clearNudge();
+    if (!mobile) return;
+    var book = d.querySelector("a.book-bar");
+    var bookOn = !!(book && !book.hidden && w.getComputedStyle(book).display !== "none" && d.body.classList.contains("has-book-bar"));
+    var inset = 12, baseBottom = bookOn ? 60 : 12;
+    var width = launch.offsetWidth, height = launch.offsetHeight;
+    var hh = w.innerHeight, ww = d.documentElement.clientWidth;
+    var rects = controlRects();
+    var maxBottom = Math.max(baseBottom, hh - height - 72);
+    var sides = ["right", "left"], s, bottom, box, chosen = null;
+    for (s = 0; s < sides.length && !chosen; s++) {
+      for (bottom = baseBottom; bottom <= maxBottom; bottom += 8) {
+        box = boxFor(sides[s], inset, bottom, width, height);
+        if (box.left < 8 || box.right > ww - 8 || box.top < 8 || box.bottom > hh - 8) continue;
+        if (!hits(box, rects)) { chosen = { side: sides[s], bottom: bottom }; break; }
+      }
+    }
+    if (!chosen) chosen = { side: "right", bottom: baseBottom };
+    placeAt(chosen.side, inset, chosen.bottom);
   }
   function typing() { var a = d.activeElement; return !!(a && !panel.contains(a) && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) && w.matchMedia("(max-width: 767px)").matches); }
   function place() {
     if (isOpen) return;
     launch.classList.toggle("is-mini", (w.pageYOffset || 0) > miniAt && w.matchMedia("(max-width: 767px)").matches);
-    var hide = typing() || covered();
     clearTimeout(awayT);
-    if (hide) launch.classList.add("is-away");
-    else launch.classList.remove("is-away");
+    if (typing()) {
+      launch.classList.add("is-away");
+      return;
+    }
+    launch.classList.remove("is-away");
+    nudgeClear();
   }
   var tickT = 0, lastRun = 0;
   function onScroll() {
