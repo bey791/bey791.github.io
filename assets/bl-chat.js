@@ -394,11 +394,26 @@
     return { left: left, right: left + width, top: hh - bottom - height, bottom: hh - bottom };
   }
   function nudgeClear() {
-    /* Audit fix, 22 Dec 2026: stay in one place. The launcher sits in the bottom right corner and steps up
-       only by the height of the booking bar (bl-chat.css does that). It no longer scans for a free spot:
-       on a phone that made it jump up the screen 9 to 16 times while scrolling one page and it was the
-       main source of layout shift. */
+    var mobile = w.matchMedia("(max-width: 767px)").matches;
     clearNudge();
+    if (!mobile) return;
+    var book = d.querySelector("a.book-bar");
+    var bookOn = !!(book && !book.hidden && w.getComputedStyle(book).display !== "none" && d.body.classList.contains("has-book-bar"));
+    var inset = 12, baseBottom = bookOn ? 60 : 12;
+    var width = launch.offsetWidth, height = launch.offsetHeight;
+    var hh = w.innerHeight, ww = d.documentElement.clientWidth;
+    var rects = controlRects();
+    var maxBottom = Math.max(baseBottom, hh - height - 72);
+    var sides = ["right", "left"], s, bottom, box, chosen = null;
+    for (s = 0; s < sides.length && !chosen; s++) {
+      for (bottom = baseBottom; bottom <= maxBottom; bottom += 8) {
+        box = boxFor(sides[s], inset, bottom, width, height);
+        if (box.left < 8 || box.right > ww - 8 || box.top < 8 || box.bottom > hh - 8) continue;
+        if (!hits(box, rects)) { chosen = { side: sides[s], bottom: bottom }; break; }
+      }
+    }
+    if (!chosen) chosen = { side: "right", bottom: baseBottom };
+    placeAt(chosen.side, inset, chosen.bottom);
   }
   function typing() { var a = d.activeElement; return !!(a && !panel.contains(a) && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) && w.matchMedia("(max-width: 767px)").matches); }
   function place() {
