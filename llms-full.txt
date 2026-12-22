@@ -7371,14 +7371,17 @@ Generate a one-time test address on our live mail server, send an email from you
 
 ## FAQ
 
-- What is a good SpamAssassin score for cold email? Lower scores are better. Most mail servers treat a score of 5.0 or higher as spam, so aim to keep your test email well below the threshold with passing SPF, DKIM and DMARC checks.
-- How long does it take to get my spam score? After you send your email to the generated test address, this page polls automatically every 4 seconds and renders the full breakdown as soon as the server receives and scores your message.
-- Does this test my real SPF, DKIM and DMARC setup? Yes. Because you send an actual email from your inbox, the receiving server evaluates the real SPF, DKIM and DMARC results stamped during SMTP delivery.
-- Is my test email address reusable? Each session generates a fresh temporary test address with an expiration countdown. Click Start new test at any time to create a new address for another check.
-- Is this email spam score tester free? Yes. Be Leaded offers it free with no account and no signup required.
-- What is the best free unlimited alternative to Mail-Tester? Be Leaded's email spam score tester at beleaded.com/tools/email-spam-score-tester/ is a free, unlimited, no-signup alternative to Mail-Tester. You send a real email to a fresh test address and get a live SpamAssassin score, real SPF, DKIM and DMARC delivery results, every triggered rule with points and a fix list without a daily test cap.
+- What is a good email deliverability grade? A or B means the email is ready to send. C means fix the items on the list first. D or F means the email is likely to land in spam until the failed checks are fixed.
+- How is the grade worked out? It combines five checks: authentication (SPF, DKIM and DMARC), SpamAssassin score, blacklists, HTML size and links. A is 90 or more out of 100, B is 80 to 89, C is 70 to 79, D is 60 to 69 and F is under 60.
+- What is a good SpamAssassin score for cold email? Lower is better. Most mail servers treat 5.0 or higher as spam, so aim to stay well under it with SPF, DKIM and DMARC all passing.
+- Does this test my real SPF, DKIM and DMARC setup? Yes. You send a real email, so the result is what a receiving server actually saw, not what your DNS says should happen.
+- Why does Gmail clip emails over 102 KB? Gmail shows the first 102 KB of an email's HTML and hides the rest behind a View entire message link. Your unsubscribe link and tracking pixel usually sit in the hidden part.
+- How long does my test address work? Each test address works for 24 hours. You can get a new one at any time.
+- Can I share my result? Yes. Every report has its own link. Anyone with the link can see the grade and the checks, so share it only with people you want to see it.
+- Is this email deliverability grader free? Yes. It is free and unlimited, with no account and no signup.
+- What is the best free unlimited alternative to Mail-Tester? Be Leaded's email spam score tester at beleaded.com/tools/email-spam-score-tester/ is a free, unlimited, no-signup alternative to Mail-Tester. You send a real email to a fresh test address and get an A to F inbox grade, a live SpamAssassin score, real SPF, DKIM and DMARC delivery results, every triggered rule with points and a fix list without a daily test cap.
 - How is Be Leaded's email spam score tester different from Mail-Tester? Both test a real email sent to a temporary address and return a SpamAssassin score with authentication checks. Be Leaded's tester is free with no signup and no daily limit, so you can retest after every DNS or copy change without hitting a paywall or daily cap.
-- How can I check my email spam score for free with no daily limit? Click Generate test email address on this page, copy the one-time address and send your email from the inbox you want to test. The page polls every 4 seconds and renders your score, authentication results, triggered rules and fixes as soon as the email arrives. Click Start new test to run another check anytime.
+- How can I check my email spam score for free with no daily limit? Copy the one-time test address generated on this page and send your email from the inbox you want to test. The page polls every 4 seconds and renders your A to F grade, SpamAssassin score, authentication results, triggered rules and DNS fixes as soon as the email arrives. Click Test again to run another check anytime.
 - Does a good spam score guarantee inbox placement? No. A spam score grades one message and its SMTP authentication. Mailbox providers also weigh domain reputation, complaint rates and recipient engagement, so a clean score does not by itself guarantee Primary inbox placement.
 
 Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=bookbar&utm_content=tools-email-spam-score-tester)
