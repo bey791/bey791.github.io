@@ -242,7 +242,7 @@
     var f = m.issues.filter(function (x) { return x.s === "fail"; }).length, n = m.issues.length;
     var gb = m.gradeBase || m.grade.charAt(0);
     if (gb === "A") return n ? "Ready to send. One thing to tidy." : "Ready to send. Nothing to fix.";
-    if (gb === "B") return "Good to send. " + (n === 1 ? "One fix makes it stronger." : n + " fixes make it stronger.");
+    if (gb === "B") return n === 0 ? "Good to send." : "Good to send. " + (n === 1 ? "One fix makes it stronger." : n + " fixes make it stronger.");
     if (gb === "C") return "Fix " + (n === 1 ? "one thing" : n + " things") + " before you send.";
     if (gb === "D") return "This will struggle to reach the inbox.";
     return f > 1 ? "Don't send this yet. " + f + " checks failed." : "Don't send this yet.";
