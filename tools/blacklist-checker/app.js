@@ -195,6 +195,7 @@
           '</div>' +
           '<p class="lt-note">Every DNSBL queried by our API is listed above by name. Spamhaus zones are excluded due to Spamhaus query policy restrictions on shared resolvers.</p>' +
         '</div>' +
+        '<aside class="t-cta" aria-label="Get help with these results"><p>' + (data.listedCount > 0 ? 'Want this fixed for you? Thirty minutes with the founder. Bring this report and leave with a fix plan.' : 'Want outbound that stays off these lists? Book a 30-minute call.') + '</p><a class="t-btn t-btn-sm" href="https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&amp;utm_medium=tool&amp;utm_campaign=results&amp;utm_content=tools-blacklist-checker" target="_blank" rel="noopener noreferrer" data-cta="results" data-tool="blacklist-checker" data-cta-position="results">Book a 30-minute call</a></aside>' +
       '</div>';
 
     d.getElementById('bl-copy-res').addEventListener('click', function(){ T.copyText(buildSummaryText(data), this, 'Copied'); });

@@ -2945,14 +2945,12 @@
       return null;
     }
   }
-  /* Exact pathname match. These five pages keep GA4 params only. */
+  /* Exact pathname match. These three pages keep GA4 params only. */
   function blTermPageExcepted() {
     var path = "";
     try { path = location.pathname; }
     catch (err) { return false; }
-    return path === "/" ||
-      path === "/cold-email-agency/" ||
-      path === "/appointment-setting/" ||
+    return path === "/appointment-setting/" ||
       path === "/guides/best-meeting-booking-company/" ||
       path === "/paid-social-agency/";
   }
@@ -2975,7 +2973,7 @@
   /* utm_term is the traffic class and host, for example ai-chatgpt.com or
      organic-google.com. A direct visit gets one only when bl_ft.utm_source is
      an AI or organic source. Direct with no source, a missing bl_ft, and the
-     five excepted pathnames are left alone. Nav slot links are left alone.
+     three excepted pathnames are left alone. Nav slot links are left alone.
      An existing utm_term stays. Other query keys stay byte-identical. */
   function blAppendCalendlyUtmTerm() {
     var ft, tc, host, links, i, attr, raw, parsed, next, base, hashAt, p, key, hasTerm;
