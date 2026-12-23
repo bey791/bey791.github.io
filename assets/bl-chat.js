@@ -33,17 +33,50 @@
   function store(key, val) {
     try {
       if (val === undefined) return JSON.parse(w.sessionStorage.getItem(key) || "null");
-      if (val === null) w.sessionStorage.removeItem(key); else w.sessionStorage.setItem(key, JSON.stringify(val));
+      if (val === null) { w.sessionStorage.removeItem(key); return null; }
+      w.sessionStorage.setItem(key, JSON.stringify(val));
+      return val;
     } catch (x) {}
     return null;
+  }
+  function pageContext(p) {
+    var tools = {
+      "/tools/": ["T0", "Ask Be Leaded", "Trying one of our free tools? Tell us what you are checking and we will point you to the fix.", "Cold Email & Deliverability"],
+      "/tools/email-spam-score-tester/": ["T1", "Get a quick audit", "Saw you are checking your spam score. Want help fixing what is landing you in spam?", "Cold Email & Deliverability"],
+      "/tools/blacklist-checker/": ["T2", "Get a quick audit", "Saw you are checking blacklists. Want help getting your domain or IP delisted and kept clean?", "Cold Email & Deliverability"],
+      "/tools/outbound-calculator/": ["T3", "Ask Be Leaded", "Planning your outbound numbers? We can build the list, sending setup and copy, and book the meetings for you.", "Cold Email & Deliverability"],
+      "/tools/inbox-setup-checker/": ["T4", "Get a quick audit", "Checking your inbox setup? If anything fails, we can set up and warm sending domains for you.", "Cold Email & Deliverability"],
+      "/tools/email-deliverability-checker/": ["T5", "Get a quick audit", "Checking deliverability? If SPF, DKIM or DMARC looks off, we can fix it and keep your mail in the inbox.", "Cold Email & Deliverability"],
+      "/tools/dmarc-spf-dkim-generator/": ["T6", "Get a quick audit", "Generating DNS records? We can publish them correctly and monitor them so your mail keeps landing.", "Cold Email & Deliverability"],
+      "/tools/spam-word-checker/": ["T7", "Get a quick audit", "Checking your copy for spam words? We write cold email that gets replies, and you approve every line.", "Cold Email & Deliverability"],
+      "/tools/email-header-analyzer/": ["T8", "Get a quick audit", "Reading email headers? If the results point to a delivery problem, we can find the cause and fix it.", "Cold Email & Deliverability"],
+      "/tools/subject-line-tester/": ["T9", "Ask Be Leaded", "Testing subject lines? We write and test cold email and newsletters that get opened and answered.", "Cold Email & Deliverability"],
+      "/tools/linkedin-sms-character-counter/": ["T10", "Ask Be Leaded", "Writing LinkedIn or SMS messages? We run LinkedIn outreach and consent based SMS for brands.", "Quick Question"],
+      "/tools/mx-lookup/": ["T11", "Get a quick audit", "Looking up MX records? We can check your full sending setup and fix anything that hurts delivery.", "Cold Email & Deliverability"],
+      "/tools/reverse-dns-checker/": ["T12", "Get a quick audit", "Checking reverse DNS? We can review your sending setup end to end and fix what holds it back.", "Cold Email & Deliverability"],
+      "/tools/domain-age-checker/": ["T13", "Get a quick audit", "Checking domain age? New sending domains need the right setup and warmup, and we handle both.", "Cold Email & Deliverability"]
+    };
+    var row, slugBit;
+    if (tools[p]) { row = tools[p]; return { id: row[0], launcher: row[1], opener: row[2], highlight: row[3] }; }
+    if (p.indexOf("/tools/") === 0) {
+      slugBit = p.slice(7);
+      return { id: "TF", launcher: /spam|blacklist|dmarc|spf|dkim|deliverability|mx|dns|inbox|header|domain/.test(slugBit) ? "Get a quick audit" : "Ask Be Leaded", opener: "Need help acting on what this tool shows? Tell us what you are working on and we will point you to the next step.", highlight: "Cold Email & Deliverability" };
+    }
+    if (p === "/cold-email-agency/" || p === "/cold-email-deliverability/" || p === "/outsourced-sdr-team/" || p === "/full-cycle-outbound-lead-generation/") return { id: "S1", launcher: "Ask Be Leaded", opener: "Want cold email that lands in the inbox and books qualified meetings? Tell us where you are today.", highlight: "Cold Email & Deliverability" };
+    if (p === "/ecommerce-email-sms-marketing/" || p === "/ecommerce-newsletter-agency/" || p === "/newsletter-agency/" || p === "/mailerlite-agency/" || p === "/sms-marketing-agency/" || p === "/newsletters/") return { id: "S2", launcher: "Ask Be Leaded", opener: "Want email, SMS and newsletter flows that bring customers back? Tell us what you run today.", highlight: "Ecommerce Email/SMS Flows" };
+    if (p === "/ai-voice-agents/" || p === "/ai-voice-agent-for-restaurants/" || p === "/ai-appointment-booking-agent-medical-practices/" || p === "/custom-ai-agent-development/" || p === "/ai-automation-agency/" || p === "/ai-implementation-small-business/" || p === "/marketing-workflows/") return { id: "S3", launcher: "Ask Be Leaded", opener: "Want every inbound lead called back and booked fast? Tell us how leads reach you today.", highlight: "AI Voice Agent" };
+    if (p === "/ai-seo-agency/") return { id: "S4", launcher: "Ask Be Leaded", opener: "Want your company to show up when buyers ask ChatGPT and Google? Tell us where you stand today.", highlight: "AI SEO / ChatGPT Visibility" };
+    if (p === "/appointment-setting/" || p === "/appointment-setting-for-commercial-roofing/" || p === "/lead-generation-services/" || p === "/lead-generation-outsourcing/" || p === "/lead-generation-for-technology-companies/" || p === "/linkedin-lead-generation-agency/" || p === "/cold-calling-services/" || p === "/demand-generation-agency/" || p === "/month-to-month-lead-generation/" || p === "/it-lead-generation/" || p === "/account-based-marketing-agency/" || p === "/m-and-a-deal-flow/" || p === "/private-equity-deal-sourcing/" || p === "/search-fund-deal-sourcing/" || p === "/m-and-a-buyer-outreach/" || p.indexOf("/industries/") === 0) return { id: "S5", launcher: "Ask Be Leaded", opener: "Want more qualified sales meetings on your calendar? Tell us what you sell and who you sell to.", highlight: "Cold Email & Deliverability" };
+    if (p === "/" || p === "/services/" || p === "/match/") return { id: "S6", launcher: "Ask Be Leaded", opener: "What are you looking to grow or fix right now?", highlight: "" };
+    return { id: "SF", launcher: "Ask Be Leaded", opener: "What are you looking to grow or fix right now?", highlight: "" };
   }
 
   /* ---------------- where the visitor is ---------------- */
   var path = (CFG.path || w.location.pathname).replace(/index\.html$/, "");
+  if (path.length > 1 && path.charAt(path.length - 1) !== "/") path += "/";
   var slug = path.replace(/^\/+|\/+$/g, "").replace(/\//g, "-") || "home";
-  var DELIV = /^\/tools\/(email-spam-score-tester|blacklist-checker|email-deliverability-checker|dmarc-spf-dkim-generator|mx-lookup|inbox-setup-checker|email-header-analyzer|reverse-dns-checker|domain-age-checker|spam-word-checker)\//;
-  var onDeliv = DELIV.test(path);
-  var lead1 = /ecommerce|mailerlite|newsletter|sms-marketing|marketing-workflows/.test(path) ? "ecom" : /voice|appointment-booking/.test(path) ? "voice" : /ai-seo/.test(path) ? "aiseo" : "cold";
+  var PAGE = pageContext(path);
+  var lead1 = PAGE.highlight === "Ecommerce Email/SMS Flows" ? "ecom" : PAGE.highlight === "AI Voice Agent" ? "voice" : PAGE.highlight === "AI SEO / ChatGPT Visibility" ? "aiseo" : "cold";
   var utm = (function () {
     var keys = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"], found = {}, any = false, sp;
     try { sp = new URLSearchParams(w.location.search); } catch (x) { sp = null; }
@@ -54,35 +87,33 @@
   var ctx = null;
 
   /* ---------------- the flow ---------------- */
-  var VOL = ["Not sending yet", "Under 5,000", "5,000 to 25,000", "25,000 to 100,000", "Over 100,000"];
   var TOPICS = {
-    cold: { label: "Cold email and deliverability", sub: "Replies, meetings, inbox placement",
-      q: "What's getting in the way?", pains: ["Emails land in spam", "Not enough replies or meetings", "Starting outbound from zero", "Need to send more, safely"],
-      sizeQ: "How many emails do you send a month?", sizes: VOL,
+    cold: { label: "Cold Email & Deliverability", sub: "",
+      q: "How is your cold email running today?", pains: ["Not sending yet", "Sending, but landing in spam", "Sending, but few replies", "Sending well and want to scale"],
       next: "On the call we look at your domain setup, your sending volume and where replies drop off. You leave with a plan.",
       more: ["/tools/email-spam-score-tester/", "Run the free spam score test"] },
-    ecom: { label: "Ecommerce email and SMS flows", sub: "Klaviyo or MailerLite",
-      q: "What do you want fixed first?", pains: ["Flows are broken or missing", "Moving to MailerLite or Klaviyo", "More revenue from my list", "I need someone to run it"],
-      sizeQ: "How big is your list?", sizes: ["Under 5,000", "5,000 to 25,000", "25,000 to 100,000", "Over 100,000"],
+    ecom: { label: "Ecommerce Email/SMS Flows", sub: "",
+      q: "Where are your email and SMS flows today?", pains: ["No flows set up yet", "Flows live, but underperforming", "Switching platforms, such as to MailerLite", "Want newsletters and campaigns managed"],
       next: "On the call we go through your core flows and what each one earns. You leave with a fix list.",
       more: ["/ecommerce-email-sms-marketing/", "Read the flows guide"] },
-    voice: { label: "AI voice agent", sub: "Inbound calls and booking",
-      q: "Where are calls or leads slipping?", pains: ["Missed calls after hours", "Slow follow-up on new leads", "Booking takes too much staff time", "Not sure yet"],
-      sizeQ: "How many calls or leads a week?", sizes: ["Under 50", "50 to 200", "200 to 1,000", "Over 1,000"],
+    voice: { label: "AI Voice Agent", sub: "",
+      q: "What should the voice agent handle?", pains: ["Inbound calls and booking", "Calling back new leads fast", "After hours and overflow calls", "Outbound follow up with opted in leads"],
       next: "On the call we map where calls and leads slip, and what a voice agent would handle for you.",
       more: ["/ai-voice-agents/", "See how the voice agent works"] },
-    aiseo: { label: "AI SEO and ChatGPT visibility", sub: "Getting named in AI answers",
-      q: "What's the gap?", pains: ["We don't show up in ChatGPT", "Competitors get named instead", "I want an AI visibility check", "Not sure yet"],
-      sizeQ: "How big is your team?", sizes: ["Just me", "2 to 10", "11 to 50", "Over 50"],
+    aiseo: { label: "AI SEO / ChatGPT Visibility", sub: "",
+      q: "How visible are you in AI search today?", pains: ["Not showing up in ChatGPT or AI answers", "Show up sometimes, want more", "Not sure, want a check", "Want SEO and AI visibility together"],
       next: "On the call we check where your brand shows up in ChatGPT and AI search today, and what to fix first.",
       more: ["/ai-seo-agency/", "See the AI SEO service"] },
-    deliv: { label: "Deliverability help", sub: "",
-      q: "Checking deliverability?", pains: ["Fix my spam score", "Get off a blacklist", "Set up SPF, DKIM and DMARC", "Emails land in spam"],
-      sizeQ: "How many emails do you send a month?", sizes: VOL,
+    ask: { label: "Quick Question", sub: "",
+      q: "What is your question about?", pains: ["Pricing and terms", "How fast you can launch", "Deliverability or compliance", "Which service fits me", "Something else"],
+      next: "Thirty minutes with Ahmad, the founder.",
+      more: null },
+    deliv: { label: "Cold Email & Deliverability", sub: "",
+      q: "How is your cold email running today?", pains: ["Not sending yet", "Sending, but landing in spam", "Sending, but few replies", "Sending well and want to scale"],
       next: "On the call we look at your domain setup, your sending volume and what your test shows. You leave with a plan.",
       more: ["/cold-email-deliverability/", "Read the deliverability guide"] }
   };
-  var ORDER = ["cold", "ecom", "voice", "aiseo"];
+  var ORDER = ["cold", "ecom", "voice", "aiseo", "ask"];
   ORDER.sort(function (a, b) { return (b === lead1) - (a === lead1); });
   /* Answers come from the public FAQ and pricing pages. Change them there first, then here. */
   var FAQ = {
@@ -94,8 +125,8 @@
 
   /* ---------------- state ---------------- */
   function fresh() { return { view: "home", trail: [], topic: "", pain: "", size: "", domain: "", name: "", email: "", question: "", faq: "", saved: null, started: 0, steps: [], deliv: null, emailStatus: "" }; }
-  var S = store("blc:state:v1") || fresh();
-  function save() { store("blc:state:v1", S); }
+  var S = store("blc:state:v2") || fresh();
+  function save() { store("blc:state:v2", S); }
   var launch, panel, body, bar, backBtn, scrim, lastFocus = null, isOpen = false;
 
   /* ---------------- views ---------------- */
@@ -141,7 +172,7 @@
   }
   function ftUtmTerm() {
     var p = w.location && w.location.pathname || "";
-    if (p === "/" || p === "/cold-email-agency/" || p === "/appointment-setting/" || p === "/guides/best-meeting-booking-company/" || p === "/paid-social-agency/") return "";
+    if (p === "/appointment-setting/" || p === "/guides/best-meeting-booking-company/" || p === "/paid-social-agency/") return "";
     var raw, ft;
     try { raw = w.localStorage.getItem("bl_ft"); } catch (x) { return ""; }
     if (!raw) return "";
@@ -184,37 +215,29 @@
   }
   var VIEWS = {
     home: function () {
-      if (onDeliv) {
-        var T = TOPICS.deliv, lead = ctx && ctx.needsHelp && ctx.result ? "Your result: " + ctx.result + ". Want help fixing it?" : "We can help you fix a spam score or a blacklist listing. What do you need?";
-        return '<h3 class="blc-q" tabindex="-1">' + esc(T.q) + '</h3><p class="blc-hint">' + esc(lead) + '</p><ul class="blc-opts">' +
-          T.pains.map(function (p, i) { return opt('data-blc="pain" data-v="' + i + '" data-topic="deliv"', p); }).join("") + opt('data-blc="go" data-v="faq"', "Just have a quick question", "", true) + "</ul>";
-      }
-      return '<h3 class="blc-q" tabindex="-1">What are you looking to grow or fix right now?</h3><p class="blc-hint">Pick one. It takes about a minute.</p><ul class="blc-opts">' +
-        ORDER.map(function (t) { return opt('data-blc="topic" data-v="' + t + '"', TOPICS[t].label, TOPICS[t].sub); }).join("") + opt('data-blc="go" data-v="faq"', "Just have a quick question", "", true) + "</ul>";
+      var opener = PAGE.opener;
+      if (ctx && ctx.needsHelp && ctx.result) opener = "Your result: " + ctx.result + ". Want help fixing it?";
+      return '<h3 class="blc-q" tabindex="-1">' + esc(opener) + '</h3><p class="blc-hint">Pick what fits best.</p><ul class="blc-opts">' +
+        ORDER.map(function (t) {
+          var hint = PAGE.highlight && TOPICS[t].label === PAGE.highlight ? " is-hint" : "";
+          return '<li><button type="button" class="blc-opt' + hint + '" data-blc="topic" data-v="' + t + '"><span>' + esc(TOPICS[t].label) + "</span>" + IC.chev + "</button></li>";
+        }).join("") + '</ul><div class="blc-home-cta">' + bookBtn(false) + "</div>";
     },
     pain: function () {
-      var T = TOPICS[S.topic];
-      return said() + '<h3 class="blc-q" tabindex="-1">' + esc(T.q) + '</h3><ul class="blc-opts">' + T.pains.map(function (p, i) { return opt('data-blc="pain" data-v="' + i + '"', p); }).join("") + "</ul>";
-    },
-    size: function () {
-      var T = TOPICS[S.topic];
-      return said() + '<h3 class="blc-q" tabindex="-1">' + esc(T.sizeQ) + '</h3><p class="blc-hint">A rough range is fine.</p><ul class="blc-tiles">' +
-        T.sizes.map(function (z, i) { return '<li><button type="button" class="blc-tile" data-blc="size" data-v="' + i + '">' + esc(z) + "</button></li>"; }).join("") + "</ul>";
-    },
-    domain: function () {
-      return said() + '<h3 class="blc-q" tabindex="-1">What\'s your website?</h3><p class="blc-hint">So we can look at it before we talk.</p>' +
-        '<form class="blc-form" data-blc-form="domain" novalidate><div class="blc-field"><label for="blc-domain">Website or sending domain</label>' +
-        '<input class="blc-input" id="blc-domain" name="domain" type="text" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" placeholder="yourcompany.com" value="' + esc(S.domain || (ctx && ctx.target) || "") + '"></div>' +
-        '<p class="blc-err" id="blc-err" role="alert" hidden></p><div class="blc-row"><button type="button" class="blc-link" data-blc="skip">Skip</button><button type="submit" class="blc-btn">Next</button></div></form>';
+      var T = TOPICS[S.topic] || TOPICS.cold;
+      return said() + '<h3 class="blc-q" tabindex="-1">' + esc(T.q) + '</h3><ul class="blc-opts">' + T.pains.map(function (p, i) { return opt('data-blc="pain" data-v="' + i + '"', p); }).join("") +
+        (S.topic === "ask" ? '<li><button type="button" class="blc-link" data-blc="skipq">Skip and type my question</button></li>' : "") + "</ul>";
     },
     contact: function () {
       return said() + '<h3 class="blc-q" tabindex="-1">Where should we send your next step?</h3>' +
         '<form class="blc-form" data-blc-form="contact" novalidate>' +
-        '<div class="blc-field"><label for="blc-name">Your name</label><input class="blc-input" id="blc-name" name="name" type="text" autocomplete="name" value="' + esc(S.name) + '"></div>' +
-        '<div class="blc-field"><label for="blc-email">Work email</label><input class="blc-input" id="blc-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" placeholder="you@company.com" value="' + esc(S.email) + '"></div>' +
+        '<div class="blc-field"><label for="blc-domain">Website</label><input class="blc-input" id="blc-domain" name="domain" type="text" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" placeholder="yourcompany.com" value="' + esc(S.domain || (ctx && ctx.target) || "") + '"></div>' +
+        (S.topic === "ask" ? '<div class="blc-field"><label for="blc-question">Your question</label><textarea class="blc-input" id="blc-question" name="question" maxlength="500" placeholder="Type your question here">' + esc(S.question) + "</textarea></div>" : "") +
+        '<div class="blc-field"><label for="blc-name">Name</label><input class="blc-input" id="blc-name" name="name" type="text" autocomplete="name" placeholder="Your name" value="' + esc(S.name) + '"></div>' +
+        '<div class="blc-field"><label for="blc-email">Work email</label><input class="blc-input" id="blc-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" placeholder="you@yourcompany.com" value="' + esc(S.email) + '"></div>' +
         '<input class="blc-hp" type="text" name="company_site" tabindex="-1" autocomplete="off" aria-hidden="true">' +
-        '<p class="blc-err" id="blc-err" role="alert" hidden></p><div class="blc-row"><span></span><button type="submit" class="blc-btn">Send</button></div>' +
-        '<p class="blc-fine">We use this to reply about your request. Nothing else. <a href="' + esc(CFG.privacy) + '" target="_blank" rel="noopener">Privacy policy</a></p></form>';
+        '<p class="blc-err" id="blc-err" role="alert" hidden></p><div class="blc-row"><span></span><button type="submit" class="blc-btn">See my next step</button></div>' +
+        '<p class="blc-fine">We use this only to reply about your request. <a href="' + esc(CFG.privacy) + '" target="_blank" rel="noopener">Privacy policy</a></p></form>';
     },
     done: function () {
       var T = TOPICS[S.topic] || TOPICS.cold, first = String(S.name || "").trim().split(/\s+/)[0], ok = S.saved !== false;
@@ -247,13 +270,13 @@
         '<div class="blc-next">' + mark("blc-next-mark") + "<p>Thirty minutes with Ahmad, the founder.</p>" + bookBtn(false) + "</div>";
     }
   };
-  var STEP = { home: 0, pain: 1, size: 2, domain: 3, contact: 4, done: 5, faq: 0, answer: 0, ask: 0, asked: 5 };
+  var STEP = { home: 0, pain: 1, contact: 2, done: 3, faq: 0, answer: 0, ask: 0, asked: 3 };
   function draw(focus) {
     if (!VIEWS[S.view]) S = fresh();
     body.innerHTML = '<div class="blc-view">' + VIEWS[S.view]() + "</div>";
     body.scrollTop = 0;
     var n = STEP[S.view] || 0;
-    bar.style.width = Math.round(n / 5 * 100) + "%";
+    bar.style.width = Math.round(n / 3 * 100) + "%";
     backBtn.hidden = !S.trail.length || S.view === "done" || S.view === "asked";
     save();
     if (focus) { var q = body.querySelector(".blc-q"); if (q) try { q.focus({ preventScroll: true }); } catch (x) {} }
@@ -317,16 +340,18 @@
     ev.preventDefault();
     var f = form.elements, btn = form.querySelector(".blc-btn");
     [].forEach.call(form.querySelectorAll("[aria-invalid]"), function (x) { x.removeAttribute("aria-invalid"); });
-    if (kind === "domain") {
-      var dm = cleanDomain(f.domain.value);
-      if (!dm) return fail(form, "Enter a website like yourcompany.com, or tap Skip.", f.domain);
-      S.domain = dm; go("contact"); return;
-    }
     var bot = f.company_site && f.company_site.value, quick = Date.now() - (S.started || 0) < 2500;
     var em = String(f.email.value || "").trim();
     if (kind === "contact") {
+      var rawDom = String(f.domain && f.domain.value || "").trim();
+      if (rawDom) {
+        var dm = cleanDomain(rawDom);
+        if (!dm) return fail(form, "Enter your company website, like yourcompany.com.", f.domain);
+        S.domain = dm;
+      } else S.domain = "";
+      if (S.topic === "ask" && f.question) S.question = String(f.question.value || "").trim().slice(0, 500);
       var nm = String(f.name.value || "").trim();
-      if (nm.length < 2) return fail(form, "Add your name so we know who to ask for.", f.name);
+      if (nm.length < 2) return fail(form, "Enter your name.", f.name);
       S.name = nm.slice(0, 80);
     } else {
       var qn = String(f.question.value || "").trim();
@@ -344,9 +369,8 @@
     if (!t) return;
     var a = t.getAttribute("data-blc"), v = t.getAttribute("data-v");
     if (a === "topic") { S.topic = v; S.pain = S.size = ""; go("pain"); }
-    else if (a === "pain") { if (t.getAttribute("data-topic")) S.topic = t.getAttribute("data-topic"); S.pain = TOPICS[S.topic].pains[+v]; go("size"); }
-    else if (a === "size") { S.size = TOPICS[S.topic].sizes[+v]; go("domain"); }
-    else if (a === "skip") { S.domain = ""; go("contact"); }
+    else if (a === "pain") { if (t.getAttribute("data-topic")) S.topic = t.getAttribute("data-topic"); S.pain = TOPICS[S.topic].pains[+v]; go("contact"); }
+    else if (a === "skipq") { S.pain = ""; go("contact"); }
     else if (a === "faq") { S.faq = v; go("answer"); }
     else if (a === "go") { if (v === "home") { S.trail = []; S.view = "home"; draw(true); } else go(v); }
     else if (a === "back") back();
@@ -386,7 +410,7 @@
   }
 
   /* ---------------- launcher manners: stay visible, and move off a control when needed ---------------- */
-  var AVOID = 'a[href],button,summary,input,select,textarea,label,[role="button"],.book-bar,.blc-keep-clear';
+  var AVOID = 'a[href],button,summary,input,select,textarea,label,[role="button"],.book-bar,.cta-note,.blc-keep-clear';
   var awayT = 0, miniAt = 160;
   function overlaps(a, b) {
     return !(a.right <= b.left + 1 || a.left >= b.right - 1 || a.bottom <= b.top + 1 || a.top >= b.bottom - 1);
@@ -483,8 +507,8 @@
     }
     launch = d.createElement("button");
     launch.type = "button"; launch.className = "blc-launch"; launch.id = "blc-launch";
-    launch.setAttribute("aria-expanded", "false"); launch.setAttribute("aria-controls", "blc-panel"); launch.setAttribute("aria-label", "Ask Be Leaded. Opens a short guided chat.");
-    launch.innerHTML = "<i>" + mark() + "</i><span>Ask Be Leaded</span>";
+    launch.setAttribute("aria-expanded", "false"); launch.setAttribute("aria-controls", "blc-panel"); launch.setAttribute("aria-label", PAGE.launcher + ". Opens a short guided chat.");
+    launch.innerHTML = "<i>" + mark() + "</i><span>" + esc(PAGE.launcher) + "</span>";
     scrim = d.createElement("button");
     scrim.type = "button"; scrim.className = "blc-scrim"; scrim.setAttribute("aria-label", "Close chat"); scrim.tabIndex = -1;
     panel = d.createElement("section");
@@ -514,7 +538,7 @@
       ctx = c && typeof c === "object" ? c : null;
       if (!launch) return;
       var label = launch.querySelector("span");
-      if (label) label.textContent = ctx && ctx.needsHelp ? "Get help with this" : "Ask Be Leaded";
+      if (label) label.textContent = ctx && ctx.needsHelp ? "Get help with this" : PAGE.launcher;
       if (!isOpen && S.view === "home") draw(false);
     },
     state: function () { return JSON.parse(JSON.stringify(S)); }
