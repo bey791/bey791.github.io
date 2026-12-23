@@ -29440,3 +29440,20 @@ Bring your ideal buyer profile, channel mix and weekly calendar goals. Ahmad wil
 Book a 30-minute call
 Month to month, no long-term contract.
 Or email us sales@beleaded.com Copy
+
+# AI Search and Deliverability Index
+URL: https://www.beleaded.com/deliverability-index/
+
+The Be Leaded AI Search and Deliverability Index is a monthly benchmark of AI search readiness and email deliverability across 10,000 domains. The December 2026 snapshot was scanned on 22 Dec 2026. It scores B2B, SaaS and ecommerce domains on AI search readiness (GPTBot, OAI-SearchBot, PerplexityBot, ClaudeBot, llms.txt and JSON-LD) and email authentication (SPF, DKIM, DMARC and sending stack). Anyone can look up a domain free to see its full scorecard from the snapshot.
+
+Sections of the Index:
+- SaaS leaderboard: https://www.beleaded.com/deliverability-index/saas/
+- B2B leaderboard: https://www.beleaded.com/deliverability-index/b2b/
+- Ecommerce leaderboard: https://www.beleaded.com/deliverability-index/ecommerce/
+- AI crawlers: https://www.beleaded.com/deliverability-index/ai-crawlers/
+- DMARC adoption: https://www.beleaded.com/deliverability-index/dmarc-adoption/
+- Methodology: https://www.beleaded.com/deliverability-index/methodology/
+- Google Workspace: https://www.beleaded.com/deliverability-index/esp/google-workspace/
+- Microsoft 365: https://www.beleaded.com/deliverability-index/esp/microsoft-365/
+- Proofpoint: https://www.beleaded.com/deliverability-index/esp/proofpoint/
+- Mimecast: https://www.beleaded.com/deliverability-index/esp/mimecast/
