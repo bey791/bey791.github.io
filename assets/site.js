@@ -3239,7 +3239,7 @@
     if (window.blCalendlyOpen) return fn && fn();
     if (!blS) {
       blS = document.createElement("script");
-      blS.src = "/assets/js/calendly-popup.js?v=20261216c";
+      blS.src = "/assets/js/calendly-popup.js?v=20261223a";
       blS.addEventListener("error", function () { blBad = 1; });
       document.head.appendChild(blS);
     }
@@ -3275,7 +3275,7 @@
     if (!h) {
       h = document.createElement("div");
       h.className = "bl-cal-hold";
-      h.innerHTML = "<div class=bl-cal-hold-spin><div></div><div></div><div></div></div>";
+      h.setAttribute("aria-hidden", "true");
       h.addEventListener("click", function (ev) {
         ev.preventDefault();
         blCancel();

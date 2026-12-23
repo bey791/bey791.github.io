@@ -184,7 +184,7 @@
     var id = opt.id ? ' id="' + esc(opt.id) + '"' : "";
     var hid = opt.hidden ? " hidden" : "";
     var pid = opt.textId ? ' id="' + esc(opt.textId) + '"' : "";
-    return '<div class="t-cta"' + id + hid + "><p" + pid + ">" + esc(text) + '</p><a class="t-btn t-btn-sm" href="' + cta(slug, pos) + '" target="_blank" rel="noopener" data-cta="' + esc(pos) + '" data-tool="' + esc(slug) + '" data-cta-position="' + esc(pos) + '">Book a 15-min teardown of these results</a></div>';
+    return '<div class="t-cta"' + id + hid + "><p" + pid + ">" + esc(text) + '</p><a class="t-btn t-btn-sm" href="' + cta(slug, pos) + '" target="_blank" rel="noopener" data-cta="' + esc(pos) + '" data-tool="' + esc(slug) + '" data-cta-position="' + esc(pos) + '">Book a 30-min teardown of these results</a></div>';
   }
   function paintCta(el, slug, text, position) {
     if (!el) return;
@@ -197,7 +197,7 @@
       a.setAttribute("data-cta", position);
       a.setAttribute("data-tool", slug);
       a.setAttribute("data-cta-position", position);
-      a.textContent = "Book a 15-min teardown of these results";
+      a.textContent = "Book a 30-min teardown of these results";
     }
     el.hidden = false;
   }
