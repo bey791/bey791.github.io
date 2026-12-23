@@ -1,0 +1,342 @@
+/* Be Leaded AI Search & Deliverability Index (design pass, 23 Dec 2026).
+   Loads after site.css, tools.css and grader.css, and replaces the old index.css one for one: same class names, no markup change needed.
+   House rules kept here: no gradients, no uppercase labels, no monospaced type, every table stacks under 720px.
+   Breakpoints: 1180px (checks get their names), 960px (heading beside content), 720px (tables stack), 520px (phone lookup bar). */
+
+/* ---------- 1. Frame ---------- */
+.di{
+  --t-pass:#E6F7CC;--t-pass-ink:#2B4A00;--t-warn:#FFF0C2;--t-warn-ink:#5C4300;--t-warn-line:#E2C46B;--t-fail:#FCE3DA;--t-fail-ink:#8A2E16;--t-fail-line:#EDB4A1;
+  --di-yes:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.4 6.5l2.4 2.4 4.8-5.6'/%3E%3C/svg%3E");
+  --di-no:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M3 3l6 6M9 3L3 9'/%3E%3C/svg%3E");
+  --di-look:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M6 2.2v4.4M6 9.7v.1'/%3E%3C/svg%3E");
+  --di-none:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M3 6h6'/%3E%3C/svg%3E");
+  --di-arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 2v8M2.8 6.8L6 10l3.2-3.2'/%3E%3C/svg%3E");
+  max-width:1200px;margin-inline:auto;
+  padding:clamp(14px,2.4vw,28px) max(var(--gutter,16px),env(safe-area-inset-right,0px)) clamp(72px,9vw,120px) max(var(--gutter,16px),env(safe-area-inset-left,0px));
+  color:var(--ink,#111204);font-family:var(--text);font-variant-numeric:tabular-nums;overflow-x:clip
+}
+.di *,.di ::before,.di ::after{box-sizing:border-box}
+.di code,.di pre,.di kbd,.di samp{font-family:var(--text)}
+.di a{overflow-wrap:break-word}
+.di a:focus-visible,.di button:focus-visible,.di summary:focus-visible{outline:3px solid var(--lime-3,#A6E23A);outline-offset:3px;border-radius:6px}
+
+/* ---------- 2. Page head ---------- */
+.di-crumb{margin:0 0 clamp(18px,2.6vw,30px);font-size:14px;line-height:1.5;color:var(--ink-3,#6B7160);overflow-wrap:break-word}
+.di-crumb a{display:inline-block;margin:-11px 0;padding:11px 0;color:var(--ink-2,#474C3C);text-decoration:none}
+.di-crumb a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.di h1:not(.di-h1){max-width:19ch;margin:0;font-family:var(--display);font-weight:650;font-size:clamp(2.35rem,1.35rem + 4vw,4.25rem);line-height:.98;letter-spacing:-.04em;text-wrap:balance;overflow-wrap:break-word}
+.di-lead{max-width:60ch;margin:clamp(16px,2vw,24px) 0 0;font-size:clamp(1.1rem,1rem + .45vw,1.32rem);line-height:1.5;color:var(--ink-2,#474C3C)}
+.di-meta{margin:14px 0 0;font-size:15px;line-height:1.5;color:var(--ink-3,#6B7160)}
+.di-meta a{color:var(--ink);font-weight:600;text-decoration-color:var(--line-2);text-underline-offset:3px}
+.di-meta a:hover{text-decoration-color:currentColor}
+
+/* ---------- 3. Sections ---------- */
+:where(.di) h2{font-family:var(--display);font-weight:640;font-size:clamp(1.6rem,1.3rem + 1.1vw,2.2rem);line-height:1.06;letter-spacing:-.03em}
+:where(.di) h3{font-family:var(--text)}
+.di-sec{margin-top:clamp(52px,6.4vw,84px);scroll-margin-top:96px}
+.di-sec>h2,.di-panel>h2,.di-panel>h3{margin:0;font-family:var(--display);font-weight:640;font-size:clamp(1.6rem,1.3rem + 1.1vw,2.2rem);line-height:1.06;letter-spacing:-.03em;color:var(--ink);text-wrap:balance;overflow-wrap:break-word}
+.di h2:not(:has(wbr~wbr)) wbr{display:none} /* a heading breaks at its spaces, not inside a short domain; longer names still wrap after a dot */
+.di-sec>h3{margin:28px 0 0;font:600 1.15rem/1.3 var(--text);letter-spacing:-.01em}
+.di-sec>h2+*{margin-top:20px}
+.di-sec>h2+.di-meta{margin-top:10px}
+.di-sec>.di-meta+*{margin-top:20px}
+.di-sec>p:not([class]){max-width:68ch;margin-bottom:0;font-size:17px;line-height:1.6;color:var(--ink-2)}
+.di-sec>p:not([class])+p:not([class]){margin-top:14px}
+.di-sec>ul:not([class]),.di-sec>ol:not([class]){margin-bottom:0;padding:0;list-style:none;border-top:1px solid var(--ink)}
+.di-sec>ul:not([class])>li,.di-sec>ol:not([class])>li{padding:15px 0;border-bottom:1px solid var(--line);font-size:17px;line-height:1.5;color:var(--ink)}
+
+/* Key figures: one ruled row on a desktop, a short ledger on a phone */
+.di .di-stats4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:clamp(32px,4vw,48px);padding:0;border-top:1px solid var(--ink)}
+.di .di-stats4 .gr-stat{padding:20px 20px 4px;border:0;border-left:1px solid var(--line);border-radius:0;background:none}
+.di .di-stats4 .gr-stat:first-child{padding-left:0;border-left:0}
+.di .di-stats4 b{display:block;font:650 clamp(1.9rem,1.3rem + 1.4vw,2.5rem)/1 var(--display);letter-spacing:-.04em;color:var(--ink);overflow-wrap:break-word}
+.di .di-stats4 span{display:block;margin-top:12px;font-size:16px;font-weight:600;line-height:1.3;color:var(--ink)}
+.di-stat-note{display:block;margin-top:3px;font-size:13.5px;line-height:1.4;color:var(--ink-3,#6B7160)}
+.di .gr-stat[data-s] small{color:inherit}
+.di-more{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px 20px;margin:26px 0 0;padding:20px 0 0;list-style:none;border-top:1px solid var(--line);font-size:14.5px;line-height:1.35;color:var(--ink-2,#474C3C)}
+.di-more li{min-width:0}
+.di-more b{display:block;margin-bottom:3px;font:640 1.3rem/1.1 var(--display);letter-spacing:-.03em;color:var(--ink)}
+
+/* ---------- 4. Domain lookup: the one dark panel on the page ---------- */
+.di-search{margin-top:clamp(28px,3.6vw,44px);padding:clamp(22px,3vw,36px);border-radius:28px;background:var(--night,#111204);color:var(--night-ink,#EEF2E4)}
+.di-search>h2{color:var(--night-ink,#EEF2E4)}
+.di-search>p:not([class]){max-width:52ch;margin:10px 0 0;font-size:16px;line-height:1.5;color:var(--night-ink-2,#A7AE97)}
+.di-search>.di-bar{margin-top:20px;border-color:transparent;box-shadow:none}
+.di-search>.di-bar:focus-within{border-color:transparent;box-shadow:0 0 0 4px color-mix(in srgb,var(--lime,#C7FB6D) 55%,transparent)}
+.di-search>.di-bar .t-btn{background:var(--lime,#C7FB6D);color:var(--ink,#111204)}
+.di-search>.di-bar .t-btn:hover{background:var(--lime-2,#B8F24F)}
+.di-search>.di-bar .t-btn:focus-visible{outline-color:var(--ink);outline-offset:-5px;border-radius:12px}
+.di-result{margin-top:20px;color:var(--ink)}
+.di-result:empty{display:none}
+.di-msg{margin:0;padding:18px 20px;border-radius:18px;background:var(--card,#fff);font-size:16px;line-height:1.5;color:var(--ink)}
+.di-msg p{margin:0 0 6px}
+.di-msg a{font-weight:600;color:var(--ink);text-underline-offset:3px}
+.di-lookup-rows{display:grid;gap:12px;margin-top:12px}
+.di-lookup-rows .gr-sec{border-color:transparent;box-shadow:none}
+.di-lookup-rows .gr-row>.gr-tag{display:none}
+.di-lookup-rows h3.di-sub-h{margin:0;padding:20px 22px 6px;font:700 20px/1.25 var(--text);letter-spacing:-.01em}
+.di-result .di-panel{margin-top:12px!important;border-color:transparent}
+.di-lookup-actions{display:flex;flex-wrap:wrap;gap:2px 22px;margin:14px 0 0;font-size:15.5px}
+.di-lookup-actions a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--night-ink,#EEF2E4);text-decoration-color:color-mix(in srgb,var(--night-ink,#EEF2E4) 45%,transparent);text-underline-offset:4px}
+.di-lookup-actions a:hover{color:var(--lime,#C7FB6D);text-decoration-color:currentColor}
+
+/* The hub opens with the lookup, then the figures. Visual order only: nothing you can tab to changes place. */
+.di:has(>.di-search){display:flex;flex-direction:column}
+.di:has(>.di-search)>.di-hero{display:contents}
+.di:has(>.di-search)>.di-search{order:1}
+.di:has(>.di-search)>.di-hero>.di-stats4{order:2}
+.di:has(>.di-search)>.di-hero>.di-more{order:3}
+.di:has(>.di-search)>.di-sec:not(.di-search){order:4}
+
+/* ---------- 5. Ranked tables ---------- */
+.di-rank{display:flex;flex-direction:column}
+.di-sortbar{display:none}
+.di-sort{padding:0;border:0;background:none;font:inherit;color:inherit;text-align:inherit;cursor:pointer}
+.di-table-wrap{max-width:100%;overflow:visible}
+.di-table{width:100%;border-collapse:separate;border-spacing:0;font-size:16px;line-height:1.35;font-variant-numeric:tabular-nums}
+.di-table th,.di-table td{padding:9px 14px;border-bottom:1px solid var(--line,#DDE2D2);text-align:left;vertical-align:middle;overflow-wrap:break-word}
+.di-table th:first-child,.di-table td:first-child{padding-left:0}
+.di-table th:last-child,.di-table td:last-child{padding-right:0}
+.di-table th{padding-block:0;height:48px;background:var(--paper,#FBFCF8);border-bottom-color:var(--ink);font-size:14.5px;font-weight:600;color:var(--ink-2,#474C3C);white-space:nowrap}
+.di-table .num{text-align:right;white-space:nowrap}
+.di-table td a{font-weight:600;color:var(--ink);text-decoration-color:var(--line-2);text-underline-offset:4px}
+.di-table td a:hover{text-decoration-color:currentColor}
+.di-c-domain,.di-c-domain a{overflow-wrap:anywhere} /* wraps after a dot first, inside a word only when the name is wider than its column */
+.di-table th .di-sort{display:inline-flex;align-items:center;gap:5px;min-height:44px}
+.di-table th .di-sort:hover{color:var(--ink)}
+.di-table th[aria-sort] .di-sort{color:var(--ink)}
+.di-table th[aria-sort] .di-sort::after{content:"";flex:none;width:12px;height:12px;background:currentColor;-webkit-mask:var(--di-arrow) center/contain no-repeat;mask:var(--di-arrow) center/contain no-repeat}
+.di-table th[aria-sort=ascending] .di-sort::after{transform:rotate(180deg)}
+.di-c-rank{color:var(--ink-3,#6B7160)}
+.di-table td.di-c-rank{text-align:left}
+.di-rank .di-table th:first-child{text-align:left}
+.di-c-vert{color:var(--ink-2,#474C3C)}
+.di-c-score{font-weight:700}
+.di-c-ai,.di-c-email{color:var(--ink-2,#474C3C)}
+.di-grade-chip{display:inline-grid;place-items:center;min-width:30px;height:30px;padding:0 6px;border-radius:9px;background:var(--paper-2,#F2F5EB);font:650 16px/1 var(--display);color:var(--ink)}
+.di-grade-chip[data-g=A],.di-grade-chip[data-g=B]{background:var(--lime,#C7FB6D)}
+.di-grade-chip[data-g=C]{background:#FBE08A}
+.di-grade-chip[data-g=D],.di-grade-chip[data-g=F]{background:#F5AE98}
+
+/* Check marks carry a tick, a cross or an exclamation mark, so the result never depends on color alone */
+.di-dots{display:inline-flex;align-items:center;gap:4px}
+.di-mdot{--di-i:var(--di-none);position:relative;flex:none;display:inline-flex;align-items:center;justify-content:center;gap:4px;width:20px;height:20px;border-radius:50%;background:var(--paper-2,#F2F5EB);color:var(--ink-2,#474C3C);font:600 12.5px/1 var(--text)}
+.di-mdot::before{content:"";flex:none;width:11px;height:11px;background:currentColor;-webkit-mask:var(--di-i) center/contain no-repeat;mask:var(--di-i) center/contain no-repeat}
+.di-mdot[data-s=pass]{--di-i:var(--di-yes);background:var(--t-pass);color:var(--t-pass-ink)}
+.di-mdot[data-s=warn]{--di-i:var(--di-look);background:#F6D46A;color:#3A2A00}
+.di-mdot[data-s=fail]{--di-i:var(--di-no);background:#F5AE98;color:#5E1B0A}
+.di-legend{order:-1;margin:0 0 14px;font-size:14px;line-height:1.45;color:var(--ink-3,#6B7160)}
+.di-legend .di-dots{margin-right:4px;vertical-align:-4px}
+
+/* Small tables with one figure per column */
+.di-plain .di-table td:first-child{font-weight:600}
+
+/* ---------- 6. Lists of links ---------- */
+.di-links{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.di-links a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1px solid var(--line-2,#C9CFBC);border-radius:999px;background:var(--card,#fff);font-size:15px;font-weight:600;line-height:1.25;color:var(--ink);text-decoration:none;transition:border-color .15s}
+.di-links a:hover{border-color:var(--ink)}
+/* Long lists (the brand reports) become one scrolling index instead of a wall of pills */
+.di-links:has(>li:nth-child(25)){display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:0 6px;max-height:410px;padding:10px;overflow:hidden auto;overscroll-behavior:contain;border:1px solid var(--line-2,#C9CFBC);border-radius:20px;background:var(--card,#fff);scrollbar-width:thin;scrollbar-color:var(--line-2) transparent}
+.di-links:has(>li:nth-child(25))>li{min-width:0}
+.di-links:has(>li:nth-child(25)) a{display:flex;padding:8px 12px;border:0;border-radius:10px;background:none;font-weight:500}
+.di-links:has(>li:nth-child(25)) a:hover{background:var(--paper-2,#F2F5EB)}
+.di-links:has(>li:nth-child(25)) a:focus-visible{outline-offset:-3px}
+
+/* Leaderboard directory */
+.di .gr-related{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;margin-top:20px}
+.di .gr-related a{display:grid;grid-template-columns:minmax(0,1fr) 16px;align-content:start;align-items:center;gap:2px 16px;padding:14px 0;border:0;border-top:1px solid var(--line,#DDE2D2);border-radius:0;background:none;transition:none}
+.di .gr-related a:nth-child(-n+2){border-top-color:var(--ink)}
+.di .gr-related a::after{content:"";grid-column:2;grid-row:1/span 2;width:16px;height:16px;background:var(--ink-3,#6B7160);-webkit-mask:var(--di-arrow) center/contain no-repeat;mask:var(--di-arrow) center/contain no-repeat;transform:rotate(-90deg);transition:transform .2s,background .2s}
+.di .gr-related a:hover{transform:none}
+.di .gr-related a:hover::after{background:var(--ink);transform:rotate(-90deg) translateY(3px)}
+.di .gr-related strong{grid-column:1;font-size:17px;line-height:1.3}
+.di .gr-related span{grid-column:1;margin:0;font-size:15px;line-height:1.4;color:var(--ink-3,#6B7160)}
+
+/* Buttons and downloads */
+.di .di-dl-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:0;padding-top:0;border-top:0}
+.di .di-sec>h2+.di-dl-acts{margin-top:20px}
+.di .gr-act{min-height:48px;padding:0 20px;font-size:16px}
+.di-dl{display:grid;gap:14px}
+.di-dl-note{max-width:60ch;margin:0;font-size:15px;line-height:1.5;color:var(--ink-3,#6B7160)}
+.di-sec>.di-dl-acts+.di-links{margin-top:12px}
+.di-dl-acts:has(+.di-links)>.gr-act{border-color:var(--ink);background:var(--ink);color:var(--paper,#FBFCF8)}
+.di-dl-acts:has(+.di-links)>.gr-act:hover{background:#000}
+/* The two dark buttons above already open these two tools with the domain filled in */
+.di-dl-acts+.di-links>li:has(>a:is([href="/tools/ai-search-readiness-grader/"],[href="/tools/email-spam-score-tester/"])){display:none}
+.di-back{margin:20px 0 0;font-size:16px}
+.di-back a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--ink);text-underline-offset:4px}
+
+/* Questions */
+.di-faq{border-top:1px solid var(--ink)}
+.di-faq details{border-bottom:1px solid var(--line,#DDE2D2)}
+.di-faq summary{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:44px;padding:18px 0;font-size:1.1rem;font-weight:600;line-height:1.35;color:var(--ink);list-style:none;cursor:pointer}
+.di-faq summary::-webkit-details-marker{display:none}
+.di-faq summary::after{content:"";flex:none;width:14px;height:14px;background:var(--ink);-webkit-mask:var(--plus) center/contain no-repeat;mask:var(--plus) center/contain no-repeat;transition:transform .25s var(--ease,ease)}
+.di-faq details[open]>summary::after{transform:rotate(45deg)}
+.di-faq p{max-width:68ch;margin:0;padding:0 34px 20px 0;font-size:16.5px;line-height:1.6;color:var(--ink-2,#474C3C)}
+
+/* ---------- 7. Report page ---------- */
+.di .gr-grade{--di-tint:color-mix(in srgb,var(--gr-tone,var(--lime)) 20%,var(--card,#fff));grid-template-columns:auto minmax(0,1fr);gap:0 32px;padding:clamp(20px,2.8vw,34px);border-color:color-mix(in srgb,var(--gr-tone,var(--lime)) 70%,var(--line-2));background:var(--di-tint);box-shadow:none}
+.di .gr-grade::before{content:none}
+.di .gr-grade .di-h1{margin:6px 0 0;font:650 clamp(1.7rem,1.1rem + 2.1vw,2.7rem)/1.02 var(--display);letter-spacing:-.035em;text-wrap:pretty;overflow-wrap:break-word}
+.di .gr-sub{font-size:16px;overflow-wrap:break-word}
+.di .gr-meter{margin-top:20px}
+.di .gr-track{background:var(--card,#fff);border-color:var(--line-2)}
+.di .gr-chip{min-height:44px;padding:0 16px 0 10px;font-size:15.5px;text-decoration:none}
+.di-verdict-note{grid-column:1/-1;max-width:78ch;margin:20px 0 0;font-size:17px;line-height:1.5;color:var(--ink)}
+.di-report-links{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:0 22px;margin:18px 0 -8px;padding-top:8px;border-top:1px solid color-mix(in srgb,var(--ink) 12%,transparent);font-size:15px;color:var(--ink-2,#474C3C)}
+.di-report-links a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--ink);text-underline-offset:4px}
+.di-report>.gr-grade+.di-sec{margin-top:0}
+.di-report>.di-sec+.gr-main{margin-top:clamp(36px,4vw,52px)}
+.di .gr-sec{box-shadow:none}
+.di .gr-sec>summary{padding:18px 22px}
+.di .gr-sec>summary h2{font-size:20px}
+.di .gr-sec>summary p{font-size:15.5px}
+.di .gr-body{padding:4px 22px 14px}
+.di .gr-row h3{font-size:16.5px}
+.di .gr-row p{font-size:15.5px}
+
+/* Grade A badge */
+.di-panel{padding:clamp(20px,2.8vw,34px);border:1px solid var(--line-2,#C9CFBC);border-radius:28px;background:var(--card,#fff)}
+.di-panel>p{max-width:60ch;margin:12px 0 0;font-size:16.5px;line-height:1.55;color:var(--ink-2)}
+.di-badge-panel{display:flex;align-items:center;justify-content:center;max-width:100%;margin:18px 0 0;padding:26px 20px;border-radius:18px;background:var(--paper-2,#F2F5EB)}
+.di-badge-panel img{display:block;max-width:100%;height:auto}
+.di-snippet{grid-column:auto;display:flex;flex-direction:column;margin-top:16px}
+.di-code{flex:1;display:block;max-width:none!important;margin:0!important;padding:14px 16px;border-top:1px solid color-mix(in srgb,var(--lime-3,#A6E23A) 60%,var(--line));background:var(--card,#fff);font-size:14px!important;line-height:1.55!important;color:var(--ink)!important;white-space:pre-wrap;overflow-wrap:anywhere}
+.di .t-copy{height:auto;min-height:44px;padding:0 16px;border-radius:12px;font-size:15px}
+
+/* ---------- 8. Close ---------- */
+.di .gr-book{padding:clamp(24px,3.4vw,44px);border:0;border-radius:28px}
+.di .gr-book h2{max-width:20ch;font-size:clamp(1.8rem,1.3rem + 1.9vw,2.9rem);line-height:1;letter-spacing:-.04em;text-wrap:balance;overflow-wrap:break-word}
+.di .gr-book p{max-width:60ch;margin:12px 0 22px;font-size:17px;line-height:1.5;color:var(--ink)}
+.di .gr-book svg.gr-book-mark{display:none}
+.di .gr-book p a{color:inherit;font-weight:600;text-underline-offset:3px}
+.di .gr-book-btn{min-height:52px;padding-right:24px;font-size:16.5px}
+.di .gr-book-btn i{width:40px;height:40px}
+.di-quiet{padding-top:22px;border-top:1px solid var(--line-2,#C9CFBC)}
+.di .gr-quiet{max-width:70ch;font-size:17px;line-height:1.55}
+.di .di-foot{display:block;max-width:70ch;margin:24px 0 0;padding:0;font-size:15px;line-height:1.6;color:var(--ink-3,#6B7160)}
+.di-foot a{font-weight:600;color:var(--ink);text-underline-offset:3px}
+
+/* ---------- 9. Wide screens ---------- */
+@media (min-width:720px){
+  .di .gr-grade .di-h1{max-width:25ch}
+  .di-table th{position:sticky;top:var(--di-top,70px);z-index:2}
+  .di-rank .di-table tbody tr:hover td{background:var(--paper-2,#F2F5EB)}
+  /* Same column widths in every ranked table, so Top 25 and Bottom 25 line up */
+  .di-c-rank{width:8%}.di-c-domain{width:27%}.di-c-vert{width:14%}.di-c-score{width:9%}.di-c-grade{width:10%}.di-c-ai{width:9%}.di-c-email{width:11%}.di-c-checks{width:12%}
+}
+@media (min-width:960px){
+  /* The heading sits beside its list, table or answers, so nothing trails across the full width */
+  .di-sec:has(>h2+:is(.di-plain,.di-faq,.di-dl,.di-links,.gr-related,ul:not([class])):last-child),
+  .di-sec:has(>h2+.di-meta+:is(.di-plain,.di-faq,.di-dl,.di-links,.gr-related,ul:not([class])):last-child),
+  .di-sec:has(>h2+.gr-acts+.di-links:last-child){display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);grid-template-rows:auto auto 1fr;column-gap:48px;align-items:start}
+  .di-sec:has(>:is(.di-plain,.di-faq,.di-dl,.di-links,.gr-related,ul:not([class])):last-child)>h2,
+  .di-sec:has(>:is(.di-plain,.di-faq,.di-dl,.di-links,.gr-related,ul:not([class])):last-child)>.di-meta{grid-column:1}
+  .di-sec:has(>h2+.di-meta)>:is(.di-plain,.di-faq,.di-dl,.di-links,.gr-related,ul:not([class])):last-child,
+  .di-sec>h2+:is(.di-plain,.di-faq,.di-dl,.di-links,.gr-related,ul:not([class])):last-child{grid-column:2;grid-row:1/span 3;margin-top:4px}
+  .di .di-sec:has(>h2+.gr-acts+.di-links:last-child)>.gr-acts{grid-column:2;grid-row:1;margin-top:0}
+  .di-sec:has(>h2+.gr-acts+.di-links:last-child)>.di-links{grid-column:2;grid-row:2}
+  .di-sec:has(>h2+.gr-related+.di-back:last-child){display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:48px;align-items:start}
+  .di-sec:has(>h2+.gr-related+.di-back:last-child)>h2{grid-row:1/span 2}
+  .di-sec:has(>h2+.gr-related+.di-back:last-child)>.gr-related{margin-top:4px}
+  .di-sec:has(>h2+.gr-related+.di-back:last-child)>.di-back{grid-column:2}
+  /* Lookup: words left, box right, scorecard underneath */
+  .di-search{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);column-gap:48px;align-items:center}
+  .di-search>h2,.di-search>p{grid-column:1}
+  .di-search>.di-bar{grid-column:2;grid-row:1/span 2;margin-top:0}
+  .di-search>.di-result{grid-column:1/-1}
+  /* Checks in two columns, so a report fits on far fewer screens */
+  .di .gr-body{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:44px}
+  .di .gr-body>.gr-row:nth-child(2){border-top:0}
+  /* Badge: what it is on the left, what to copy on the right */
+  .di-sec.di-panel:has(>.di-snippet){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);grid-template-rows:auto auto 1fr;gap:0 44px;align-items:stretch}
+  .di-sec.di-panel>h2{grid-column:1;grid-row:1}
+  .di-sec.di-panel>p{grid-column:1;grid-row:2}
+  .di-sec.di-panel>.di-badge-panel{grid-column:1;grid-row:3}
+  .di-sec.di-panel>.di-snippet{grid-column:2;grid-row:1/span 3;margin-top:0}
+  .di .gr-book{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:48px}
+  .di .gr-book h2,.di .gr-book p{grid-column:1}
+  .di .gr-book p{margin-bottom:0}
+  .di .gr-book-btn{grid-column:2;grid-row:1/span 2}
+}
+@media (min-width:1180px){
+  .di-c-rank{width:6.5%}.di-c-domain{width:20%}.di-c-vert{width:10%}.di-c-score{width:7%}.di-c-grade{width:7.5%}.di-c-ai{width:7%}.di-c-email{width:9%}.di-c-checks{width:33%}
+  .di-dots{flex-wrap:wrap}
+  .di-mdot[title]{width:auto;height:26px;padding:0 8px 0 6px;border-radius:8px}
+  .di-mdot[title^="SPF"]::after{content:"SPF"}
+  .di-mdot[title^="DKIM"]::after{content:"DKIM"}
+  .di-mdot[title^="DMARC"]::after{content:"DMARC"}
+  .di-mdot[title^="AI crawlers"]::after{content:"AI bots"}
+  .di-mdot[title^="llms.txt"]::after{content:"llms.txt"}
+  .di-mdot[title^="GPTBot"]::after{content:"GPTBot"}
+  .di-mdot[title^="OAI-SearchBot"]::after{content:"OAI-SearchBot"}
+  .di-mdot[title^="PerplexityBot"]::after{content:"PerplexityBot"}
+  .di-mdot[title^="ClaudeBot"]::after{content:"ClaudeBot"}
+  .di-rank:has(.di-mdot[title^="SPF"]) .di-legend{display:none}
+}
+
+/* ---------- 10. Under 1100px ---------- */
+@media (max-width:1099px){
+  .di-more{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+
+/* ---------- 11. Phones: every table stacks, nothing scrolls sideways ---------- */
+@media (max-width:719px){
+  .di .di-stats4{grid-template-columns:minmax(0,1fr)}
+  .di .di-stats4 .gr-stat{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 16px;padding:12px 0;border:0;border-bottom:1px solid var(--line)}
+  .di .di-stats4 b{grid-column:2;grid-row:1/span 2;font-size:1.7rem;text-align:right}
+  .di .di-stats4 span{grid-column:1;grid-row:1;margin:0}
+  .di-stat-note{grid-column:1;grid-row:2;margin-top:1px}
+  .di-more{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:20px;padding-top:0;border-top:0}
+
+  .di-sortbar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:0 0 12px}
+  .di-sortbar-l{grid-column:1/-1;font-size:14px;font-weight:600;color:var(--ink-3,#6B7160)}
+  .di-sort-btn{display:grid;place-items:center;min-height:44px;padding:0 4px;border:1px solid var(--line-2,#C9CFBC);border-radius:12px;background:var(--card,#fff);font:600 15px/1 var(--text);color:var(--ink);text-align:center}
+  .di-sort-btn[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--paper,#FBFCF8)}
+
+  .di-table,.di-table tbody{display:block}
+  .di-table thead{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+  .di-table tbody{border-top:1px solid var(--ink)}
+  .di-table td{padding:0;border:0}
+  .di-rank .di-table tr{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;grid-template-areas:"rank domain score grade" "rank checks score grade";align-items:center;gap:5px 12px;padding:11px 0;border-bottom:1px solid var(--line)}
+  .di-rank .di-table td{display:none}
+  .di-rank .di-table td.di-c-rank{display:block;grid-area:rank;align-self:start;width:auto;min-width:24px;padding-top:2px;font-size:14px;line-height:1.35}
+  .di-rank .di-table td.di-c-domain{display:block;grid-area:domain;min-width:0}
+  .di-rank .di-table td.di-c-domain a{text-decoration:none}
+  .di-rank .di-table td.di-c-domain a::after{content:"";position:absolute;inset:0}
+  .di-rank .di-table td.di-c-score{display:block;grid-area:score;font-size:17px}
+  .di-rank .di-table td.di-c-grade{display:block;grid-area:grade}
+  .di-rank .di-table td.di-c-checks{display:block;grid-area:checks;line-height:0}
+  .di-rank .di-grade-chip{min-width:34px;height:34px;border-radius:10px;font-size:18px}
+
+  .di-plain .di-table tr{display:flex;flex-wrap:wrap;gap:2px 18px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .di-plain .di-table td{display:block;font-size:15px;text-align:left;white-space:normal;color:var(--ink-2,#474C3C)}
+  .di-plain .di-table td:first-child{flex:1 0 100%;font-size:16px;color:var(--ink)}
+  .di-plain .di-table td[data-label]::before{content:attr(data-label) " ";color:var(--ink-3,#6B7160)}
+
+  .di .gr-related{grid-template-columns:minmax(0,1fr)}
+  .di .gr-related a:nth-child(2){border-top-color:var(--line,#DDE2D2)}
+  .di .di-dl-acts{display:grid;grid-template-columns:minmax(0,1fr)}
+  .di .gr-act{white-space:normal;text-align:center}
+  .di-lookup-rows h3.di-sub-h{padding:16px 16px 4px;font-size:18px}
+
+  /* Report head: grade and score first, then the name across the full width */
+  .di .gr-grade{grid-template-columns:auto minmax(0,1fr);gap:0 18px;border-radius:24px}
+  .di .gr-tile{grid-column:1;grid-row:1;width:84px;height:84px;border-radius:22px;font-size:60px}
+  .di .gr-meter{grid-column:2;grid-row:1;grid-template-columns:minmax(0,1fr);gap:8px;margin:0}
+  .di .gr-grade>.gr-tile+div{grid-column:1/-1;grid-row:2;margin-top:18px}
+  .di .gr-chips{margin-top:16px}
+  .di .gr-sec>summary{padding:16px}
+  .di .gr-sec>summary h2{font-size:18px}
+  .di .gr-body{padding:2px 16px 8px}
+  .di-search,.di-panel,.di .gr-book{border-radius:24px}
+}
+@media (max-width:520px){
+  .di .di-bar{flex-direction:row;padding:5px;border-radius:14px}
+  .di .di-bar input{height:48px;padding:0 10px;font-size:17px}
+  .di .di-bar .t-btn{width:auto;height:48px;min-height:0;padding:0 18px;border-radius:10px}
+}
+@media (prefers-reduced-motion:reduce){
+  .di *,.di ::before,.di ::after{animation:none!important;transition:none!important}
+}
