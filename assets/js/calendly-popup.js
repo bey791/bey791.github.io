@@ -112,18 +112,13 @@ function bindCalendlyHold(hold) {
 
 function showCalendlyHold() {
   var hold = document.querySelector(".bl-cal-hold");
-  var spin, i;
   if (hold) {
     bindCalendlyHold(hold);
     return;
   }
   hold = document.createElement("div");
-  spin = document.createElement("div");
   hold.className = "bl-cal-hold";
   hold.setAttribute("aria-hidden", "true");
-  spin.className = "bl-cal-hold-spin";
-  for (i = 0; i < 3; i++) spin.appendChild(document.createElement("div"));
-  hold.appendChild(spin);
   bindCalendlyHold(hold);
   document.body.appendChild(hold);
 }

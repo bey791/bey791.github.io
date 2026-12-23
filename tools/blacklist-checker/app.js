@@ -37,12 +37,23 @@
     return 'warn';
   }
 
+  function ipCaption(data){
+    const ip = data && data.ip ? String(data.ip) : '';
+    const label = data && data.ipLabel ? String(data.ipLabel).trim() : '';
+    if (label && ip) return label + ': ' + ip;
+    if (label) return label;
+    if (ip) return 'resolved IP: ' + ip;
+    return '';
+  }
+
   function buildSummaryText(data){
     const listed = (data.lists || []).filter(r => String(r.status || '').toLowerCase() === 'listed');
+    const caption = ipCaption(data);
     const lines = [
-      'Blacklist Check: ' + data.target + (data.ip ? ' (' + data.ip + ')' : ''),
+      'Blacklist Check: ' + data.target + (caption ? ' (' + caption + ')' : ''),
       'Checked: ' + data.totalChecked + ' | Listed: ' + data.listedCount + ' | Clean: ' + data.cleanCount + ' | Timeout: ' + data.timeoutCount
     ];
+    if (data.websiteHostNote) lines.push(String(data.websiteHostNote));
     if (listed.length) {
       lines.push('Listed on: ' + listed.map(r => r.name + ' (' + r.zone + ')').join(', '));
     } else {
@@ -128,12 +139,16 @@
     const bannerTitle = data.listedCount > 0
       ? ('Listed on ' + data.listedCount + ' DNSBL' + (data.listedCount === 1 ? '' : 's'))
       : ('Clean across ' + data.cleanCount + ' responding DNSBLs');
-    const bannerSub = 'Target: ' + (data.target || '-') + (data.ip ? ' (resolved IP: ' + data.ip + ')' : '') + '. Spamhaus is excluded because of their public query policy.';
+    const caption = ipCaption(data);
+    const bannerSub = 'Target: ' + (data.target || '-') + (caption ? ' (' + caption + ')' : '') + '. Spamhaus is excluded because of their public query policy.';
+    const hostNote = data.websiteHostNote ? String(data.websiteHostNote).trim() : '';
 
     out.innerHTML =
       '<div class="lt-wrap">' +
         '<div class="lt-banner ' + bannerClass + '">' +
-          '<div><strong>' + T.esc(bannerTitle) + '</strong><p>' + T.esc(bannerSub) + '</p></div>' +
+          '<div><strong>' + T.esc(bannerTitle) + '</strong><p>' + T.esc(bannerSub) + '</p>' +
+            (hostNote ? '<p class="lt-host-note">' + T.esc(hostNote) + '</p>' : '') +
+          '</div>' +
           '<div class="lt-actions">' +
             '<button type="button" class="lt-btn-sm" id="bl-copy-res">Copy result</button>' +
             '<button type="button" class="lt-btn-sm" id="bl-copy-lnk">Copy link</button>' +
