@@ -311,7 +311,7 @@
         <li><strong>Verify pre-send HTML weight:</strong> Confirm exported HTML is 80KB or smaller before ESP tracking rewrites.</li>
         <li><strong>Send a live standalone test to Gmail:</strong> Use a unique subject line, open on desktop and mobile Gmail, scroll to the footer and confirm both the unsubscribe link and final CTA render without "[Message clipped]".</li>
         <li><strong>Inspect raw size via Show original:</strong> Download the <code>.eml</code> file and confirm the delivered <code>text/html</code> part sits comfortably below 102KB.</li>
-        <li><strong>Run live SpamAssassin and authentication checks:</strong> Deliver the finalized template to our <a href="/tools/email-spam-score-tester/">Email Spam Score Tester</a> to confirm clean SpamAssassin scoring and passing SPF, DKIM and DMARC checks.</li>
+        <li><strong>Run live SpamAssassin and authentication checks:</strong> Deliver the finalized template to our <a href="/tools/email-spam-score-tester/">Email Spam Score Tester</a> to confirm clean SpamAssassin scoring and passing SPF, DKIM and DMARC checks. If the score is high, follow <a href="/guides/how-to-fix-email-spam-score/">how to fix email spam score</a>.</li>
         <li><strong>Audit domain DNS and blocklists if anything flags:</strong> If authentication or reputation warnings appear, inspect your domain records with the <a href="/tools/email-deliverability-checker/">Email Deliverability Checker</a>, create valid DNS entries using our <a href="/tools/dmarc-spf-dkim-generator/">DMARC, SPF and DKIM Generator</a> and verify IP health with the <a href="/tools/blacklist-checker/">Blacklist Checker</a>.</li>
       </ol>
 
