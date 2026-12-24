@@ -44,10 +44,13 @@
     const hygiene = raw.crawlHygiene || {};
     const checklist = Array.isArray(raw.checklist) ? raw.checklist : [];
 
+    const unreachable = raw.reachable === false || raw.status === 'site_unreachable' || (raw.score === null && raw.grade === 'N/A');
     return {
       domain: domain,
-      score: Math.max(0, Math.min(100, Math.round(Number(raw.score || 0)))),
-      grade: raw.grade || 'F',
+      unreachable: unreachable,
+      unreachableReason: raw.unreachableReason || '',
+      score: unreachable ? null : Math.max(0, Math.min(100, Math.round(Number(raw.score || 0)))),
+      grade: unreachable ? (raw.grade || 'N/A') : (raw.grade || 'F'),
       categories: categories,
       bots: bots,
       robotsTxt: raw.robotsTxt || {},
@@ -61,6 +64,11 @@
   }
 
   function buildDevChecklist(item){
+    if (item.unreachable) {
+      return '# AI Search Readiness: ' + item.domain + ' (not scored: site unreachable)\n\n' +
+        (item.checklistText || 'Site blocked or did not answer automated checks, so it could not be scored.') +
+        '\n\nChecked at https://www.beleaded.com/tools/ai-search-readiness-grader/?d=' + encodeURIComponent(item.domain);
+    }
     if (item.checklistText) {
       return '# AI Search Readiness Dev Fix Checklist: ' + item.domain + ' (Grade ' + item.grade + ', ' + item.score + '/100)\n\n' +
         item.checklistText +
@@ -78,20 +86,28 @@
     return lines.join('\n');
   }
 
+  function resolveHeadToHeadWinner(primary, rival, headToHead){
+    if (primary.unreachable || rival.unreachable) return null;
+    if (headToHead && headToHead.winner) {
+      return headToHead.winner === 'tie' ? 'Tie' : headToHead.winner;
+    }
+    return primary.score > rival.score ? primary.domain : rival.score > primary.score ? rival.domain : 'Tie';
+  }
+
   function buildSlackSummary(primary, rival, headToHead){
     const lines = [];
+    const label = function(it){ return it.unreachable ? '*not scored (site unreachable)*' : '*' + it.score + '/100 (Grade ' + it.grade + ')*'; };
     if (rival) {
-      const winner = (headToHead && headToHead.winner)
-        ? (headToHead.winner === 'tie' ? 'Tie' : headToHead.winner)
-        : (primary.score > rival.score ? primary.domain : rival.score > primary.score ? rival.domain : 'Tie');
+      const resolved = resolveHeadToHeadWinner(primary, rival, headToHead);
+      const winner = resolved == null ? 'none (a site could not be checked)' : resolved;
       lines.push('*AI Search Readiness Head-to-Head: ' + primary.domain + ' vs ' + rival.domain + '*');
-      lines.push(primary.domain + ': *' + primary.score + '/100 (Grade ' + primary.grade + ')*');
-      lines.push(rival.domain + ': *' + rival.score + '/100 (Grade ' + rival.grade + ')*');
+      lines.push(primary.domain + ': ' + label(primary));
+      lines.push(rival.domain + ': ' + label(rival));
       lines.push('Winner: *' + winner + '*');
       lines.push('Permalink: https://www.beleaded.com/tools/ai-search-readiness-grader/?d=' + encodeURIComponent(primary.domain) + '&vs=' + encodeURIComponent(rival.domain));
     } else {
       const blocked = primary.bots.filter(function(b){ return b.status === 'blocked'; }).map(function(b){ return b.name; });
-      lines.push('*AI Search Readiness: ' + primary.domain + ' -> ' + primary.score + '/100 (Grade ' + primary.grade + ')*');
+      lines.push(primary.unreachable ? '*AI Search Readiness: ' + primary.domain + ' -> not scored (site unreachable)*' : '*AI Search Readiness: ' + primary.domain + ' -> ' + primary.score + '/100 (Grade ' + primary.grade + ')*');
       if (primary.summary) lines.push(primary.summary);
       else {
         lines.push('Blocked AI crawlers: ' + (blocked.length ? blocked.join(', ') : 'None'));
@@ -102,6 +118,38 @@
     return lines.join('\n');
   }
 
+  function reasonText(item){
+    const r = String(item.unreachableReason || '');
+    const httpMatch = r.match(/^http[_-]?(\d{3})\b/i);
+    if (httpMatch) return 'HTTP ' + httpMatch[1];
+    if (/timeout|abort/i.test(r)) return 'the request timed out';
+    if (r) return r.replace(/_/g, ' ');
+    return 'blocked or timed out';
+  }
+
+  function unreachableNote(item){
+    return LT.esc(item.domain) + ' blocked or did not answer our automated checks (' + LT.esc(reasonText(item)) + '), so it could not be scored. This is not a grade: the site may work normally for real visitors and AI crawlers.';
+  }
+
+  function renderUnreachableSingle(item){
+    const fixHtml = item.checklist.length
+      ? '<ul class="lt-list">' + item.checklist.map(function(fx){
+          const area = fx.area ? '<span class="lt-badge warn" style="margin-right:8px">' + LT.esc(fx.area) + '</span>' : '';
+          return '<li>' + area + LT.esc(fx.item || fx) + '</li>';
+        }).join('') + '</ul>'
+      : '';
+    return '<div class="lt-card">' +
+        '<div class="lt-score-hero">' +
+          '<div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">' +
+            '<span class="w2-grade" style="background:#ECEEE3;color:#3F4436">N/A</span>' +
+            '<div><h2 style="margin:0">' + LT.esc(item.domain) + '</h2><div class="lt-score-sub"><strong>Not scored: site unreachable</strong></div></div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="lt-banner warn" style="margin-top:16px"><div><strong>This site blocked our automated checks</strong><p>' + unreachableNote(item) + ' Try again in a few minutes, or check the site\'s robots.txt and homepage directly.</p></div></div>' +
+      '</div>' +
+      (fixHtml ? '<div class="lt-card"><div class="lt-head"><h3>What happened</h3></div>' + fixHtml + '</div>' : '');
+  }
+
   function renderBotBadge(status){
     if (status === 'allowed') return '<span class="lt-badge pass">Allowed</span>';
     if (status === 'blocked') return '<span class="lt-badge fail">Blocked</span>';
@@ -109,6 +157,7 @@
   }
 
   function renderSingleCard(item){
+    if (item.unreachable) return renderUnreachableSingle(item);
     const st = item.score >= 80 ? 'pass' : item.score >= 55 ? 'warn' : 'fail';
     const catHtml = item.categories.map(function(c){
       const pct = c.max > 0 ? Math.round((c.score / c.max) * 100) : 0;
@@ -167,9 +216,8 @@
   }
 
   function renderHeadToHead(a, b, headToHead){
-    const winner = (headToHead && headToHead.winner)
-      ? (headToHead.winner === 'tie' ? 'Tie' : headToHead.winner)
-      : (a.score > b.score ? a.domain : b.score > a.score ? b.domain : 'Tie');
+    const anyUnreachable = a.unreachable || b.unreachable;
+    const winner = resolveHeadToHeadWinner(a, b, headToHead);
 
     const allBotNames = Array.from(new Set(a.bots.map(function(x){ return x.name; }).concat(b.bots.map(function(x){ return x.name; }))));
     const mapA = {}; a.bots.forEach(function(x){ mapA[x.name] = x.status; });
@@ -180,6 +228,16 @@
     }).join('');
 
     const col = function(item){
+      if (item.unreachable) {
+        return '<div class="lt-card">' +
+          '<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px">' +
+            '<h3 style="margin:0;word-break:break-word">' + LT.esc(item.domain) + '</h3>' +
+            '<span class="w2-grade" style="background:#ECEEE3;color:#3F4436">N/A</span>' +
+          '</div>' +
+          '<p class="lt-stat-val" style="margin-bottom:12px">Not scored</p>' +
+          '<div class="lt-banner warn"><div><strong>Site unreachable</strong><p>' + unreachableNote(item) + '</p></div></div>' +
+        '</div>';
+      }
       const st = item.score >= 80 ? 'pass' : item.score >= 55 ? 'warn' : 'fail';
       return '<div class="lt-card">' +
         '<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px">' +
@@ -199,17 +257,19 @@
     return '<div class="lt-card">' +
         '<div class="lt-head">' +
           '<h2>Head-to-head: ' + LT.esc(a.domain) + ' vs ' + LT.esc(b.domain) + '</h2>' +
-          '<span class="w2-h2h-winner">' + (winner === 'Tie' ? 'Tie' : 'Winner: ' + LT.esc(winner)) + '</span>' +
+          '<span class="w2-h2h-winner"' + (anyUnreachable ? ' style="background:#ECEEE3;color:#3F4436;white-space:normal;text-align:center"' : '') + '>' + (anyUnreachable ? 'No winner: a site could not be checked' : winner === 'Tie' ? 'Tie' : 'Winner: ' + LT.esc(winner)) + '</span>' +
         '</div>' +
         '<div class="lt-grid-2">' + col(a) + col(b) + '</div>' +
       '</div>' +
-      '<div class="lt-card">' +
+      (anyUnreachable ? '' : '<div class="lt-card">' +
         '<div class="lt-head"><h3>Side-by-side AI crawler matrix</h3></div>' +
         '<div class="lt-table-wrap"><table class="lt-table"><thead><tr><th>Crawler</th><th>' + LT.esc(a.domain) + '</th><th>' + LT.esc(b.domain) + '</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
-      '</div>' +
+      '</div>') +
       '<div class="lt-card">' +
-        '<div class="lt-head"><h3>Dev fix checklist for ' + LT.esc(a.domain) + '</h3></div>' +
-        (a.checklist.length ? '<ul class="lt-list">' + a.checklist.map(function(fx){ return '<li>' + LT.esc(fx.item || fx) + '</li>'; }).join('') + '</ul>' : '<p class="lt-note">No fixes needed on ' + LT.esc(a.domain) + ' from the public signals checked.</p>') +
+        '<div class="lt-head"><h3>' + (a.unreachable ? 'What happened with ' : 'Dev fix checklist for ') + LT.esc(a.domain) + '</h3></div>' +
+        (a.checklist.length
+          ? '<ul class="lt-list">' + a.checklist.map(function(fx){ return '<li>' + LT.esc(fx.item || fx) + '</li>'; }).join('') + '</ul>'
+          : '<p class="lt-note">' + (a.unreachable ? LT.esc(a.domain) + ' could not be checked, so there is no scored checklist.' : 'No fixes needed on ' + LT.esc(a.domain) + ' from the public signals checked.') + '</p>') +
       '</div>';
   }
 
@@ -255,7 +315,8 @@
     });
 
     liveEl.textContent = rival
-      ? 'Compared ' + primary.domain + ' (' + primary.score + ') vs ' + rival.domain + ' (' + rival.score + ').'
+      ? 'Compared ' + primary.domain + ' (' + (primary.unreachable ? 'not scored' : primary.score) + ') vs ' + rival.domain + ' (' + (rival.unreachable ? 'not scored' : rival.score) + ').'
+      : primary.unreachable ? 'Checked ' + primary.domain + '. Not scored: the site blocked or did not answer automated checks.'
       : 'Checked ' + primary.domain + '. Score ' + primary.score + ' out of 100, grade ' + primary.grade + '.';
     SC.fireToolCheck('ai-search-readiness-grader', { mode: rival ? 'head-to-head' : 'single' });
   }

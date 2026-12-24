@@ -157,6 +157,26 @@
     );
     const ctx = f.ctx;
 
+    if (!rival && primary.unreachable) {
+      const nc = statusColors('neutral');
+      ctx.font = '800 34px ' + FONT_HEAD;
+      ctx.fillStyle = C.ink;
+      ctx.textBaseline = 'top';
+      ctx.fillText(String(primary.domain).slice(0, 40), 60, 118);
+      drawPill(ctx, 60, 166, 'NOT SCORED · SITE UNREACHABLE', nc.bg, nc.ink, 18);
+      roundRect(ctx, 60, 224, 1080, 306, 16);
+      ctx.fillStyle = C.subtle;
+      ctx.fill();
+      ctx.font = '700 24px ' + FONT_SANS;
+      ctx.fillStyle = C.ink;
+      ctx.fillText('This site blocked or did not answer our automated checks,', 92, 300);
+      ctx.fillText('so AI search readiness could not be scored.', 92, 338);
+      ctx.font = '500 20px ' + FONT_SANS;
+      ctx.fillStyle = C.ink2;
+      ctx.fillText('This is not a grade. The site may work normally for real visitors and AI crawlers.', 92, 400);
+      return f.canvas;
+    }
+
     if (!rival) {
       const sc = statusColors(primary.score >= 80 ? 'pass' : primary.score >= 55 ? 'warn' : 'fail');
 
@@ -236,17 +256,18 @@
     }
 
     // Head-to-Head layout
-    const winner = primary.score > rival.score ? primary.domain : rival.score > primary.score ? rival.domain : 'Tie';
-    drawPill(ctx, 60, 112, winner === 'Tie' ? 'HEAD TO HEAD: TIE' : 'WINNER: ' + winner, C.lime, C.ink, 15);
+    const anyUnreachable = !!(primary.unreachable || rival.unreachable);
+    const winner = anyUnreachable ? null : primary.score > rival.score ? primary.domain : rival.score > primary.score ? rival.domain : 'Tie';
+    drawPill(ctx, 60, 112, anyUnreachable ? 'HEAD TO HEAD: NOT SCORED (SITE UNREACHABLE)' : winner === 'Tie' ? 'HEAD TO HEAD: TIE' : 'WINNER: ' + winner, anyUnreachable ? statusColors('neutral').bg : C.lime, C.ink, 15);
 
     [primary, rival].forEach(function(item, idx){
       const x = idx === 0 ? 60 : 612;
-      const sc = statusColors(item.score >= 80 ? 'pass' : item.score >= 55 ? 'warn' : 'fail');
+      const sc = item.unreachable ? statusColors('neutral') : statusColors(item.score >= 80 ? 'pass' : item.score >= 55 ? 'warn' : 'fail');
       roundRect(ctx, x, 160, 528, 370, 16);
       ctx.fillStyle = C.subtle;
       ctx.fill();
-      ctx.strokeStyle = item.domain === winner ? C.ink : C.line;
-      ctx.lineWidth = item.domain === winner ? 2.5 : 1.5;
+      ctx.strokeStyle = winner && item.domain === winner ? C.ink : C.line;
+      ctx.lineWidth = winner && item.domain === winner ? 2.5 : 1.5;
       ctx.stroke();
 
       ctx.font = '800 24px ' + FONT_HEAD;
@@ -254,7 +275,15 @@
       ctx.textBaseline = 'top';
       ctx.fillText(item.domain.slice(0, 26), x + 22, 182);
 
-      drawPill(ctx, x + 22, 220, 'GRADE ' + item.grade + ' · ' + item.score + '/100', sc.bg, sc.ink, 16);
+      drawPill(ctx, x + 22, 220, item.unreachable ? 'NOT SCORED · SITE UNREACHABLE' : 'GRADE ' + item.grade + ' · ' + item.score + '/100', sc.bg, sc.ink, 16);
+      if (item.unreachable) {
+        ctx.font = '600 16px ' + FONT_SANS;
+        ctx.fillStyle = C.ink2;
+        ctx.textAlign = 'left';
+        ctx.fillText('Blocked or did not answer automated checks.', x + 22, 290);
+        ctx.fillText('This is not a grade.', x + 22, 316);
+        return;
+      }
 
       (item.categories || []).slice(0, 4).forEach(function(cat, ci){
         const cy = 272 + ci * 44;
