@@ -182,6 +182,7 @@
       <h2 id="h-about">How this DMARC lookup works</h2>
       <p>The tool runs a live DNS TXT query against _dmarc.&lt;domain&gt; on our lookup server and parses every tag defined in RFC 7489. When a subdomain has no DMARC record of its own, it checks the organizational domain fallback just like receiving mail servers do.</p>
       <p>Use this single-record check when debugging DMARC policy enforcement, alignment or aggregate report delivery. For a full SPF, DKIM, DMARC and MX audit run our <a href="/tools/email-deliverability-checker/">email deliverability checker</a>, or build a fresh TXT record in our <a href="/tools/dmarc-spf-dkim-generator/">DMARC, SPF and DKIM generator</a>. If inbox placement is slipping across outbound domains, our <a href="/cold-email-deliverability/">cold email deliverability team</a> can harden your authentication setup.</p>
+      <p>To see the score on a real message, send it to the <a href="/tools/email-spam-score-tester/">Be Leaded Email Spam Score Tester</a>.</p>
     </div>
 
     <div class="lt-related" aria-label="Related free tools">
