@@ -1638,7 +1638,7 @@ URL: https://www.beleaded.com/paid-social-agency/
 
 # Paid social and search, with the follow-up built in
 
-Be Leaded is a paid social and search agency. We run Meta, Google and LinkedIn ads for B2B companies and local businesses, build the landing page and the lead form, and follow up with every lead by email, text or voice within minutes. The ads bring the lead. The follow-up books the meeting.
+Be Leaded is a paid social and search agency. We run Meta, Google and LinkedIn ads for B2B companies, build the landing page and the lead form, and follow up with every lead by email, text or voice within minutes. The ads bring the lead. The follow-up books the meeting.
 
 Furnace tune-up, $79 through October. Same-week appointments in Columbus.
 
@@ -2050,7 +2050,7 @@ You receive written findings and a call walkthrough. The findings name what look
 
 ## Who it is for
 
-This audit is for businesses that already run Meta ads, including B2B companies, dentists, med spas, medical practices and pharma teams.
+This audit is for businesses that already run Meta ads, including B2B companies and pharma teams.
 
 ## How the audit works
 
@@ -2088,7 +2088,7 @@ Q: What do I receive?
 A: Written findings and a call walkthrough. You keep the findings.
 
 Q: Who is the audit for?
-A: Businesses that already run Meta ads, including B2B companies, dentists, med spas, medical practices and pharma teams.
+A: Businesses that already run Meta ads, including B2B companies and pharma teams.
 
 Q: Is the audit free?
 A: Yes. There is no fee for the findings or the call walkthrough.
@@ -2096,163 +2096,6 @@ A: Yes. There is no fee for the findings or the call walkthrough.
 Q: Will the audit promise leads or a cost?
 A: No. The audit does not promise leads or a cost for your account.
 
----
-
-URL: https://www.beleaded.com/paid-social-for-medical-practices/
-
-- Home (https://www.beleaded.com/)
-- Services (https://www.beleaded.com/services/)
-- Paid social for medical practices
-
-# Paid social for medical practices on Meta
-
-By Be Leaded. Updated December 3, 2026.
-
-Be Leaded runs done-for-you Meta ads for medical practices on Facebook and Instagram. We build local campaigns, policy-aware creative, lead forms or landing pages, then reply by email, text or voice. We describe services and consult offers. We do not target people by health condition.
-
-Already running Meta ads? Start with our free Meta ad account audit (https://www.beleaded.com/paid-social-audit/).
-
-This hub covers multi-specialty paid social for practices. Dentists and med spas have their own pages: Facebook ads for dentists (https://www.beleaded.com/facebook-ads-for-dentists/) and Facebook and Instagram ads for med spas (https://www.beleaded.com/facebook-ads-for-med-spas/). For every other practice, start here and on the call we map the first service line.
-
-Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=hero&utm_content=paid-social-for-medical-practices)
-
-
-Sample Meta creative and reply sequence. Practice name and people are fictional.
-
-Northbridge Family Practice Sponsored
-New-patient consultations open this month in Brookline. Meet the care team and ask about membership options.
-Book a consult
-Learn more Request a time
-0:00 Lead form submitted with contact details only
-0:03 Text: "Hi Jordan, it's Alex at Northbridge. Tuesday morning or Thursday afternoon?"
-0:38 Voice follow-up confirms the preferred window
-1:05 Consult held on the practice calendar
-
-## What paid social covers for a practice
-
-Facebook and Instagram placements around your offices. Creative built around a clear service line. Instant forms or a focused landing page. Retargeting for people who watched a video or visited a non-clinical page, using consented signals that stay free of treatment detail.
-
-### Local Meta reach
-
-Radius and city targeting matched to where patients actually travel, with adult settings when a service line requires them.
-
-### Service-line creative
-
-One offer per campaign. Practice photos, provider intros and plain consult language. No copy that asserts a viewer has a condition. Pharma brand teams can read how to choose a pharma paid social agency.
-
-### Forms and pages
-
-Short instant forms or landing pages that ask for contact and scheduling logistics only, then pass the lead to your desk.
-
-### Fast follow-up
-
-Each inquiry gets an email, a text or a voice reply so it does not sit overnight. The practice keeps the conversation and the calendar.
-
-## How this differs from our B2B paid social work
-
-Our done-for-you paid social programs (https://www.beleaded.com/paid-social-agency/) for B2B teams focus on pipeline meetings across Meta, LinkedIn and X. This hub is for local medical and elective practices that need Facebook and Instagram campaigns aimed at consults and appointment requests. Same craft on creative and follow-up. Different buyer, different offer and different policy bar.
-
-## Policy-aware creative and targeting
-
-Health advertising on Meta has limits. We write ads that name the practice and the service. We do not use health-condition targeting language. We do not imply the viewer has a diagnosis. Tracking stays free of clinical fields. Pixel and conversion setups avoid patient portals and intake steps. Policies change, so we re-check Meta Health and Wellness standards before each launch.
-
-Topic We avoid We use
-
-### Audience
-
-Audiences built from condition labels or clinical list uploads.
-Location, age floors when required and engagement from non-clinical pages.
-
-### Copy
-
-Lines that tell the viewer what is wrong with them.
-Service descriptions and consult invitations in plain language.
-
-### Forms
-
-Questions about symptoms, medications or insurance details.
-Name, phone, email and preferred time or location only.
-
-## Specialties in this program
-
-We support dentists, med spas, concierge and direct primary care, chiropractic and physical therapy, plastic surgery, dermatology and GLP-1 clinics. Dedicated market pages ship on a fixed calendar. This hub stays the umbrella so each specialty page can go deep without competing for the same title.
-
-### Dentists and orthodontics
-
-New-patient, implant consult and aligner consult campaigns on their own page when live.
-
-### Med spas and aesthetics
-
-Adult-restricted creative for consult offers, measured on booked visits rather than vanity clicks.
-
-### Membership and specialty care
-
-Concierge, DPC, chiropractic, dermatology and other lines with policy notes that match the offer.
-
-## When outbound fits beside ads
-
-Some dental and med spa groups want reactivation and owner outreach in the same quarter as Meta. For that lane see outbound for dental and med spa groups (https://www.beleaded.com/industries/dental-med-spa/). This page stays on Facebook and Instagram ads for practices.
-
-## How a practice program runs
-
-A short discovery call, a clear first offer, creative that shows your team, then launch and weekly optimization. Programs can go live in about two weeks once the offer and creative inputs are ready. We reply to each inquiry quickly so the front desk is not starting cold.
-
-Call
-### Map the first offer
-Pick one service line and one geographic radius. Agree on the consult invite and the form fields.
-
-Build
-### Creative and review
-Ads, form or landing page and follow-up copy. Policy pass before anything spends.
-
-Launch
-### Go live and tighten
-Watch lead quality with your desk and adjust creative and delivery each week.
-
-## Questions
-
-Straight answers on scope, policy and fit.
-
-### What is paid social for medical practices?
-Done-for-you Facebook and Instagram campaigns for local practices that want consult or appointment inquiries, with forms or landing pages plus a reply after each lead.
-
-### Do you target people by health condition?
-No. We target by location and other allowed signals and we describe the service. We do not build audiences or ad copy that imply a viewer has a condition.
-
-### Is this the same as your B2B paid social page?
-No. That program is built for B2B pipeline. This hub is for local medical and elective practices. See ad programs with reply handling (https://www.beleaded.com/paid-social-agency/) for the B2B plan.
-
-### Can dental or med spa groups still get outbound?
-Yes. For outbound, reactivation and newsletters use our dental and med spa industry page. This hub stays on Meta ads for practices.
-
-### Which specialties do you support?
-Dentists, med spas, concierge and direct primary care, chiropractic and physical therapy, plastic surgery, dermatology and GLP-1 clinics, with dedicated pages as they publish.
-
-### How much does it cost?
-Programs start from $2,000 a month plus ad spend. Ad spend is paid to Meta directly and isn't part of our fee. Programs run month to month with no long-term contract. We do not publish patient or lead counts.
-
-### How soon can campaigns go live?
-Programs can go live in about two weeks once the offer and creative inputs are clear.
-
-## Related
-
-### B2B paid social with follow-up (https://www.beleaded.com/paid-social-agency/)
-B2B paid social programs when the buyer is a sales team, not a clinic waiting room.
-
-### Industries we serve (https://www.beleaded.com/industries/)
-Market pages across software, services, home services and more.
-
-### Lead generation services (https://www.beleaded.com/lead-generation-services/)
-The wider menu of outbound, ads and follow-up programs.
-
-### All services (https://www.beleaded.com/services/)
-Compare every program on one list.
-
-## Tell us which practice market you want booked.
-
-Share the specialty, the cities and the first offer. We will map a Meta plan on the call.
-
-Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=paid-social-for-medical-practices)
 ---
 
 URL: https://www.beleaded.com/meta-ads-for-distributors/
@@ -2655,369 +2498,6 @@ Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=bele
 Or email sales@beleaded.com
 
 Injury firm? Book a 30-minute call. (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=bookbar&utm_content=facebook-ads-for-personal-injury-lawyers)
-
----
-
-# Facebook ads for dentists
-
-URL: https://www.beleaded.com/facebook-ads-for-dentists/
-Title: Facebook Ads for Dentists | Be Leaded
-Meta: Meta ads for dental practices, measured on booked and seated patients, with campaigns split by treatment type. Book a 30-minute call.
-H1: Facebook ads for dentists and dental practices
-Updated: 2026-11-27
-
-## Lead
-Be Leaded plans and runs Facebook ads for dentists, with Meta campaigns on Facebook and Instagram for dental offices seeking more people actually sitting in a chair. Our dental Facebook ads are split by treatment type, and each inquiry goes to your front desk.
-
-Your practice owns the ad account, and a dentist signs off on every ad before launch.
-
-Already running Meta ads? Start with our free Meta ad account audit (https://www.beleaded.com/paid-social-audit/).
-
-## What the program includes
-Your practice owns the ad account, picks the consult types and decides when a visit counts as booked or seated. A dentist at the practice signs off on every ad before anything is submitted to Meta. Ads also have to follow the practice's state dental board rules. Be Leaded is a marketing vendor, not a clinic, and we offer no clinical advice.
-
-Dental practices use this program to run Facebook and Instagram campaigns without building the ads in house. We produce the creative, set up the lead form or a short page and send each inquiry to your front desk. Your front desk makes the first contact. We never contact patients. Booked consults and seated visits, as your office records them, are measures only, never promises.
-
-- Creative built around the consult types you already offer, including new-patient exams, aligner evaluations and implant or full-arch consults
-- Either a Meta lead form or a short page, one offer at a time, with one scheduling question only
-- A geographic radius around each office, with an 18-or-older audience when the offer counts as a cosmetic procedure
-- Routing into your front desk or practice software, with alerts and visit reminders inside the tools you already use, and missed-call text back that follows the practice's own consent rules
-- A record of booked consults and seated visits, taken from what your office reports, as measures only, never as promises
-- A weekly look at what ran, what should be paused and the next test to try
-
-Programs start from $2,000 a month plus ad spend. Ad spend is paid to Meta directly and isn't part of our fee. Programs run month to month with no long-term contract.
-
-## Campaigns by treatment type
-New-patient exams, cosmetic or aligner consults and implant or full-arch consults each get their own campaign, with their own creative, form and measures, because those offers are not interchangeable. Audience setup uses the area around each office and the offer on the ad. The copy names a service the practice already provides. It does not address the viewer's teeth, pain or appearance.
-
-## Offers we can run by consult type
-New-patient exams are often the first offer a practice wants to advertise, because they are a visit the office already provides and the front desk already knows how to book. The ad names that exam or a new-patient visit. It does not tell the viewer they have a dental problem, and it does not invent a discount the practice does not already offer under its board rules.
-Aligner evaluations get their own campaign and their own form, because the person who wants that consult is not interchangeable with someone booking a routine exam. The ad can name aligners or, when it matches the offer the practice already provides, a brand the practice uses, without implying a partnership we have not confirmed. Implant and full-arch consults are set up the same way: a separate campaign, a consult the practice actually offers and no promise of a finished result in the copy.
-Emergency visits are only added when the practice can truly see an urgent case in a time frame the front desk will stand behind. The routing has to reach someone who can book that visit. The copy still names the service. It does not say the viewer is in pain or has an injury.
-Returning-patient outreach, when the practice wants it, is planned from a list the office already keeps of patients who have agreed the practice may get in touch, and it is described in the section below. Each of these offers is measured on booked consults and seated visits for that offer alone, as the office records them, and those figures are measures only, never promises.
-A whitening visit or a short seasonal offer is used only when the practice already provides that visit and the board rules allow the way it is described. It gets its own campaign rather than being folded into a new-patient or cosmetic consult. We do not invent a promotion to make an ad more eye-catching, and we do not run two consult types in one ad just to fill a calendar.
-
-## Ad creative we build by treatment
-Creative is written for one consult type at a time, and a dentist at the practice signs off on every asset before it is submitted to Meta. Each piece names a visit the office already offers and does not attach a result, a testimonial or a price.
-An implant consult explainer video walks through what happens at the consult. It can show the office, introduce the dentist who will run the visit and describe how a person books. It does not show a finished implant case as a promised result, and it does not imply that the person watching already needs an implant.
-Aligner ads often raise a request for before and after style images. State dental boards and Meta each have rules that can limit those images, including how a result may be shown, whether a disclaimer is required and whether a patient likeness may appear at all. Board rules are not the same in every state, and Meta's advertising standards can change. This page is not legal advice. Your practice should check its own state dental board and Meta's current policies before deciding what is allowed. On this program we do not use before-and-after photos or testimonials. An aligner ad instead uses a still or a short clip that names the evaluation and points to a consult the practice already provides.
-A new-patient exam offer card is a still ad that names the exam or a new-patient visit, shows the practice name and contact details and invites the person to book. It does not print a fee, a discount or a special price, and it does not invent a promotion the practice does not already offer under its board rules.
-An emergency visit ad is used only when the practice already offers visits for urgent pain or a broken tooth. The ad names that urgent visit as a service. It does not say the viewer is in pain or has a broken tooth, and it does not promise a visit on the same day or in the same week.
-A reactivation message is written for past patients who have already agreed the practice may get in touch. It can invite them back for a visit they have received before, such as a hygiene appointment, or for a consult that was never seated. The message names a visit, does not include a testimonial and still needs a dentist's sign-off before it is used.
-
-## From inquiry to a seated visit
-After a form is submitted, your front desk gets a text and email alert. We configure delivery into your practice software and add appointment reminders in the tools you already use, plus missed-call text back that follows the practice's own consent rules. Your front desk makes the first contact, places the consult and records whether the person attends. We never contact patients. This page does not name a reply-time target, because attendance depends on how quickly your office reaches each person.
-The stages we watch are inquiry, first contact, a booked consult and a seated visit. How fast the first contact happens is the main lever on that path. Those stages are logged from what your office reports and are measures only, never promises.
-
-## How to read cost per booked consult and per seated visit
-A form fill is not the number that tells you whether the spend is working. The useful readings are what the practice spent, across the Meta bill and what we charge, for every consult the front desk actually booked, and then for each of those consults that turned into a seated visit. The seated figure is the one that reflects a person in the chair. A low cost per inquiry can still be a poor result if few of those inquiries become booked or seated visits.
-On the weekly review we sit with the counts your office recorded for each offer and each office, and we look at that path rather than at a raw pile of forms. We do not publish dollar amounts, ratios or figures from other practices on this page, and we do not treat a busy form as a reason to keep a campaign that is not producing seated visits. If one offer is booking and seating visits and another is not, we change or pause the weaker one. Those readings stay measures, not promises of what the next month will bring.
-Bring the practice's own counts to that review: what was spent, how many inquiries arrived, how many were booked and how many were seated, for each offer. Media billed by Meta and our fee should be kept apart, then both should be read against seated visits, not against clicks. A figure from another office, or from a published benchmark, is not a substitute for those notes, and this page does not provide one. If the office cannot yet tell us which inquiries were seated, we cannot read cost per seated visit and we say so rather than guess.
-
-## A lead form or a landing page
-A Meta lead form is shorter and stays inside the ad. A landing page can explain the consult in more detail before the person submits. We pick one per campaign with you on the call.
-The form asks for contact details and one scheduling question only, such as which office or which consult type they want to book. It does not ask about symptoms, medical history or insurance. Clinical questions stay with your practice after the person is in touch.
-
-## Returning visitors and returning patients
-If someone sees an ad, visits a page or starts a form and does not book, we can later show a further ad to people who did that on a property the practice controls, once the practice has approved the notice and the tag. The later ad still names a consult the office offers. It does not say the person needs treatment, is in pain or has a condition.
-Separately, a practice may want to invite past patients back for a visit they already received, such as a hygiene appointment or a consult that was never seated. That work starts from a list the office already keeps of patients who have agreed the practice may get in touch. We do not build it from a health condition, a treatment history we infer or a purchased list. The practice confirms that the list may be used this way. Creative for that list still goes through a dentist at the practice before it is submitted.
-Both kinds of follow-up stay under the same copy rules as the first ad. We pause them when the front desk says the volume is already more than it can reach, or when the notes show that people are booking from the first ad and do not need another reminder. We do not keep a person in a follow-up audience because of a condition we think they have, and we do not buy a list of dental patients to start this work.
-
-## Practices with more than one office
-When a practice has more than one location, each office needs its own radius, its own booking path and a clear rule for which desk receives the inquiry. Creative can name the office the person would actually visit. We do not send every response to a single shared inbox if the practice wants each office to handle its own callers, and we do not mix two offices in one campaign when their offers or hours differ.
-Dental groups and DSOs can use the same structure, with one person named who signs off on ads and a front desk path that still reaches the office where the visit will happen. We do not treat a group as a different kind of buyer, and we do not promise a volume of visits across a chain. The work still starts with one offer and one area, then adds offices only when the desks can keep up with the inquiries they are already receiving.
-If offices share a brand but have different dentists, hours or consult types, those differences are written into the ads and into the booking path rather than hidden. The weekly review is split by office as well as by offer, so a strong location is not used to hide a weak one. We do not claim a special method for groups, and we do not turn this page into a promise that a chain of offices will fill at the same pace.
-
-## What we review together each week
-The weekly review is a short scorecard, not a slide deck of vanity totals. For each active offer and each office we look at how many inquiries arrived, how quickly the front desk made first contact, how many consults were booked and how many of those consults were seated, as your office recorded them. We also look at which ads were paused and which test should run next.
-If first contact is slow, that is usually the first thing to fix, because a late call often means a consult that never gets booked. If one offer is seating visits and another is not, we move attention to the one that is working or we change the weaker creative, form or area. If the desk is already full, we do not add a new offer until the practice is ready to handle it. None of those readings is a promise about next week, and this page does not attach a number or a rate to any of them.
-The practice should come to the review with those counts already in hand, or with a way for us to read them from the software the desk already uses. We do not score the week on likes, comments or a cheap click. If a booked consult or a seated visit was not recorded, it does not appear on the scorecard, and we would rather leave a cell blank than invent a total. The scorecard is a way to decide the next change, not a report card we publish.
-
-## The ethics and ad-policy rules we follow
-Nothing here is clinical or legal advice. A dentist at the practice signs off on every ad. Ads also have to follow the practice's state dental board rules.
-
-Rules that apply to the practice:
-- A dentist at the practice signs off on every ad, form and landing page before anything is submitted to Meta.
-- Ads also have to follow the practice's state dental board rules.
-- Campaigns are written to sit inside Meta's advertising policies, the ADA Principles of Ethics and Code of Professional Conduct and the advertising rules of your state dental board. Your practice confirms which of those rules apply to your offices.
-- Board rules are not the same in every state. Many boards limit how specialties, fees, discounts, testimonials and promises about outcomes may be described. Creative is planned around the limits your practice identifies.
-- Booked consults and seated visits are measures only, never promises.
-- We do not use before-and-after photos or testimonials.
-- The practice name and contact details appear on every ad.
-- Be Leaded is a marketing vendor, not a clinic and not a patient referral service. We offer no clinical or legal advice.
-- Section 5.F of the ADA Code (advertising) and sections 5.H and 5.I (specialty and general-practice announcements) are a useful reference. The binding rules are the ones issued by your state dental board.
-
-Rules Meta applies to the ads:
-- Dental services are not one of Meta's Special Ad Categories. Every dental ad still has to meet Meta's advertising standards, and Meta may refuse or take down an ad.
-- Meta forbids ad copy that implies the advertiser already knows a personal fact about the viewer, including a medical or dental condition. Copy on this program names the service on offer. It does not address the viewer's mouth, pain or looks.
-- Ads for cosmetic procedures are limited to people 18 or older under Meta's Health and Wellness standard. Meta lists dental products such as teeth whitening products as an exception to that age floor. When an offer is a cosmetic procedure, we apply the adult setting. Your practice and Meta's review decide how a given offer is classified.
-- The same Health and Wellness standard bars copy that attacks a person's appearance or hygiene, and it bars a promise of a set result in a set time without a qualifier in a health or cosmetic context.
-- Lead forms are tightly limited. Ours collect contact details and one scheduling question only. Symptoms, medical history and insurance are left to your practice.
-- Clinical detail stays out of audiences, pixels and form fields. Campaigns are written to sit inside Meta's advertising policies. Meta reviews every ad, and approval is never certain.
-
-## What Meta and HIPAA restrict
-Two different sets of limits shape this work, and they should not be collapsed into one. Meta's advertising standards, including its personal attributes rule and its Health and Wellness standard, already linked in the sources below, restrict how an ad may speak to the person who sees it, who may be shown an ad for a cosmetic procedure and what a lead form may ask. That is why copy on this program names a service and does not address the viewer's mouth, pain or looks. It is also why forms stay limited to contact details and one scheduling question, and why treatment details stay out of audiences, pixels and event fields.
-HIPAA is a federal rule about protected health information, and it is aimed at health care providers and their vendors, not at a social ad network's public ad policy. Whether a given list, reminder or intake record is subject to HIPAA is a question for the practice and its counsel, not a finding we make on this page. The U.S. Department of Health and Human Services publishes the current HIPAA privacy rule pages at https://www.hhs.gov/hipaa/for-professionals/privacy/index.html. Our part of the process is to keep clinical information out of the ad, the form, the audience and the event, and to send inquiries only to the practice. We do not give HIPAA advice, and we do not describe Meta approval as a substitute for the practice's own privacy review.
-Questions about business associate agreements, how long a record is kept or who inside the practice may see an inquiry are for the practice and its counsel. We will follow the process the practice sets for how inquiries are delivered and who can access the ad account. We do not use a patient list, a form response or a seated-visit note for any other practice.
-
-Buyers who want paid social work for a business-to-business pipeline, not local patient consults, can see our B2B paid social programs across Meta, LinkedIn and X at /paid-social-agency/. Buyers comparing agencies can read how to choose a B2B paid social agency at /guides/how-to-choose-a-b2b-paid-social-agency/.
-
-If Facebook and Instagram should be bringing the consult types you already offer, schedule a conversation. We will review your offices, your booking path and who signs off on ads.
-Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=facebook-ads-for-dentists
-
-## How we start
-The go-live date depends on how long your practice takes to review the ads, so this page does not name a launch window.
-
-1. Call. The first conversation: Offices, consult types, how the front desk books visits and who at the practice signs off on ads. The conversation lasts 30 minutes.
-2. Setup. Account and assets: An ad account your practice owns, tracking, a lead form or short page and the alert and reminder path your desk will use.
-3. Review. Practice sign-off: A dentist at the practice signs off on every ad, form and page. Ads also have to follow the practice's state dental board rules. If your state board requires a disclaimer or limits how an offer may be described, that wording is settled before anything is submitted.
-4. Launch. One offer first: A single office or area and one or two consult types, so you can see what books and who attends before the work expands.
-5. Report. Each week's review: Each week we look at booked consults and seated visits with you and decide what to change.
-
-## When the program is a match
-A match if:
-- Offices whose front desk can reach new inquiries on the day they arrive
-- Teams that can tell us which consults were booked and which patients attended
-- Practices that will have a dentist sign off on every ad
-
-Not a match if:
-- Offices that want creative submitted to Meta without a dentist reviewing treatment claims
-- Teams that cannot reach new inquiries on the day they arrive
-- Anyone who wants a promised patient count or a fixed cost for each seated visit
-
-This URL is for Facebook and Instagram ads only. For text and email programs for dental and med spa practices, use that industry page at /industries/dental-med-spa/.
-
-## FAQ
-Q: What are Facebook ads for dentists?
-A: They are paid campaigns on Facebook and Instagram that invite people near your office to book a consult you already offer, such as a new-patient exam. Each campaign covers one treatment type, a dentist at your practice signs off on every ad and each inquiry goes to your front desk.
-
-Q: Do Facebook ads work for dentists?
-A: They can produce inquiries from people who are looking for a dental office, provided the desk can respond on the day the form arrives. Markets, offers and response speed all change the outcome. We score the work on booked consults and seated visits as your office records them. Those figures are measures only, never promises.
-
-Q: How should a practice measure the ads?
-A: Score the path from inquiry to first contact, then to a booked consult and a seated visit. Those stages are logged from what your office reports and are measures only, never promises.
-
-Q: Can you run ads for implants, aligners and new-patient exams?
-A: Yes. Separate campaigns cover the consult types you already offer, including new-patient exams, aligner evaluations and implant or full-arch consults. Invisalign can appear in the ad when it matches the offer, without implying a brand partnership.
-
-Q: Do the ads say the viewer needs dental treatment?
-A: No. Meta forbids ad copy that implies the advertiser already knows a personal fact about the viewer, including a medical or dental condition. Copy on this program names the service on offer. It does not address the viewer's mouth, pain or looks.
-
-Q: What can the lead form ask?
-A: The form collects contact details and one scheduling question only, such as which office or which consult type they want to book. It does not ask about symptoms, medical history or insurance. Clinical questions stay with your practice after the person is in touch.
-
-Q: Who holds the Meta account and how do fees work?
-A: Your practice owns the ad account and signs off on everything before launch. Programs start from $2,000 a month plus ad spend. Ad spend is paid to Meta directly and isn't part of our fee. Programs run month to month with no long-term contract.
-
-Q: Who approves treatment claims in the ads?
-A: A dentist at your practice signs off on every ad, form and landing page before anything is submitted. Ads also have to follow the practice's state dental board rules. Be Leaded is a marketing vendor, not a clinic, and we offer no clinical or legal advice. The ADA Code is a useful reference.
-
-Q: How is this different from your dental and med spa industry page?
-A: The industry URL is about outbound, reactivation and newsletters. This URL is only about Facebook and Instagram campaigns for dental offices.
-
-## Related (live at build)
-- /lead-generation-services/ (Lead generation services)
-- /demand-generation-agency/ (Demand generation)
-- /industries/ (Industries we serve: industry pages, including dental and med spa work that sits outside this Meta ads URL)
-- /services/ (All services: the full list of Be Leaded programs, from outbound to paid social and newsletters)
-- /paid-social-agency/ (one body link; anchor: B2B paid social programs across Meta, LinkedIn and X; never exact 'paid social agency')
-- /paid-social-audit/ (hero link; anchor: free Meta ad account audit)
-- /industries/dental-med-spa/ (one body link; anchor: text and email programs for dental and med spa practices)
-
-## Sources
-Official ethics and advertising-policy pages this copy relies on. Those pages can change, so read them again before you treat any line as current.
-- ADA Code of Professional Conduct, 2026 PDF (advisory opinions revised October 2025): https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/about/principles/2026_code_of_ethics_complete.pdf
-- ADA Section 5, Veracity, covering advertising, specialty and general-practice announcements: https://www.ada.org/about/principles/code-of-ethics/veracity
-- ADA overview of marketing and advertising rules: https://www.ada.org/resources/practice/legal-and-regulatory/marketing-and-advertising
-- ADA directory of state dental boards: https://www.ada.org/resources/careers/licensure/state-dental-boards
-- Meta Help: choosing a Special Ad Category: https://www.facebook.com/business/help/298000447747885
-- Meta Developers: Special Ad Category documentation: https://developers.facebook.com/docs/marketing-api/audiences/special-ad-category/
-- Meta policy: privacy violations and personal attributes: https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/
-- Meta policy: health and wellness: https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness
-- Meta Advertising Standards, with the Lead Ads section: https://transparency.meta.com/policies/ad-standards
-- HHS HIPAA privacy rule pages: https://www.hhs.gov/hipaa/for-professionals/privacy/index.html
-
-## End CTA
-Which consults should we plan first?
-Tell us the offices and consult types you want to grow, and how your front desk wants new inquiries delivered.
-Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=facebook-ads-for-dentists
-
----
-
-# Facebook and Instagram Ads for Med Spas | Be Leaded
-
-URL: https://www.beleaded.com/facebook-ads-for-med-spas/
-Title: Facebook and Instagram Ads for Med Spas | Be Leaded
-Meta: Facebook ads for med spas, planned on Facebook and Instagram and split by the consults you already offer. Book a 30-minute call.
-H1: Facebook and Instagram ads for med spas
-
-Facebook and Instagram ads for med spas
-
-By Ahmad Khan, Founder. Published and updated November 30, 2026.
-
-Be Leaded plans Facebook ads for med spas that want more booked consults from Facebook and Instagram. Each offer gets its own campaign. Every inquiry is sent to your front desk.
-
-Your spa owns the ad account. A clinician or owner at the practice reviews and approves each ad before it goes to Meta.
-
-Already advertising on Facebook or Instagram? You can request a free Meta ad account audit at /paid-social-audit/.
-
-Example Med Spa is booking laser hair removal consults for people in the area. Set a time to ask about the visit.
-
-A mock ad plus the four steps to an attended visit. Real ads also show the practice name and how to reach the office. Example Med Spa is fictional and appears only in this illustration.
-
-## What the program includes
-
-Your spa holds the ad account. You choose which consults to advertise and you decide what counts as a booked visit or an attended visit. A clinician or owner at the practice reviews and approves each ad before we send it to Meta. Be Leaded handles the marketing work. We are not a clinic. We offer no clinical advice.
-
-This program is for a med spa that wants Facebook and Instagram campaigns run for it, rather than building creative or the account itself. We prepare the ads, stand up a form or a short page and pass every inquiry to your desk. Your desk makes the first outreach. We never phone or message the person who filled out the form. Booked consults and attended visits come from what your office writes down. They describe the period just ended. They are not a forecast.
-
-- Creative tied to the consults already on your menu, such as injectable visits, laser hair removal and skin or body consults
-- A form inside the ad or a short page, with one offer and one scheduling question on each campaign
-- A radius around each location, limited to adults 18 and older when the offer is a cosmetic procedure
-- Delivery into your desk or the software you already use, with alerts in those same tools
-- A log of booked consults and attended visits, taken from what your office writes down, covering only the period just ended
-- A weekly look at what ran, what to pause and the next test
-
-Programs start from $2,000 a month plus ad spend. Ad spend is paid to Meta directly and isn't part of our fee. Work runs month to month with no long-term contract.
-
-## Campaigns by treatment type
-
-Injectable consults stay in one campaign. Laser hair removal stays in another. Skin or body visits stay in a third. Each has its own images, its own form and its own score, because a person shopping for hair removal is not the same buyer as a person shopping for a skin consult. The audience is drawn from the area around each location and from the offer on the ad. The line names a service the spa already provides. It does not comment on the viewer's skin, body or looks.
-
-## Consult types we can advertise
-
-Injectable consults are often the first offer a spa wants in market, because the desk already knows how to book that visit. The ad names the consult the practice already provides. It does not tell the viewer they need a treatment. It does not invent a discount the spa does not already offer. Practices that are not spas can read our paid social for medical practices page.
-
-Laser hair removal gets a campaign and a form of its own. Someone seeking that consult is a different buyer than someone booking a skin visit. The ad can name the service and the area of the body the spa actually treats. It does not pledge a finished result or a set number of sessions. Booking reminders can also go out by text, which our SMS marketing agency page covers.
-
-Skin consults and body consults follow the same pattern: their own campaign, a visit the spa actually offers and no claim of a finished look in the copy. If your menu also includes a membership or a package consult, that offer waits until the first campaign is booking and the desk can keep up.
-
-## Creative for each consult type
-
-Each campaign needs images and a line of copy that match the consult on offer, not a generic spa montage. We plan stills or short clips of the treatment room, the front desk and the visit itself, using assets the practice already has or that we shoot with you. A clinician or owner at the practice reviews and approves every frame and every line before we send the ad.
-
-We do not run before and after images or review quotes in this program. The ad names the consult and invites the person to book a visit. It does not talk to the viewer's appearance. It does not claim a result in a set time. If a photo would make a clinical claim, we leave it out and use a room or process shot instead.
-
-Headline and body copy stay short. They name the spa, the consult and the area you serve. A live ad also carries the practice name and the contact details Meta asks for. We keep one offer on each ad, so the form and the creative stay aligned.
-
-## From the inquiry to a booked visit
-
-Once the form is in, your front desk gets an alert by email, by text or inside the software you already use. Your desk makes the first outreach, puts the consult on the calendar and notes whether the person shows up. We never phone or message the person who filled out the form. This page does not set a clock for that first outreach, because attendance turns on how quickly your office gets back to each inquiry.
-
-We watch four stages: the inquiry, the first outreach, a consult on the calendar and a visit that was actually attended. Speed on that first outreach is the main lever. Those stages come from what your office writes down. They describe the period just ended. They are not a forecast.
-
-## How to read cost per booked consult
-
-Likes, comments and cheap clicks are a poor way to judge med spa Facebook ads. The useful reading is how many inquiries became a booked consult and how many of those consults were attended, as your office wrote them down. Cost per inquiry can look low while cost per booked consult is high, if the desk cannot reach people or the offer does not match what the spa actually books.
-
-We go through those costs with you each week, offer by offer and location by location. We do not publish a typical cost on this page. We do not attach a promised rate to any consult type. The figures you see are the ones your office wrote down for the period just ended. They help you decide what to pause or test next. They are not a pledge of future results.
-
-## Form in the ad or a short page
-
-A form that lives inside the Meta ad is shorter and keeps the person in the feed. A short page can explain the consult in more depth before they submit. We choose one with you on the 30-minute call, based on the offer and on how your desk wants inquiries to arrive.
-
-The form asks for a name and a way to reach the person, plus one scheduling question such as which location or which consult they want. It does not collect symptoms, medical history or payment coverage. Clinical questions wait until your practice is already in touch.
-
-## Spas with more than one location
-
-A spa with several sites needs a radius for each one, a booking path for each one and a settled rule for which desk takes the inquiry. The ad can name the site the person would actually visit. If the practice wants each site to handle its own callers, we do not dump every response into one shared inbox. We also keep two sites out of the same campaign when their offers or hours differ.
-
-If the locations share a brand but have different hours, menus or people who approve ads, those differences go into the campaigns and into the booking path. They are not papered over. The weekly review is broken out by site and by offer, so a strong location does not mask a weak one. The work still opens with one offer and one area. More sites are added only after the desks are already keeping pace with incoming inquiries.
-
-## What we look at in the weekly review
-
-Each week we sit down with a short scorecard, not a pile of vanity totals. For each live offer and each location we look at how many inquiries came in, how quickly the desk made first outreach, how many consults landed on the calendar and how many of those consults were attended, as your office wrote them down. We also review which ads were paused and what to test next.
-
-Slow first outreach is usually the first problem to fix, since people who wait often never land on the calendar. When one offer is seating visits and another is not, we put more weight on the one that is working or we recast the weaker creative, form or area. When the desk is already full, we hold off on a new offer until the practice can take it. None of those readings is a pledge about next week. This page does not assign a figure or a rate to any of them.
-
-## Who signs off and what Meta reviews
-
-This page is not clinical or legal advice. A clinician or owner at the practice reviews and approves every ad. Meta reviews every ad. Approval is never certain.
-
-- A clinician or owner at the practice reviews and approves every ad, form and page before we send anything to Meta.
-- The practice name and a way to reach the office appear on every ad.
-- Booked consults and attended visits describe the period just ended. They are not a forecast.
-- We do not use before and after images or review quotes.
-- Be Leaded handles the marketing work. We are not a clinic. We are not a patient referral service. We give no clinical or legal advice.
-
-## What Meta restricts in these ads
-
-Med spa ads have to sit inside Meta's published standards, including the personal attributes rule and the Health and Wellness standard, both linked under Sources. Those standards limit the way an ad may address the person who sees it, who may see an ad for a cosmetic procedure and which questions a form may include. That is why the copy names a service and stays silent on the viewer's skin, body or looks. Forms collect a name, a way to reach the person and one scheduling question. Clinical detail is kept out of audiences, pixels and conversion events.
-
-Meta's Health and Wellness standard limits cosmetic-procedure ads to people 18 and older. When the offer is a cosmetic procedure, we turn on the adult setting. How a given offer is classified is a decision for your practice and for Meta's review. That standard also forbids copy that attacks a person's appearance. It forbids a claim of a fixed result in a fixed window, unless a qualifier is present, in a health or cosmetic context. We write campaigns to sit inside those published standards. Meta still reviews every ad. Approval is never certain.
-
-If Facebook and Instagram should be bringing in the consult types already on your menu, schedule a conversation. We will go over your locations, the path from inquiry to a booked visit and who approves the ads.
-
-Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=facebook-ads-for-med-spas
-
-## How the work begins
-
-When the ads go live depends on how long your practice takes to approve them. This page does not name a launch window.
-
-1. Intro. The opening conversation: We cover your locations, the consults you want in market, how the desk books visits and who approves ads. Plan on 30 minutes.
-2. Build. The account and the assets: We set up an ad account in your spa's name, plus tracking, a form or short page and the alert path your desk will use.
-3. Review. Practice approval: A clinician or owner at the practice reviews and approves every ad, form and page. If the practice wants a disclaimer or wants tighter wording on an offer, that language is locked before we submit.
-4. Launch. One offer first: We open with one location or area and one or two consult types. You can see what books and who comes in before anything else is added.
-5. Report. The weekly lookback: Every week we meet with you, go through booked consults and attended visits and pick the next change.
-
-## When this work is a fit
-
-A good fit if:
-- Spas whose desk can get back to new inquiries the same day they come in
-- Teams that can share which consults landed on the calendar and which people showed up
-- Practices willing to have a clinician or owner approve the ads
-
-A poor fit if:
-- Offices that want ads sent to Meta without a practice review of the claims in the ad
-- Teams that cannot get back to new inquiries the same day they come in
-- Anyone asking for a pledged visit count or a fixed cost for each attended visit
-
-This URL covers only Facebook and Instagram ads for med spas. Other work for those practices is on the dental and med spa industry page at /industries/dental-med-spa/.
-
-## Questions
-
-Short answers about Meta campaigns for a med spa.
-
-Q: Do Facebook ads work for med spas?
-A: They can bring in people who want a consult, if your desk can get back to the person the same day the form arrives. The market, the offer and the speed of that reply all shape what you see. We score the work on booked consults and attended visits as your office writes them down. Those figures describe the period just ended. They are not a forecast.
-
-Q: What is med spa Facebook ads used for?
-A: Most programs advertise consults the spa already offers, such as injectable visits, laser hair removal or a skin or body consult. Each offer gets its own campaign, so the form, the creative and the score stay tied to that visit.
-
-Q: How does a med spa advertising agency run this work?
-A: In this program we plan and build the Facebook and Instagram campaigns. Your desk books the consults. Your spa owns the ad account. A clinician or owner at the practice reviews and approves each ad before it goes to Meta. We never phone or message the person who filled out the form.
-
-Q: Do the ads say the viewer needs a treatment?
-A: No. Meta does not allow copy that acts as if the advertiser already knows a private fact about the viewer, including a health or cosmetic concern. The line names the service being offered. It does not comment on the viewer's skin, body or looks.
-
-Q: What is the form allowed to ask?
-A: The form collects a name and a way to reach the person, plus one scheduling question such as which location or which consult they want. It does not collect symptoms, medical history or payment coverage. Clinical questions wait until your practice is already in touch.
-
-Q: Who owns the Facebook account and how is the fee set?
-A: Programs start from $2,000 a month plus ad spend. Ad spend is paid to Meta directly and isn't part of our fee. The fee for your program is set during the 30-minute call.
-
-Q: How does this page differ from the dental and med spa industry URL?
-A: The industry page covers other marketing for dental practices and med spas. This URL covers only Facebook and Instagram campaigns for med spas.
-
-## Related
-
-- /facebook-ads-for-dentists/ (Facebook ads for dentists): A sibling Meta program for dental offices, also split by consult type.
-- /paid-social-audit/ (Free Meta ad account audit): A review of an existing Facebook and Instagram account, if you already have ads running.
-- /services/ (All services): The complete Be Leaded menu, for teams comparing this Meta work with other offers.
-
-## Sources
-
-These are the official Meta policy pages the copy above draws on. Those pages are updated from time to time, so verify them before relying on any single line.
-
-- Health and Wellness standard on Meta's transparency site: https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness
-- Personal attributes and privacy rule on Meta's transparency site: https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/
-- The full Meta Advertising Standards: https://transparency.meta.com/policies/ad-standards
-
-## Which offers should we start with?
-
-Share the locations and consult types you want more of. Tell us where new inquiries should arrive at the desk.
-
-Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=facebook-ads-for-med-spas
 
 ---
 
@@ -3644,52 +3124,6 @@ B2B demo requests
 
 Asks the three questions your sales team asks anyway, then books the right rep. The operator guide is how AI voice calling works for B2B lead generation.
 
-## AI booking agent for clinics and medical practices
-
-Be Leaded is an agency that builds and manages an AI appointment booking agent for your medical practice. When patients call, including nights and weekends, the agent answers, books or reschedules under your practice's rules, sends reminders and hands anything clinical or urgent to a person. Your front desk keeps its job; the agent takes the repetitive calls so fewer patients hang up on hold.
-
-Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=ai-voice-agents
-
-### Who it's for
-
-- Primary care practice where the phone is busiest at opening time and patients hang up on hold.
-- Dental or specialty clinic losing new patient calls after hours and at lunch.
-- Physical therapy or chiropractic clinic with lots of reschedules that leave empty slots.
-- Multi location group that wants one agent that knows each location's hours and providers.
-
-### How it works
-
-1. Scoping. We go through your call reasons, booking rules, providers, urgent call script and after hours policy with your team.
-2. Build. We set up the agent's voice, scripts, booking logic and handoffs, and connect it to the systems your vendor and your team approve.
-3. Testing. Your staff call it with real scenarios until it handles them the way your best front desk person would.
-4. Supervised launch. We usually start with after hours or overflow calls and review calls closely before widening what it handles.
-5. Management. We review calls every week, fix scripts, update rules when your schedule changes and send you a plain report.
-
-We do not give medical advice through the agent, and we will not tell you it is compliant on our word. We help you ask the right questions and set it up the way your compliance advisor approves.
-
-On reminder calls, note that the FCC ruled in February 2024 that voices generated by AI are artificial voices under the TCPA, the federal telephone consumer law ([FCC, Declaratory Ruling on AI generated voices](https://www.fcc.gov/document/fcc-makes-ai-generated-voices-robocalls-illegal)). Outbound reminder calls made with an AI voice have to follow those consent rules. Ask your advisor which reminders need what consent.
-
-## AI voice agent for restaurants
-
-Be Leaded builds and runs an AI voice agent for restaurants, so reservation, takeout and question calls get answered while your team looks after the guests in the room. The agent books tables under your rules, takes takeout orders, answers menu and hours questions and passes anything unusual to your staff.
-
-Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=ai-voice-agents
-
-### Who it's for
-
-- The neighborhood spot with one host who cannot answer the phone and seat guests at the same time.
-- The takeout heavy kitchen where the phone rings nonstop between 6 and 8.
-- The restaurant group that wants every location answered the same way, with each location's own hours and menu.
-- The fine dining room that loses private event inquiries because nobody calls back.
-
-### How it works
-
-1. We listen to how your calls go today and write down your rules for bookings, orders and handoffs.
-2. We build the agent in your restaurant's voice and connect it to the booking and ordering tools you already use.
-3. Your staff test it during a quiet shift until it gets the details right.
-4. We launch it on overflow and after hours first, then widen it once you are happy.
-5. Every week we review calls, update menus and specials, fix anything that went wrong and send you a short report.
-
 ## Questions about AI voice agents
 
 **What is an AI voice agent?**
@@ -3715,26 +3149,6 @@ About two weeks: script, voice, integrations and a test period where we review e
 **What does it cost?**
 
 Programs start from $2,000 a month, plus platform usage for call minutes, which is billed at cost. You'll have an exact number after a 30-minute call.
-
-**What does an AI appointment booking agent do for a medical practice?**
-
-It answers the phone like a trained front desk person, books, reschedules and cancels appointments under your rules, answers routine questions such as hours, location and what to bring, sends reminders and passes anything clinical or urgent to a person.
-
-**Will an AI agent give medical advice?**
-
-It should not. A well built agent is told never to diagnose or advise, and to send symptom questions and anything urgent to your staff, your on call provider or emergency services, following the script your practice approves.
-
-**What should we ask a vendor about patient data?**
-
-Ask the vendor to explain whether it would create, receive, keep or send patient health information for your practice. Under HIPAA, HHS describes such a vendor as a business associate ([HHS, Privacy Rule: Business Associates](https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/business-associates/index.html)), so check this with the vendor, ask where call recordings and transcripts are stored and ask your compliance advisor to review the answers before any patient data flows.
-
-**Can an AI agent take restaurant reservations over the phone?**
-
-Yes. It can check your availability, book a table for the party size and time, take notes like allergies or a birthday and send a confirmation by text. It should follow your rules for large parties, holds and peak times.
-
-**Can it take takeout orders?**
-
-It can take orders by phone, read back the order, answer menu questions and give a pickup time. How the order reaches your kitchen depends on your ordering or POS system, so ask to see a test order arrive before you sign.
 
 **Do I need to tell guests the call is recorded?**
 
@@ -5409,170 +4823,6 @@ Programs start from $2,000 a month.
 ## Tell us who you want to meet.
 
 Bring the niches and cities your recruiters already work. That conversation covers which hiring signals belong on the list and what the monthly program includes.
-
-Or email sales@beleaded.com
-
-
----
-
-URL: https://www.beleaded.com/industries/home-services/
-
-- Home
-- Industries
-- Home services
-
-Home services
-
-# Marketing for home services companies
-
-A homeowner who asks for a quote calls the first company that answers. We run the ads that bring the request, build the form that captures consent, and follow up within a minute by text and voice so the job is booked before they call anyone else. Between seasons, a newsletter keeps you in their inbox.
-
-Programs start from $2,000 a month
-
-## Who we reach
-
-### Homeowners in your service area
-
-Reached by Meta and Google ads with one clear offer, such as a seasonal tune-up.
-
-### Past customers
-
-Brought back by newsletters and text reminders timed to the season.
-
-### Property managers and small commercial
-
-Reached by cold email and LinkedIn for maintenance contracts.
-
-## What works in home services
-
-The specifics that make the difference between a campaign that books meetings and one that gets ignored.
-
-- Seasonal offers with a deadline, one per campaign
-- Landing pages and forms with consent captured, so texts and calls are allowed
-- A text within a minute and a voice agent call within five, around the clock
-- Cost per booked job reported, not cost per lead
-- Newsletters that read like a note from your lead technician
-
-## Programs we run for home services
-
-### Paid social and search
-Ads with the follow-up built in.
-
-### AI voice follow-up
-Every lead called back within a minute.
-
-### Newsletters, email and SMS
-Newsletters people open.
-
-
-Average open rate on newsletters
-
-Selling to home services businesses? Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=inline&utm_content=industries-home-services) and we'll map who signs off on the work.
-
-## Questions
-
-**What's the best way to get HVAC or roofing leads?**
-
-Meta and Google ads with one seasonal offer, a fast landing page, and follow-up within minutes. Most companies lose the lead in the follow-up, not the ad.
-
-**How fast do you follow up with leads?**
-
-A text within a minute and a call from a voice agent or your team within five. Leads that go quiet get an email sequence and a text a few days later.
-
-**Can you text customers legally?**
-
-Yes, when the form captures consent. We build that in, register your number for business texting, and honor STOP automatically.
-
-**Do you do newsletters for home services?**
-
-Yes. Seasonal issues with one warning, three symptoms and an offer with a deadline, written in your technicians' voice. See the Comfort Report sample in our newsletter gallery.
-
-## Tell us who you want to meet.
-
-Thirty minutes with the founder. You'll leave with a clear picture of your market, what a campaign would look like and what it would cost.
-
-Or email sales@beleaded.com
-
-
----
-
-URL: https://www.beleaded.com/industries/dental-med-spa/
-
-- Home
-- Industries
-- Dental and med spa
-
-Dental and med spa
-
-# Marketing for dental practices and med spas
-
-The cheapest new patient is the one who already came once. We reactivate lapsed patients by text and email, fill gaps with Meta ads and a booking page, and keep a newsletter going so the practice stays top of mind. Marketing lists hold names and contact details only, never treatment information.
-
-Selling to practices instead? See medical billing and RCM (https://www.beleaded.com/industries/medical-billing-rcm/).
-
-Programs start from $2,000 a month
-
-## Who we reach
-
-### Lapsed patients
-
-Anyone 12 to 18 months past their last visit, reached by text and email with a simple reason to rebook.
-
-### New patients nearby
-
-Reached by Meta and Google ads with one offer and an instant booking page.
-
-### Multi-location groups
-
-Where each office gets its own edition and the group gets one report.
-
-## What works in dental and med spa
-
-The specifics that make the difference between a campaign that books meetings and one that gets ignored.
-
-- Reactivation campaigns with one message and a booking link
-- Ads with an offer that's easy to say yes to: a cleaning, a consult, a seasonal treatment
-- Consent captured on every form, texts sent only to people who opted in
-- Newsletters by treatment interest, not one blast to everyone
-- Reporting on booked appointments per location
-
-## Programs we run for dental and med spa
-
-### Paid social and search
-Ads with the follow-up built in.
-
-### Newsletters, email and SMS
-Newsletters people open.
-
-### AI voice follow-up
-Every lead called back within a minute.
-
-
-Average open rate on newsletters
-
-Selling to dental practices or med spas? Book a 30-minute call (https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=mid&utm_content=industries-dental-med-spa) and we'll chart a path to the owners.
-
-## Questions
-
-**How do you reactivate lapsed dental patients?**
-
-A short text or email to patients 12 to 18 months past their last visit, with one reason to rebook and a booking link, sent only to patients who agreed to be contacted.
-
-**Is this compliant with patient privacy rules?**
-
-Marketing lists hold names and contact details only. We never use treatment or health information in targeting or copy, and your practice keeps control of the patient data. Have your counsel review the consent language.
-
-**What works for med spa marketing?**
-
-Meta ads with one seasonal treatment offer, a booking page, follow-up within minutes, and a newsletter that shows results and answers common questions.
-
-**Do you work with multi-location groups?**
-
-Yes. Each location gets its own edition and offers, and the group gets one weekly report.
-
-## Tell us who you want to meet.
-
-Thirty minutes with the founder. You'll leave with a clear picture of your market, what a campaign would look like and what it would cost.
 
 Or email sales@beleaded.com
 
@@ -25873,14 +25123,14 @@ Send us your Campaign Manager setup and how leads reach sales. We will tell you 
 
 URL: https://www.beleaded.com/paid-search-agency/
 Title: Paid Search Agency for Google Ads and PPC | Be Leaded
-Meta: A paid search agency for B2B and local service teams. We run Google Ads and PPC campaigns, set up tracking and follow up with leads. Book a 30-minute call.
+Meta: A paid search agency for B2B teams. We run Google Ads and PPC campaigns, set up tracking and follow up with leads. Book a 30-minute call.
 H1: Paid search agency for Google Ads and PPC
 
 Paid search agency for Google Ads and PPC
 
 By Ahmad Khan, Founder. Published and updated December 14, 2026.
 
-Be Leaded is a paid search agency that runs Google Ads and PPC campaigns for B2B companies and local service businesses. We build search campaigns on the terms buyers use when they are ready to buy, write the ads, set up tracking and reply to every lead within minutes. You keep the Google Ads account.
+Be Leaded is a paid search agency that runs Google Ads and PPC campaigns for B2B companies. We build search campaigns on the terms buyers use when they are ready to buy, write the ads, set up tracking and reply to every lead within minutes. You keep the Google Ads account.
 
 Managed IT support for small firms. One flat plan, a named contact and a reply the same day. Pick a time to talk it through.
 
@@ -26024,7 +25274,7 @@ When we run more than one channel for you, we scope each as its own program and 
 
 ## When this work is a fit
 
-It suits B2B companies and local service businesses whose offer fits on one screen and who can answer a lead within the hour.
+It suits B2B companies whose offer fits on one screen and who can answer a lead within the hour.
 
 It works well when people already search for what you sell, when past leads or a customer list show which buyers matter and when your team can answer a form or a call quickly. It also works when you have run Google Ads before and want a tidier structure and a weekly rhythm that sales will use.
 
@@ -26085,9 +25335,6 @@ A: Google charges the spend to your account, and our fee does not include it. Yo
 
 Q: How do you track results?
 A: We set up conversion tracking in Google Ads so form fills, calls and bookings are counted. Where your CRM allows it, we also send back what happened next, such as a booked meeting. We report on cost per booked appointment and not only cost per click.
-
-Q: Do you run paid search for B2B and for local businesses?
-A: Yes. We run it for B2B companies and for local and regional service businesses. The two behave differently, so we plan each on its own terms and tell you when search is a poor fit for your offer.
 
 Q: How soon does a new lead get a reply?
 A: Within minutes of the form being sent. A text, a call or an email goes out, and a sequence follows for anyone who goes quiet. If your own team answers leads, we agree who picks up and how fast.
@@ -26763,31 +26010,11 @@ Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=bele
 
 ---
 
-URL: https://www.beleaded.com/ai-appointment-booking-agent-medical-practices/
-
-# AI appointment booking agent for medical practices
-
-Be Leaded builds and manages a custom AI voice agent for doctors, clinics and hospitals. When patients call, including nights and weekends, the agent answers, books or reschedules under the practice rules, and hands anything clinical or urgent to a person. Buyer pains covered: patients hanging up on hold, new patient calls missed after hours, front-desk overflow, and instant callback plus calendar booking. Hospitals and multi-location clinics get a dedicated section on high-volume front-desk reception, after-hours triage routing and appointment scheduling. The page does not claim HIPAA certification or named EHR integrations.
-
-Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=ai-appointment-booking-agent-medical-practices
-
----
-
-URL: https://www.beleaded.com/ai-voice-agent-for-restaurants/
-
-# AI voice agent for restaurants
-
-Be Leaded builds and runs an AI voice agent for restaurants so Friday and Saturday dinner-rush calls get answered. The agent books reservations, handles takeout and catering inquiries, answers hours, parking and menu FAQs, and can cover multi-location restaurant groups with each location's own hours and rules.
-
-Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=ai-voice-agent-for-restaurants
-
----
-
 URL: https://www.beleaded.com/use-cases/
 
 # Use cases: find the problem, then the program
 
-Ten buyer scenarios, each with the problem, how Be Leaded solves it, and the matching service page: underperforming in-house outbound; ecommerce newsletter as a weekly coupon blast; huge email list with falling inbox placement; paid ads stopped working and rising CAC; medical patients hanging up on hold; new patient calls missed after hours; restaurant Friday night calls unanswered; inbound demo requests waiting a day; quote requests sitting overnight; outbound died and cold email stopped booking meetings. Categories: Outbound and pipeline; Email and SMS growth; Paid social and creative; AI voice and reception; AI workflows and automation.
+Ten buyer scenarios, each with the problem, how Be Leaded solves it, and the matching service page: underperforming in-house outbound; ecommerce newsletter as a weekly coupon blast; huge email list with falling inbox placement; paid ads stopped working and rising CAC; inbound demo requests waiting a day; quote requests sitting overnight; outbound died and cold email stopped booking meetings. Categories: Outbound and pipeline; Email and SMS growth; Paid social and creative; AI voice and lead follow-up; AI workflows and automation.
 
 Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=use-cases
 
@@ -26795,9 +26022,9 @@ Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=bele
 
 URL: https://www.beleaded.com/ai-implementation-small-business/
 
-# AI implementation for small business
+# AI workflows and websites
 
-Practical AI workflow implementation for small businesses, including Claude for small business and custom workflows across finance, HR, sales and marketing, plus websites and custom business dashboards. No invented pricing tiers, case-study numbers or predicted ROI percentages. Programs start from $2,000 a month.
+Practical AI workflow implementation, including Claude, and custom workflows across finance, HR, sales and marketing, plus websites and custom business dashboards. No invented pricing tiers, case-study numbers or predicted ROI percentages. Programs start from $2,000 a month.
 
 Book a 30-minute call: https://calendly.com/ahmad-beleaded/30min?utm_source=beleaded&utm_medium=site&utm_campaign=end&utm_content=ai-implementation-small-business
 
