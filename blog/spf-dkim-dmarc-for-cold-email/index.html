@@ -274,6 +274,7 @@ dmarc=pass header.from=outreach.example</code></pre>
 </ol>
 <p>The Gmail Authentication-Results header is the check that matches that receiver. If it fails, fix the record and send again. Do not ramp on a fail. Build the TXT values in the <a href="/tools/dmarc-spf-dkim-generator/">DMARC, SPF and DKIM record generator</a>, then paste Show original into the <a href="/tools/email-header-analyzer/">email header analyzer</a> to read spf, dkim, and dmarc on that message.</p>
 
+<p>To check the spam score on that same message, send it to the <a href="/tools/email-spam-score-tester/">Be Leaded Email Spam Score Tester</a>.</p>
 <h2 id="au-mistakes">Mistakes that fail an otherwise careful setup</h2>
 <ul>
   <li>Two SPF TXT records, from adding a host beside the old record instead of editing it.</li>
