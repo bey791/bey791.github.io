@@ -28698,3 +28698,116 @@ Sections of the Index:
 - Microsoft 365: https://www.beleaded.com/deliverability-index/esp/microsoft-365/
 - Proofpoint: https://www.beleaded.com/deliverability-index/esp/proofpoint/
 - Mimecast: https://www.beleaded.com/deliverability-index/esp/mimecast/
+
+# Pharma Paid Social Without MLR Bottlenecks | Be Leaded
+URL: https://www.beleaded.com/guides/pharma-paid-social-mlr-playbook/
+Updated: 2026-12-25
+
+Buyer guides
+Pharma paid social MLR playbook
+Guide
+Pharma Paid Social Without MLR Bottlenecks: A Buyer Playbook for Meta, X and LinkedIn
+By Ahmad Khan, Founder. Published and updated December 25, 2026.
+
+Be Leaded is a pharma paid social agency that plans and runs compliant paid social for pharmaceutical brands on Meta, X and LinkedIn. Our team has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms.
+
+This playbook is for teams that already know the hard part is not the ad format. The hard part is getting approved work onto Meta, X and LinkedIn without sending the same asset back through review again and again.
+
+This is not legal, medical or regulatory advice. The brand's medical, legal and regulatory team keeps approval authority over claims, risk information, disclosures and landing pages.
+
+Why regulated paid social stalls
+
+A general paid social workflow assumes the media team can write a line, launch it, and edit it the next day. Pharma paid social cannot work that way.
+
+Three things usually create the delay:
+
+1. Campaign type is decided after creative is drafted. Disease awareness, a corporate message and a branded product campaign do not carry the same review scope.
+2. The ad, the landing page and the form are reviewed as separate pieces, so one approved line sits next to an unapproved destination.
+3. A later edit, including a platform request, is treated as a small change and skips the same review.
+
+The fix is operational. Agree the type, the audience, the markets and the source material before anyone builds a version meant to run.
+
+Start with campaign type
+
+Before creative, name the campaign type.
+
+- Disease awareness: the message is about a condition area or the need for information, not a product claim the reviewers have not cleared for that use.
+- Corporate message: the message is about the organization, not a product promotion.
+- Branded product campaign: the message promotes a product, and the review scope follows that choice.
+
+Those types can have different objectives and review requirements. If the type is unclear, the first draft will be written for the wrong review.
+
+Also name who the campaign is for: healthcare professionals, patients, caregivers, or more than one of those. Plan mixed audiences as separate efforts so copy, review and platform rules stay distinct.
+
+Two gates, not one
+
+MLR review and platform policy are separate gates.
+
+The brand's reviewers decide what may be said and what must sit next to it. The platform decides whether an ad is allowed to run.
+
+Platform acceptance is not a substitute for the brand's review. The brand's review is not proof that a platform will accept the ad.
+
+On Meta, prescription drug ads have authorization, age and country rules, and ads must not assert or imply a person's health condition. On LinkedIn, prescription drug ads need LinkedIn's authorization and must be aimed at healthcare-related professionals, not consumers. Ask what the brand team has already confirmed with Meta, X and LinkedIn before building around a market, placement or format that may not be allowed.
+
+The review loop that avoids wasted creative cycles
+
+Use one loop for every asset.
+
+1. Source lock. The brand names which claims, indications and risk language are already approved, and which source material the agency may use. Do not send patient information.
+2. Build inside that material. Prepare the ad and any landing page or form so reviewers can assess one complete version.
+3. Review. The medical, legal and regulatory team says what may run, what must change and what may not be used.
+4. Submit only the approved version to Meta, X or LinkedIn.
+5. Any later change, including a platform edit request, goes back through the same review before it is used.
+6. Keep the record of what was submitted and what was approved, so a later edit can be checked against that history.
+
+Do not write around a rejected line and run it anyway. If the source material does not support a request, stop and wait for the reviewers to decide.
+
+Fair balance and the presentation of risk and benefit information belong to the brand's review. The reviewers decide how risk information appears, including whether to use a heading such as Important Safety Information.
+
+Creative that is ready for review
+
+MLR-ready creative is not a louder ad. It is a version a reviewer can check against approved source material.
+
+- One campaign type per asset set.
+- Copy that describes the product or the service, and does not speak as if the viewer already has a condition.
+- The destination page and the form questions included in the same review as the ad.
+- Form questions limited to what reviewers and the platform allow. Do not add health, diagnosis or product use questions unless counsel has approved that request and the platform permits it.
+- A named owner for comments. Some comments may describe a possible adverse event. Route those under the brand's own pharmacovigilance process. The brand's safety function decides what is reportable.
+
+A pilot with ordered phases
+
+A contained start is easier to review than a full program built all at once.
+
+- Scoping. Campaign type, audience, markets, review process, and whether the agency is the right fit. No ads are built to run in this phase.
+- Build and review. Creative, targeting and any landing pages or forms go to the brand's reviewers. The time this takes is set by their process.
+- Launch and learn. Once approved work is running, look at the measures agreed in advance. Any change goes back through review.
+
+Phase length depends on the brand's review. This is a way to structure the work, not a promise that a campaign will launch or finish in a set period, and not a promise of leads, meetings or any other result.
+
+What to ask a pharma paid social agency
+
+- Which campaign type will you scope first, and who decides it?
+- Will the ad, landing page and form be reviewed together?
+- What happens when a platform asks for an edit after approval?
+- How do you separate MLR approval from platform acceptance?
+- How are comments passed to the brand's safety process?
+- Which platforms are in scope: Meta, X and LinkedIn?
+
+How Be Leaded runs this
+
+Be Leaded works inside the brand's medical, legal and regulatory process, rather than in place of it. We prepare the ads, targeting and any landing pages or forms for that review. We submit only approved versions. Later changes go back through the same review.
+
+Our team has over a decade of experience running paid social for big pharma brands on Meta, X and other platforms.
+
+See the pharma paid social approach
+
+Request a free Meta ad account review
+
+See program structure
+
+Book a 30-minute scoping call
+
+Book a 30-minute scoping call
+Bring your campaign type, the platforms in scope and how your medical, legal and regulatory review runs today. We will tell you plainly how we would prepare the work for that review.
+Book a 30-minute call
+Or email us sales@beleaded.com Copy
