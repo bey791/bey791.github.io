@@ -2951,8 +2951,7 @@
     try { path = location.pathname; }
     catch (err) { return false; }
     return path === "/appointment-setting/" ||
-      path === "/guides/best-meeting-booking-company/" ||
-      path === "/paid-social-agency/";
+      path === "/guides/best-meeting-booking-company/";
   }
   /* Nav slot: data-cta nav, utm_campaign nav, or an anchor inside header or nav.
      The href rewrite leaves those links alone on every page. */

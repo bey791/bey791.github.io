@@ -172,7 +172,7 @@
   }
   function ftUtmTerm() {
     var p = w.location && w.location.pathname || "";
-    if (p === "/appointment-setting/" || p === "/guides/best-meeting-booking-company/" || p === "/paid-social-agency/") return "";
+    if (p === "/appointment-setting/" || p === "/guides/best-meeting-booking-company/") return "";
     var raw, ft;
     try { raw = w.localStorage.getItem("bl_ft"); } catch (x) { return ""; }
     if (!raw) return "";
