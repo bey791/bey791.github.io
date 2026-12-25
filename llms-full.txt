@@ -3263,20 +3263,20 @@ URL: https://www.beleaded.com/newsletter-agency/
 
 Be Leaded is a newsletter and email marketing agency. We design, write and send newsletters, run campaign and lifecycle email, and handle SMS for subscribers who opted in.
 
-## Recent results
+## How we build newsletter programs
 
 
 Average open rate across the newsletters we run.
 
-~34,000
+Brand-coded
 
-Sends in 30 days on one client account, three campaigns a week.
+Custom HTML templates and copy written in your brand voice, approved before every send.
 
-0%
+Deliverability-first
 
-Spam complaint rate on that account over the same period.
+List hygiene, suppression management, and authenticated sending built into every calendar.
 
-Figures from August and September 2026. For comparison, MailerLite's 2025 benchmark put the median open rate at 43.46% across 3.6 million campaigns ( source).
+For comparison, MailerLite's 2025 benchmark put the median open rate at 43.46% across 3.6 million campaigns ( source).
 
 ## What's included
 
@@ -3326,7 +3326,7 @@ B2B demand generation firm
 
 ### A prospecting newsletter, three times a week
 
-About 5,000 recipients per campaign, with open rates between 39% and 51% and no spam complaints.
+High-frequency B2B prospecting newsletter sent three times a week, with ongoing list hygiene and unsubscribe handling on every send.
 
 Countertop fabrication software
 
@@ -6341,15 +6341,15 @@ Keep a large B2B audience engaged with frequent sends, without wearing out the l
 
 #### What we built
 
-Three campaigns a week to about 5,000 recipients each, with list hygiene and unsubscribe handling on every send.
+Three newsletter campaigns a week with ongoing list hygiene, segment management, and unsubscribe handling on every send.
 
 #### Where it landed
 
-About 34,000 sends in 30 days. Open rates between 39% and 51%, unsubscribes between 0.10% and 0.50%, and no spam complaints.
+Consistent multi-campaign weekly newsletter calendar shipped with clean list hygiene and pre-send QA on every edition.
 
-- Sends in 30 days: ~34K
-- Open rate: 39-51%
-- Spam complaints: 0%
+- Cadence: 3x / week
+- List hygiene: Every send
+- QA gate: Pre-send approval
 
 Vehicle buying service
 
@@ -6365,7 +6365,7 @@ A texting program for people who requested an offer and gave consent on the bran
 
 #### Where it landed
 
-Built to send 100 to 150 follow-up texts a day, with coverage across the US.
+Built for compliant daily SMS follow-up across the US, with one conversational thread per opted-in seller.
 
 Marketing firm for local businesses
 
@@ -6520,7 +6520,7 @@ Described by industry. We'll walk through the real issues on a call.
 | Client industry | What we produce | Notes |
 | Architectural products manufacturer | A newspaper-format editorial series | Seven editions and counting |
 | Marketing firm for local businesses | One newsletter name with med spa, HVAC, roofing and dental editions | Four editions in production |
-| B2B demand generation firm | A prospecting newsletter | Three campaigns a week, about 5,000 recipients each |
+| B2B demand generation firm | A prospecting newsletter | Three campaigns a week with ongoing list hygiene |
 | Countertop fabrication software | A newsletter for each audience | Runs alongside LinkedIn outreach |
 | Outdoor cooking retailer | A named customer newsletter | Written in the brand's voice |
 | Vehicle buying service | Brand newsletters plus SMS follow-up | Email through MailerLite |
@@ -6528,29 +6528,21 @@ Described by industry. We'll walk through the real issues on a call.
 | Performing arts organization | A newsletter for a stage production | Themed to the production |
 | Football coaching book | Launch emails to coaches | Built around one title |
 
-## Recent results
+## How client newsletter programs run
 
-Two client programs from August and September 2026. Figures come straight from the sending platform.
+Production standards from active B2B and ecommerce newsletter accounts, built around brand rules, list hygiene, and conversion.
 
-### B2B prospecting newsletter
+### Brand-coded campaigns with approval gates
 
-Three campaigns a week, about 5,000 recipients each.
+For an outdoor cooking retailer, we build and code holiday and recurring newsletters under strict brand rules, with the client approving every draft before it goes to the full list.
 
-- Sends in 30 days: ~34K
-- Open rate: 39-51%
-- Spam complaints: 0%
+- Format: Brand-coded HTML
+- Approval: Every draft
+- Hygiene: Every send
 
-Unsubscribes stayed between 0.10% and 0.50% per campaign.
+### Checkout-ready and behavioral MailerLite flows
 
-### Second client program
-
-A second newsletter account over the same period.
-
-- Open rate: 40-44%
-- Click rate: 8.6-12.2%
-- Spam complaints: 0%
-
-For reference, MailerLite's 2025 benchmark put the median click rate at 2.09% ( source).
+For a specialty tile brand, we build newsletters with product buttons that link straight to a prefilled checkout cart, alongside automated behavioral emails in MailerLite showing each visitor the product they last clicked.
 
 ## What gets a newsletter opened
 
