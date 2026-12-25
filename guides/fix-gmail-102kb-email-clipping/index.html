@@ -258,6 +258,7 @@
         <li>Paste the message headers from that same "Show original" screen into our free <a href="/tools/email-header-analyzer/">Email Header Analyzer</a> if you also want to verify the exact SPF, DKIM and DMARC results Gmail recorded on arrival.</li>
       </ol>
       <p>Keep one distinction clear: our <a href="/tools/email-spam-score-tester/">Email Spam Score Tester</a> grades SpamAssassin triggers and SPF, DKIM and DMARC results on a live email instead of calculating HTML byte size. Check your byte weight first with Gmail "Show original" or <code>wc -c</code> so it sits under 80KB, then route your trimmed draft through the <a href="/tools/email-spam-score-tester/">Email Spam Score Tester</a> to confirm minified markup, links and authentication clear spam filters.</p>
+      <p>Check the trimmed draft in the <a href="/tools/email-spam-score-tester/">Be Leaded Email Spam Score Tester</a>.</p>
 
       <h2 id="h-gc-fixes">9 concrete HTML, CSS and ESP fixes to stay under 102KB</h2>
       <p>Work through these nine fixes in order from highest byte savings to smallest. Most bloated marketing templates drop 25KB to 50KB within the first four steps.</p>
