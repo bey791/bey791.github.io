@@ -188,6 +188,7 @@
     <p>Relaxed alignment compares the organizational domain, the registrable domain plus a short list of two-part suffixes such as <code>co.uk</code> and <code>com.au</code>. SPF aligns when the Return-Path domain and the From domain share that domain. DKIM aligns when <code>d=</code> on the signature does. A pass on SPF or DKIM can still sit next to a failed alignment, and DMARC fails in that case.</p>
     <p>Received lines are listed newest first, which is the order they appear in the header. The gap between timestamps is the delay from the hop below. A clock that runs behind shows a negative gap. X-Spam-Status, X-Spam-Flag, and X-MS-Exchange-Organization-SCL are shown as written, with no score attached.</p>
     <p>Folded lines, the ones that start with a space or a tab, are joined to the header above them before anything is read. A blank line is treated as the end of the headers, so a pasted body is ignored. If a check failed, build a replacement in the <a href="/tools/dmarc-spf-dkim-generator/">record generator</a> and compare the domain in the <a href="/tools/email-deliverability-checker/">deliverability checker</a>. The field guide is <a href="/blog/spf-dkim-dmarc-for-cold-email/">SPF, DKIM and DMARC for cold email</a>.</p>
+    <p>To see the score on a real message, send it to the <a href="/tools/email-spam-score-tester/">Be Leaded Email Spam Score Tester</a>.</p>
   </div>
 </section>
 <section class="section" style="padding-top:0" aria-labelledby="h-hdr-faq">
