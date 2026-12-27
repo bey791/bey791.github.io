@@ -194,6 +194,7 @@
       <p>Reverse DNS (rDNS) maps an IP address back to a hostname using a PTR record. Major mailbox providers including Google and Microsoft check PTR records on incoming SMTP connections to verify that the sending server has a legitimate identity.</p>
       <p>Forward-Confirmed Reverse DNS (FCrDNS) goes one step further: after reading the PTR hostname for your IP, the receiving server looks up the A or AAAA record for that hostname and checks that it resolves back to the exact same IP. A matching round trip confirms that the IP owner and domain owner agree on the server's identity.</p>
       <p>Dedicated sending IPs and self-hosted SMTP relays with missing PTR records or broken FCrDNS often face throttling, spam folder placement or immediate SMTP rejection. Run this check whenever you provision a new mail server or dedicated IP.</p>
+      <p>To see the score on a real message, send it to the <a href="/tools/email-spam-score-tester/">Be Leaded Email Spam Score Tester</a>.</p>
     </div>
   </div>
 </section>
