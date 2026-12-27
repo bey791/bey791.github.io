@@ -186,6 +186,7 @@
     <p>DKIM is a public key in DNS. The sender signs each message, and the receiver checks that signature against the key at selector._domainkey.yourdomain. This checker tries common selector names. A provider can use a name that is not on that list.</p>
     <p>DMARC is a TXT record at _dmarc. A DMARC lookup shows the policy: p=none only monitors, p=quarantine treats failing mail as spam, and p=reject blocks it. rua is where aggregate reports go. The From domain still has to align with the domain that passes SPF or DKIM.</p>
     <p>BIMI can show a logo beside authenticated mail. It is optional, and it does not fix SPF, DKIM, or DMARC. If a record is missing, the <a href="/tools/dmarc-spf-dkim-generator/">DMARC, SPF and DKIM generator</a> builds a replacement in the browser. After a test send, <a href="/tools/email-header-analyzer/">paste the headers</a> to read the result the receiving server wrote. The setup steps are in the <a href="/blog/spf-dkim-dmarc-for-cold-email/">SPF, DKIM and DMARC guide</a> and the <a href="/cold-email-deliverability/">cold email deliverability guide</a>.</p>
+    <p>To see the score on a real message, send it to the <a href="/tools/email-spam-score-tester/">Be Leaded Email Spam Score Tester</a>.</p>
   </div>
 </section>
 
