@@ -1,0 +1,6 @@
+# Require @bey791 review for LLM discovery files, crawler rules, and this guard.
+/llms.txt @bey791
+/llms-full.txt @bey791
+/robots.txt @bey791
+/.github/workflows/llms-robots-guard.yml @bey791
+/scripts/check_llms_robots_guard.py @bey791
