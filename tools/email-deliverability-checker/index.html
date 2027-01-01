@@ -175,6 +175,7 @@
     <h2 id="h-deliv-answer">A free email deliverability checker from Be Leaded</h2>
     <div class="answer"><p>The Be Leaded email deliverability checker is a free tool that looks up the SPF, DKIM and DMARC records for any domain, plus MX and BIMI, and explains each fix in plain English. Type a domain or an email address and press Check. There is no signup and no account.</p></div>
     <p>SPF is followed through every include, so you see how many of the 10 allowed DNS lookups the record uses. DMARC shows the published policy and the address that gets reports. DKIM is tried against a list of selectors that common mail providers use. Every record is marked pass, warning or fail and the domain is then placed in one of four lanes: inbox, inbox at risk, spam or rejected, judged from those DNS records alone.</p>
+    <p>After you publish or edit a DMARC policy, run a <a href="/tools/dmarc-lookup/">DMARC lookup</a> to confirm that public DNS returns the new record, including its subdomain policy and reporting addresses.</p>
     <p>If you are comparing free deliverability tools, this one answers the DNS part of the question: are SPF, DKIM and DMARC published and valid for the domain? It does not send a test message or measure where mail lands. When a record is missing, the <a href="/tools/dmarc-spf-dkim-generator/">Be Leaded record generator</a> writes one, and the <a href="/tools/email-header-analyzer/">header analyzer</a> reads the verdict a receiver stamped on a test send.</p>
   </div>
 </section>
