@@ -200,7 +200,7 @@
       <p>Notice also that different tools flip the display scale. SpamAssassin itself uses a lower-is-better scale against a 5.0 threshold, whereas some web checkers invert it into a 10-point score where 10 is clean. Always read the individual rule table rather than relying on a single headline grade.</p>
 
       <h2 id="h-fess-baseline">Run a clean live SMTP baseline first</h2>
-      <p>Static draft checkers only scan the words you paste into a browser box. They never see your outbound IP address, your active DKIM signature, your envelope Return-Path domain or the MIME boundaries your sending platform injects at transmission time. That is why every fix starts with a real SMTP test.</p>
+      <p>Static draft checkers only scan the words you paste into a browser box. They never see your outbound IP address, your active DKIM signature, your envelope Return-Path domain or the MIME boundaries your sending platform injects at transmission time. That is why every fix starts with a real SMTP test. To compare live testers side by side, see our <a href="/guides/mail-tester-alternatives/">Mail-Tester alternatives and best email spam checker guide</a>.</p>
       <ol>
         <li>Open our free <a href="/tools/email-spam-score-tester/">Email Spam Score Tester</a> to create a disposable test mailbox.</li>
         <li>Send your exact production email from the exact mailbox, sequencer or marketing platform you plan to use, including your real signature, links and tracking settings.</li>
