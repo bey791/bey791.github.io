@@ -223,7 +223,7 @@
       <h2 id="dl-auth">Set up SPF, DKIM and DMARC</h2>
       <p>These three DNS records prove that mail from your domain is really from you. Gmail, Yahoo and Microsoft all check them.</p>
       <h3>SPF</h3>
-      <p>SPF lists the servers allowed to send for your domain. Publish one SPF record per domain and keep it under the limit of 10 DNS lookups. For a domain on Google Workspace it looks like this:</p>
+      <p>SPF lists the servers allowed to send for your domain. Publish one SPF record per domain and keep it under the limit of 10 DNS lookups. You can confirm that count with the <a href="/tools/spf-lookup/">SPF lookup tool</a>, which expands nested includes. For a domain on Google Workspace it looks like this:</p>
       <pre class="rec"><code>v=spf1 include:_spf.google.com ~all</code></pre>
       <h3>DKIM</h3>
       <p>DKIM signs every message with a key published in your DNS, so receivers can tell the message wasn't altered. Use 2048-bit keys where your provider supports them, and turn signing on in your email admin console after the record is published. The <a href="/tools/dmarc-spf-dkim-generator/">record generator</a> builds the TXT values in the browser, including a DKIM key that stays on your computer. The <a href="/tools/email-deliverability-checker/">deliverability checker</a> reads what is published.</p>
